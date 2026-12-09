@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " i ",
+    " t ",
+    "   "
+  ],
+  "key": {
+    "i": {
+      "tag": "c:ingots/rose_gold"
+    },
+    "t": {
+      "item": "epicknightstfc:rose_gold_gilding_template"
+    }
+  },
+  "result": {
+    "count": 2,
+    "id": "epicknightstfc:rose_gold_gilding_template"
+  }
+}

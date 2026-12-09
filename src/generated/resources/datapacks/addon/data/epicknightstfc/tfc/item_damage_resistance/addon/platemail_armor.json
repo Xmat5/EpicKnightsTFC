@@ -1,0 +1,49 @@
+{
+  "ingredient": [
+    {
+      "item": "magistuarmoryaddon:burgundian_kettlehat"
+    },
+    {
+      "item": "magistuarmoryaddon:cabasset"
+    },
+    {
+      "item": "magistuarmoryaddon:chapel"
+    },
+    {
+      "item": "magistuarmoryaddon:coat_of_plates_boots"
+    },
+    {
+      "item": "magistuarmoryaddon:coat_of_plates_chestplate"
+    },
+    {
+      "item": "magistuarmoryaddon:dark_early_cabasset"
+    },
+    {
+      "item": "magistuarmoryaddon:early_cabasset"
+    },
+    {
+      "item": "magistuarmoryaddon:gilded_cabasset"
+    },
+    {
+      "item": "magistuarmoryaddon:gilded_early_cabasset"
+    },
+    {
+      "item": "magistuarmoryaddon:kulah_khud"
+    },
+    {
+      "item": "magistuarmoryaddon:late_kettlehat"
+    },
+    {
+      "item": "magistuarmoryaddon:mamluk_helmet"
+    },
+    {
+      "item": "magistuarmoryaddon:morion"
+    },
+    {
+      "item": "magistuarmoryaddon:visored_kettlehat"
+    }
+  ],
+  "piercing": 10.0,
+  "slashing": 13.0,
+  "crushing": 4.0
+}

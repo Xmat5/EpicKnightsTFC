@@ -1,0 +1,16 @@
+{
+  "type": "tfc:anvil",
+  "ingredient": {
+    "item": "tfc:metal/sheet/bronze"
+  },
+  "result": {
+    "count": 1,
+    "id": "antiquelegacy:right_gladiator_shoulder_pad_decoration"
+  },
+  "tier": 2,
+  "rules": [
+    "hit_last",
+    "bend_not_last",
+    "shrink_any"
+  ]
+}

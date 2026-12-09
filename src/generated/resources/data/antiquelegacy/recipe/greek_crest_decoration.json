@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " bb",
+    "bbb",
+    "ba "
+  ],
+  "key": {
+    "a": {
+      "tag": "c:ingots/bronze"
+    },
+    "b": {
+      "item": "minecraft:string"
+    }
+  },
+  "result": {
+    "count": 1,
+    "id": "antiquelegacy:greek_crest_decoration"
+  }
+}

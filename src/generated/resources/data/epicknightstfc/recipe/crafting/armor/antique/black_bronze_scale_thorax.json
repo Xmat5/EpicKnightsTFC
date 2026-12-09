@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "d d",
+    "cac",
+    "bbb"
+  ],
+  "key": {
+    "a": {
+      "tag": "c:plates/black_bronze"
+    },
+    "b": {
+      "item": "minecraft:leather"
+    },
+    "c": {
+      "item": "epicknightstfc:black_bronze_lamellar_rows"
+    },
+    "d": {
+      "tag": "c:nuggets/black_bronze"
+    }
+  },
+  "result": {
+    "count": 1,
+    "id": "epicknightstfc:black_bronze_scale_thorax"
+  }
+}

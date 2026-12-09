@@ -1,0 +1,21 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "magistuarmoryaddon"
+    }
+  ],
+  "type": "tfc:welding",
+  "first_input": {
+    "item": "magistuarmory:face_helmet"
+  },
+  "second_input": {
+    "item": "epicknightstfc:cuman_captain_visor"
+  },
+  "tier": 4,
+  "result": {
+    "count": 1,
+    "id": "magistuarmoryaddon:cuman_captain_helmet"
+  },
+  "bonus": "copy_worst"
+}

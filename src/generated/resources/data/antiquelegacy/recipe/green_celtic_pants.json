@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "aca",
+    "aaa",
+    "aba"
+  ],
+  "key": {
+    "a": {
+      "tag": "magistuarmory:woolen_fabrics"
+    },
+    "b": {
+      "item": "minecraft:green_dye"
+    },
+    "c": {
+      "tag": "magistuarmory:leather_strips"
+    }
+  },
+  "result": {
+    "count": 1,
+    "id": "antiquelegacy:green_celtic_pants"
+  }
+}

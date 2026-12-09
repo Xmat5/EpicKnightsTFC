@@ -1,0 +1,6 @@
+{
+  "parent": "item/generated",
+  "textures": {
+    "layer0": "epicknightstfc:item/steel_arming_sword_type_xiii_blade"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "magistuarmoryaddon"
+    }
+  ],
+  "type": "tfc:welding",
+  "first_input": {
+    "item": "magistuarmory:barbute"
+  },
+  "second_input": {
+    "item": "epicknightstfc:grilled_visor"
+  },
+  "tier": 4,
+  "result": {
+    "count": 1,
+    "id": "magistuarmoryaddon:grilled_helmet"
+  },
+  "bonus": "copy_worst"
+}

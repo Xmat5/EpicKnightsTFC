@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "a a",
+    "aaa",
+    "aaa"
+  ],
+  "key": {
+    "a": {
+      "tag": "magistuarmory:chainmails/iron"
+    }
+  },
+  "result": {
+    "count": 1,
+    "id": "antiquelegacy:late_hamata"
+  }
+}

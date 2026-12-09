@@ -1,0 +1,14 @@
+{
+  "parent": "magistuarmory:item/iron_flamebladedsword",
+  "textures": {
+    "layer0": "epicknightstfc:item/bismuth_bronze_flamebladedsword"
+  },
+  "overrides": [
+    {
+      "predicate": {
+        "blocking": 1
+      },
+      "model": "epicknightstfc:item/bismuth_bronze_flame_bladed_sword_blocking"
+    }
+  ]
+}

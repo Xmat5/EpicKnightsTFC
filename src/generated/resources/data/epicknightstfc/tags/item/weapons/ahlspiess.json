@@ -1,0 +1,20 @@
+{
+  "replace": false,
+  "values": [
+    "magistuarmory:copper_ahlspiess",
+    "magistuarmory:bronze_ahlspiess",
+    "magistuarmory:iron_ahlspiess",
+    "magistuarmory:steel_ahlspiess",
+    "magistuarmory:netherite_ahlspiess",
+    "magistuarmory:wood_ahlspiess",
+    "magistuarmory:stone_ahlspiess",
+    "magistuarmory:gold_ahlspiess",
+    "magistuarmory:diamond_ahlspiess",
+    "magistuarmory:silver_ahlspiess",
+    "epicknightstfc:bismuth_bronze_ahlspiess",
+    "epicknightstfc:black_bronze_ahlspiess",
+    "epicknightstfc:black_steel_ahlspiess",
+    "epicknightstfc:blue_steel_ahlspiess",
+    "epicknightstfc:red_steel_ahlspiess"
+  ]
+}

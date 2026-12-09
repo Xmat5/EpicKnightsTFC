@@ -1,0 +1,29 @@
+{
+  "type": "tfc:advanced_shaped_crafting",
+  "pattern": [
+    " T ",
+    " P ",
+    " T "
+  ],
+  "key": {
+    "T": {
+      "item": "tfc:metal/ingot/copper"
+    },
+    "P": {
+      "item": "magistuarmory:wood_kiteshield"
+    }
+  },
+  "result": {
+    "modifiers": [
+      {
+        "type": "tfc:copy_forging_bonus"
+      }
+    ],
+    "stack": {
+      "count": 1,
+      "id": "magistuarmory:copper_kiteshield"
+    }
+  },
+  "input_row": 0,
+  "input_column": 0
+}

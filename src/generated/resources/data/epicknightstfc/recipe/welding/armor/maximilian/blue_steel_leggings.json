@@ -1,0 +1,15 @@
+{
+  "type": "tfc:welding",
+  "first_input": {
+    "item": "epicknightstfc:blue_steel_maximilian_pants"
+  },
+  "second_input": {
+    "item": "epicknightstfc:blue_steel_maximilian_knees"
+  },
+  "tier": 6,
+  "result": {
+    "count": 1,
+    "id": "epicknightstfc:blue_steel_maximilian_leggings"
+  },
+  "bonus": "copy_worst"
+}

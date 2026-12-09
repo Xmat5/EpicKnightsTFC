@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "bb ",
+    " a ",
+    "   "
+  ],
+  "key": {
+    "a": {
+      "tag": "c:nuggets/bismuth_bronze"
+    },
+    "b": {
+      "item": "minecraft:string"
+    }
+  },
+  "result": {
+    "count": 1,
+    "id": "epicknightstfc:bismuth_bronze_hair_plume_decoration"
+  }
+}

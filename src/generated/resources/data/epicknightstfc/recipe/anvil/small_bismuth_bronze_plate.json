@@ -1,0 +1,16 @@
+{
+  "type": "tfc:anvil",
+  "ingredient": {
+    "item": "epicknightstfc:bismuth_bronze_plate"
+  },
+  "result": {
+    "count": 7,
+    "id": "epicknightstfc:small_bismuth_bronze_plate"
+  },
+  "tier": 2,
+  "rules": [
+    "hit_third_last",
+    "hit_second_last",
+    "hit_last"
+  ]
+}

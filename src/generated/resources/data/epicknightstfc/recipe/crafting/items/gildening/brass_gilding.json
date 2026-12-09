@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " i ",
+    " p ",
+    "   "
+  ],
+  "key": {
+    "i": {
+      "tag": "c:ingots/brass"
+    },
+    "p": {
+      "tag": "magistuarmory:small_plates/steel"
+    }
+  },
+  "result": {
+    "count": 1,
+    "id": "epicknightstfc:brass_gilding_template"
+  }
+}

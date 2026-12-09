@@ -1,0 +1,16 @@
+{
+  "type": "tfc:anvil",
+  "ingredient": {
+    "item": "tfc:metal/sheet/steel"
+  },
+  "result": {
+    "count": 1,
+    "id": "epicknightstfc:halfarmor_helmet_unfinished"
+  },
+  "tier": 4,
+  "rules": [
+    "bend_last",
+    "upset_not_last",
+    "shrink_any"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "ingredient": [
+    {
+      "item": "epicknightstfc:black_steel_maximilian_boots"
+    },
+    {
+      "item": "epicknightstfc:black_steel_maximilian_leggings"
+    },
+    {
+      "item": "epicknightstfc:black_steel_maximilian_chestplate"
+    },
+    {
+      "item": "epicknightstfc:black_steel_maximilian_helmet"
+    }
+  ],
+  "piercing": 16.0,
+  "slashing": 13.0,
+  "crushing": 13.0
+}

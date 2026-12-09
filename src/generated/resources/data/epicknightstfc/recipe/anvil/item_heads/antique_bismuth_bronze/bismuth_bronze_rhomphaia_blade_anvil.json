@@ -1,0 +1,16 @@
+{
+  "type": "tfc:anvil",
+  "ingredient": {
+    "item": "tfc:metal/double_ingot/bismuth_bronze"
+  },
+  "result": {
+    "count": 1,
+    "id": "epicknightstfc:bismuth_bronze_rhomphaia_blade"
+  },
+  "tier": 2,
+  "rules": [
+    "draw_last",
+    "hit_not_last",
+    "bend_any"
+  ]
+}

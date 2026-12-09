@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "bbb",
+    "aaa",
+    "   "
+  ],
+  "key": {
+    "a": {
+      "tag": "c:nuggets/bismuth_bronze"
+    },
+    "b": {
+      "item": "minecraft:feather"
+    }
+  },
+  "result": {
+    "count": 1,
+    "id": "epicknightstfc:bismuth_bronze_roman_feathers_decoration"
+  }
+}

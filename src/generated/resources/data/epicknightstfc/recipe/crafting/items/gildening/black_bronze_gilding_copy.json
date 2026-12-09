@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " i ",
+    " t ",
+    "   "
+  ],
+  "key": {
+    "i": {
+      "tag": "c:ingots/black_bronze"
+    },
+    "t": {
+      "item": "epicknightstfc:black_bronze_gilding_template"
+    }
+  },
+  "result": {
+    "count": 2,
+    "id": "epicknightstfc:black_bronze_gilding_template"
+  }
+}

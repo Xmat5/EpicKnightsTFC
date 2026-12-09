@@ -1,0 +1,17 @@
+{
+  "type": "tfc:anvil",
+  "ingredient": {
+    "item": "tfc:metal/double_ingot/steel"
+  },
+  "result": {
+    "count": 1,
+    "id": "epicknightstfc:steel_lucerne_hammer_head"
+  },
+  "tier": 4,
+  "rules": [
+    "punch_last",
+    "shrink_not_last",
+    "draw_any"
+  ],
+  "apply_bonus": true
+}

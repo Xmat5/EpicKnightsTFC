@@ -1,0 +1,6 @@
+{
+  "parent": "item/generated",
+  "textures": {
+    "layer0": "epicknightstfc:item/bismuth_bronze_murmillo_helm"
+  }
+}

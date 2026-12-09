@@ -1,0 +1,17 @@
+{
+  "type": "tfc:anvil",
+  "ingredient": {
+    "item": "tfc:metal/double_ingot/blue_steel"
+  },
+  "result": {
+    "count": 1,
+    "id": "epicknightstfc:blue_steel_lochaber_axe_blade"
+  },
+  "tier": 6,
+  "rules": [
+    "punch_last",
+    "hit_not_last",
+    "bend_any"
+  ],
+  "apply_bonus": true
+}

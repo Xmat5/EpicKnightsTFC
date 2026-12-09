@@ -1,0 +1,127 @@
+{
+  "ingredient": [
+    {
+      "item": "epicknightstfc:black_bronze_attic_helmet"
+    },
+    {
+      "item": "epicknightstfc:black_bronze_beotian_helmet"
+    },
+    {
+      "item": "epicknightstfc:black_bronze_bell_cuirass"
+    },
+    {
+      "item": "epicknightstfc:black_bronze_ridge_helmet"
+    },
+    {
+      "item": "epicknightstfc:black_bronze_coolus"
+    },
+    {
+      "item": "epicknightstfc:black_bronze_intercisa"
+    },
+    {
+      "item": "epicknightstfc:black_bronze_melos"
+    },
+    {
+      "item": "epicknightstfc:black_bronze_pilos"
+    },
+    {
+      "item": "epicknightstfc:black_bronze_pilos_closet"
+    },
+    {
+      "item": "epicknightstfc:black_bronze_montefortino_helmet"
+    },
+    {
+      "item": "epicknightstfc:black_bronze_muscle_cuirass"
+    },
+    {
+      "item": "epicknightstfc:black_bronze_niederbieber_helmet"
+    },
+    {
+      "item": "epicknightstfc:black_bronze_phrygian_helmet"
+    },
+    {
+      "item": "epicknightstfc:black_bronze_squamata"
+    },
+    {
+      "item": "epicknightstfc:black_bronze_roman_parade_helmet"
+    },
+    {
+      "item": "epicknightstfc:black_bronze_apulo_corinthian_helmet"
+    },
+    {
+      "item": "epicknightstfc:black_bronze_chalcidian_helmet"
+    },
+    {
+      "item": "epicknightstfc:black_bronze_corinthian_helmet"
+    },
+    {
+      "item": "epicknightstfc:black_bronze_greek_greaves"
+    },
+    {
+      "item": "epicknightstfc:black_bronze_illirian_helmet"
+    },
+    {
+      "item": "epicknightstfc:black_bronze_murmillo_helmet"
+    },
+    {
+      "item": "epicknightstfc:black_bronze_open_attic_helmet"
+    },
+    {
+      "item": "epicknightstfc:black_bronze_provocator_helmet"
+    },
+    {
+      "item": "epicknightstfc:black_bronze_secutor_helmet"
+    },
+    {
+      "item": "epicknightstfc:black_bronze_thracian_helmet"
+    },
+    {
+      "item": "epicknightstfc:black_bronze_cardiophylax"
+    },
+    {
+      "item": "epicknightstfc:black_bronze_scale_thorax"
+    },
+    {
+      "item": "epicknightstfc:black_bronze_kuban_helmet"
+    },
+    {
+      "item": "epicknightstfc:black_bronze_scythian_scale_thorax"
+    },
+    {
+      "item": "epicknightstfc:black_bronze_scythian_scale_helmet"
+    },
+    {
+      "item": "epicknightstfc:black_bronze_roman_greaves"
+    },
+    {
+      "item": "epicknightstfc:black_bronze_celtic_montefortino_helmet"
+    },
+    {
+      "item": "epicknightstfc:black_bronze_la_gorge_meillet"
+    },
+    {
+      "item": "epicknightstfc:black_bronze_waterloo_helmet"
+    },
+    {
+      "item": "epicknightstfc:black_bronze_left_gladiator_shoulder_pad_decoration"
+    },
+    {
+      "item": "epicknightstfc:black_bronze_right_gladiator_shoulder_pad_decoration"
+    },
+    {
+      "item": "epicknightstfc:black_bronze_left_hand_manika_decoration"
+    },
+    {
+      "item": "epicknightstfc:black_bronze_right_hand_manika_decoration"
+    },
+    {
+      "item": "epicknightstfc:black_bronze_officer_squamata"
+    },
+    {
+      "item": "epicknightstfc:black_bronze_scythian_attic_helmet"
+    }
+  ],
+  "piercing": 5.0,
+  "slashing": 3.0,
+  "crushing": 3.0
+}

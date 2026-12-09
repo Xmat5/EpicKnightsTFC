@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    "antiquelegacy:iron_kopis",
+    "epicknightstfc:bronze_kopis",
+    "epicknightstfc:bismuth_bronze_kopis",
+    "epicknightstfc:black_bronze_kopis"
+  ]
+}

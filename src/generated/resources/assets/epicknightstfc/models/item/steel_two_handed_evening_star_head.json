@@ -1,0 +1,6 @@
+{
+  "parent": "item/generated",
+  "textures": {
+    "layer0": "epicknightstfc:item/steel_two_handed_evening_star_head"
+  }
+}

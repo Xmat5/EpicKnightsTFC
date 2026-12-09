@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "a a",
+    "ccc",
+    "bbb"
+  ],
+  "key": {
+    "a": {
+      "tag": "c:nuggets/bismuth_bronze"
+    },
+    "b": {
+      "item": "minecraft:leather"
+    },
+    "c": {
+      "item": "epicknightstfc:bismuth_bronze_lamellar_rows"
+    }
+  },
+  "result": {
+    "count": 1,
+    "id": "epicknightstfc:bismuth_bronze_scythian_scale_thorax"
+  }
+}

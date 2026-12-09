@@ -1,0 +1,17 @@
+{
+  "type": "tfc:anvil",
+  "ingredient": {
+    "tag": "c:double_sheets/bronze"
+  },
+  "result": {
+    "count": 1,
+    "id": "epicknightstfc:bronze_muscle_cuirass_lower_part"
+  },
+  "tier": 2,
+  "rules": [
+    "hit_last",
+    "hit_second_last",
+    "upset_third_last"
+  ],
+  "apply_bonus": true
+}

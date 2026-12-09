@@ -1,0 +1,20 @@
+{
+  "type": "tfc:sewing",
+  "stitches": [
+    "    ##   ",
+    "  ####   ",
+    "  ## ##  ",
+    "   ####  ",
+    "   ##    "
+  ],
+  "squares": [
+    " BBBWBB ",
+    " BWWWBB ",
+    " BBWWWB ",
+    " BBWBBB "
+  ],
+  "result": {
+    "count": 1,
+    "id": "magistuarmory:sun_pattern"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "bbb",
+    "aaa",
+    "bbb"
+  ],
+  "key": {
+    "a": {
+      "tag": "magistuarmory:leather_strips"
+    },
+    "b": {
+      "item": "epicknightstfc:small_black_bronze_plate"
+    }
+  },
+  "result": {
+    "count": 1,
+    "id": "epicknightstfc:black_bronze_lamellar_rows"
+  }
+}

@@ -1,0 +1,685 @@
+[
+  {
+    "target": "iron_messer_sword_blade",
+    "source": "epicknightstfc:item/iron_kopis_blade",
+    "mode": "copy",
+    "note": "no messer blade exists in any metal; closest shape is the kopis blade, a curved single-edged blade",
+    "group": "route"
+  },
+  {
+    "target": "steel_barbed_club_head",
+    "source": "epicknightstfc:item/steel_morningstar_head",
+    "mode": "copy",
+    "note": "no barbed club head exists in any metal; closest shape is the morningstar head",
+    "group": "route"
+  },
+  {
+    "target": "steel_pitchfork_head",
+    "source": "epicknightstfc:item/iron_retiarius_head",
+    "mode": "recolour",
+    "to": "steel",
+    "note": "no pitchfork head exists in any metal; recoloured from the iron retiarius head, the closest shape (a pronged fork)",
+    "group": "route"
+  },
+  {
+    "target": "steel_arming_sword_type_xiii_blade",
+    "source": "epicknightstfc:item/steel_short_sword_blade",
+    "mode": "copy",
+    "note": "no Steel Arming Sword Type XIII blade exists; copied from the Steel Short Sword Blade, the closest original weapon type",
+    "group": "addon"
+  },
+  {
+    "target": "steel_arming_sword_type_xiv_blade",
+    "source": "epicknightstfc:item/steel_short_sword_blade",
+    "mode": "copy",
+    "note": "no Steel Arming Sword Type XIV blade exists; copied from the Steel Short Sword Blade, the closest original weapon type",
+    "group": "addon"
+  },
+  {
+    "target": "steel_arming_sword_type_xv_blade",
+    "source": "epicknightstfc:item/steel_short_sword_blade",
+    "mode": "copy",
+    "note": "no Steel Arming Sword Type XV blade exists; copied from the Steel Short Sword Blade, the closest original weapon type",
+    "group": "addon"
+  },
+  {
+    "target": "steel_bar_mace_head",
+    "source": "epicknightstfc:item/steel_morningstar_head",
+    "mode": "copy",
+    "note": "no Steel Bar Mace head exists; copied from the Steel Morningstar Head, the closest original weapon type",
+    "group": "addon"
+  },
+  {
+    "target": "steel_battleaxe_blade",
+    "source": "epicknightstfc:item/steel_lochaber_axe_blade",
+    "mode": "copy",
+    "note": "no Steel Battleaxe blade exists; copied from the Steel Lochaber Axe Blade, the closest original weapon type",
+    "group": "addon"
+  },
+  {
+    "target": "steel_billhook_head",
+    "source": "epicknightstfc:item/steel_guisarme_head",
+    "mode": "copy",
+    "note": "no Steel Billhook head exists; copied from the Steel Guisarme Head, the closest original weapon type",
+    "group": "addon"
+  },
+  {
+    "target": "steel_boar_spear_head",
+    "source": "epicknightstfc:item/steel_ranseur_head",
+    "mode": "copy",
+    "note": "no Steel Boar Spear head exists; copied from the Steel Ranseur Head, the closest original weapon type",
+    "group": "addon"
+  },
+  {
+    "target": "steel_bollock_dagger_blade",
+    "source": "epicknightstfc:item/steel_stiletto_blade",
+    "mode": "copy",
+    "note": "no Steel Bollock Dagger blade exists; copied from the Steel Stiletto Blade, the closest original weapon type",
+    "group": "addon"
+  },
+  {
+    "target": "steel_broadaxe_blade",
+    "source": "epicknightstfc:item/steel_lochaber_axe_blade",
+    "mode": "copy",
+    "note": "no Steel Broadaxe blade exists; copied from the Steel Lochaber Axe Blade, the closest original weapon type",
+    "group": "addon"
+  },
+  {
+    "target": "steel_cavalry_sabre_blade",
+    "source": "epicknightstfc:item/iron_rhomphaia_blade",
+    "mode": "recolour",
+    "note": "no Steel Cavalry Sabre blade exists; recoloured from the iron rhomphaia blade, the closest shape (a long curved blade)",
+    "to": "steel",
+    "group": "addon"
+  },
+  {
+    "target": "steel_crow_beak_head",
+    "source": "epicknightstfc:item/steel_lucerne_hammer_head",
+    "mode": "copy",
+    "note": "no Steel Crow's Beak head exists; copied from the Steel Lucerne Hammer Head, the closest original weapon type",
+    "group": "addon"
+  },
+  {
+    "target": "steel_cutlass_blade",
+    "source": "epicknightstfc:item/iron_kopis_blade",
+    "mode": "recolour",
+    "note": "no Steel Cutlass blade exists; recoloured from the iron kopis blade, the closest shape (a curved single-edged blade)",
+    "to": "steel",
+    "group": "addon"
+  },
+  {
+    "target": "steel_dagger_blade",
+    "source": "epicknightstfc:item/steel_stiletto_blade",
+    "mode": "copy",
+    "note": "no Steel Dagger blade exists; copied from the Steel Stiletto Blade, the closest original weapon type",
+    "group": "addon"
+  },
+  {
+    "target": "steel_daneaxe_blade",
+    "source": "epicknightstfc:item/steel_lochaber_axe_blade",
+    "mode": "copy",
+    "note": "no Steel Daneaxe blade exists; copied from the Steel Lochaber Axe Blade, the closest original weapon type",
+    "group": "addon"
+  },
+  {
+    "target": "steel_english_poleaxe_head",
+    "source": "epicknightstfc:item/steel_concave_halberd_head",
+    "mode": "copy",
+    "note": "no Steel English Poleaxe head exists; copied from the Steel Concave Halberd Blade, the closest original weapon type",
+    "group": "addon"
+  },
+  {
+    "target": "steel_executioners_sword_blade",
+    "source": "epicknightstfc:item/steel_claymore_blade",
+    "mode": "copy",
+    "note": "no Steel Executioners Sword blade exists; copied from the Steel Claymore Blade, the closest original weapon type",
+    "group": "addon"
+  },
+  {
+    "target": "steel_falchion_blade",
+    "source": "epicknightstfc:item/iron_kopis_blade",
+    "mode": "recolour",
+    "note": "no Steel Falchion blade exists; recoloured from the iron kopis blade, the closest shape (a curved single-edged blade)",
+    "to": "steel",
+    "group": "addon"
+  },
+  {
+    "target": "steel_fauchard_head",
+    "source": "epicknightstfc:item/steel_guisarme_head",
+    "mode": "copy",
+    "note": "no Steel Fauchard head exists; copied from the Steel Guisarme Head, the closest original weapon type",
+    "group": "addon"
+  },
+  {
+    "target": "steel_feder_blade",
+    "source": "epicknightstfc:item/steel_bastard_sword_blade",
+    "mode": "copy",
+    "note": "no Steel Feder blade exists; copied from the Steel Bastard Sword Blade, the closest original weapon type",
+    "group": "addon"
+  },
+  {
+    "target": "steel_francisca_axe_blade",
+    "source": "epicknightstfc:item/steel_lochaber_axe_blade",
+    "mode": "copy",
+    "note": "no Steel Francisca Axe blade exists; copied from the Steel Lochaber Axe Blade, the closest original weapon type",
+    "group": "addon"
+  },
+  {
+    "target": "steel_french_halberd_head",
+    "source": "epicknightstfc:item/steel_concave_halberd_head",
+    "mode": "copy",
+    "note": "no Steel French Halberd head exists; copied from the Steel Concave Halberd Blade, the closest original weapon type",
+    "group": "addon"
+  },
+  {
+    "target": "steel_gallowglass_axe_blade",
+    "source": "epicknightstfc:item/steel_lochaber_axe_blade",
+    "mode": "copy",
+    "note": "no Steel Gallowglass Axe blade exists; copied from the Steel Lochaber Axe Blade, the closest original weapon type",
+    "group": "addon"
+  },
+  {
+    "target": "steel_german_greatsword_blade",
+    "source": "epicknightstfc:item/steel_zweihander_blade",
+    "mode": "copy",
+    "note": "no Steel German Greatsword blade exists; copied from the Steel Zweihander Blade, the closest original weapon type",
+    "group": "addon"
+  },
+  {
+    "target": "steel_glaive_blade",
+    "source": "epicknightstfc:item/steel_ahlspiess_blade",
+    "mode": "copy",
+    "note": "no Steel Glaive blade exists; copied from the Steel Ahlspiess Blade, the closest original weapon type",
+    "group": "addon"
+  },
+  {
+    "target": "steel_goedendag_blade",
+    "source": "epicknightstfc:item/steel_stiletto_blade",
+    "mode": "copy",
+    "note": "no Steel Goedendag blade exists; copied from the Steel Stiletto Blade, the closest original weapon type",
+    "group": "addon"
+  },
+  {
+    "target": "steel_grand_falchion_blade",
+    "source": "epicknightstfc:item/steel_claymore_blade",
+    "mode": "copy",
+    "note": "no Steel Grand Falchion blade exists; copied from the Steel Claymore Blade, the closest original weapon type",
+    "group": "addon"
+  },
+  {
+    "target": "steel_hammer_spear_head",
+    "source": "epicknightstfc:item/steel_lucerne_hammer_head",
+    "mode": "copy",
+    "note": "no Steel Hammer Spear head exists; copied from the Steel Lucerne Hammer Head, the closest original weapon type",
+    "group": "addon"
+  },
+  {
+    "target": "steel_italian_poleaxe_head",
+    "source": "epicknightstfc:item/steel_concave_halberd_head",
+    "mode": "copy",
+    "note": "no Steel Italian Poleaxe head exists; copied from the Steel Concave Halberd Blade, the closest original weapon type",
+    "group": "addon"
+  },
+  {
+    "target": "steel_king_sword_blade",
+    "source": "epicknightstfc:item/steel_claymore_blade",
+    "mode": "copy",
+    "note": "no King's Sword blade exists; copied from the Steel Claymore Blade, the closest original weapon type",
+    "group": "addon"
+  },
+  {
+    "target": "steel_lance_blade",
+    "source": "epicknightstfc:item/steel_stiletto_blade",
+    "mode": "copy",
+    "note": "no Steel Lance blade exists; copied from the Steel Stiletto Blade, the closest original weapon type",
+    "group": "addon"
+  },
+  {
+    "target": "steel_long_seax_blade",
+    "source": "epicknightstfc:item/steel_bastard_sword_blade",
+    "mode": "copy",
+    "note": "no Steel Long Seax blade exists; copied from the Steel Bastard Sword Blade, the closest original weapon type",
+    "group": "addon"
+  },
+  {
+    "target": "steel_longsword_blade",
+    "source": "epicknightstfc:item/steel_bastard_sword_blade",
+    "mode": "copy",
+    "note": "no Steel Longsword blade exists; copied from the Steel Bastard Sword Blade, the closest original weapon type",
+    "group": "addon"
+  },
+  {
+    "target": "steel_maciejowski_messer_blade",
+    "source": "epicknightstfc:item/iron_kopis_blade",
+    "mode": "recolour",
+    "note": "no Steel Maciejowski Messer blade exists; recoloured from the iron kopis blade, the closest shape (a curved single-edged blade)",
+    "to": "steel",
+    "group": "addon"
+  },
+  {
+    "target": "steel_messer_sword_blade",
+    "source": "epicknightstfc:item/iron_kopis_blade",
+    "mode": "recolour",
+    "note": "no Steel Messer Sword blade exists; recoloured from the iron kopis blade, the closest shape (a curved single-edged blade)",
+    "to": "steel",
+    "group": "addon"
+  },
+  {
+    "target": "steel_military_fork_head",
+    "source": "epicknightstfc:item/iron_retiarius_head",
+    "mode": "recolour",
+    "note": "no Steel Military Fork head exists; recoloured from the iron retiarius head, the closest shape (a pronged fork)",
+    "to": "steel",
+    "group": "addon"
+  },
+  {
+    "target": "steel_parrying_dagger_blade",
+    "source": "epicknightstfc:item/steel_stiletto_blade",
+    "mode": "copy",
+    "note": "no Steel Parrying Dagger blade exists; copied from the Steel Stiletto Blade, the closest original weapon type",
+    "group": "addon"
+  },
+  {
+    "target": "steel_partisan_head",
+    "source": "epicknightstfc:item/steel_ranseur_head",
+    "mode": "copy",
+    "note": "no Steel Partisan head exists; copied from the Steel Ranseur Head, the closest original weapon type",
+    "group": "addon"
+  },
+  {
+    "target": "steel_rapier_blade",
+    "source": "epicknightstfc:item/steel_estoc_blade",
+    "mode": "copy",
+    "note": "no Steel Rapier blade exists; copied from the Steel Estoc Blade, the closest original weapon type",
+    "group": "addon"
+  },
+  {
+    "target": "steel_rondel_dagger_blade",
+    "source": "epicknightstfc:item/steel_stiletto_blade",
+    "mode": "copy",
+    "note": "no Steel Rondel Dagger blade exists; copied from the Steel Stiletto Blade, the closest original weapon type",
+    "group": "addon"
+  },
+  {
+    "target": "steel_round_mace_head",
+    "source": "epicknightstfc:item/steel_heavy_mace_head",
+    "mode": "copy",
+    "note": "no Steel Round Mace head exists; copied from the Steel Heavy Mace Head, the closest original weapon type",
+    "group": "addon"
+  },
+  {
+    "target": "steel_sabre_blade",
+    "source": "epicknightstfc:item/iron_rhomphaia_blade",
+    "mode": "recolour",
+    "note": "no Steel Sabre blade exists; recoloured from the iron rhomphaia blade, the closest shape (a long curved blade)",
+    "to": "steel",
+    "group": "addon"
+  },
+  {
+    "target": "steel_saxon_sword_blade",
+    "source": "epicknightstfc:item/steel_short_sword_blade",
+    "mode": "copy",
+    "note": "no Steel Saxon Sword blade exists; copied from the Steel Short Sword Blade, the closest original weapon type",
+    "group": "addon"
+  },
+  {
+    "target": "steel_scimitar_blade",
+    "source": "epicknightstfc:item/iron_rhomphaia_blade",
+    "mode": "recolour",
+    "note": "no Steel Scimitar blade exists; recoloured from the iron rhomphaia blade, the closest shape (a long curved blade)",
+    "to": "steel",
+    "group": "addon"
+  },
+  {
+    "target": "steel_scythe_head",
+    "source": "epicknightstfc:item/iron_sica_blade",
+    "mode": "recolour",
+    "note": "no Steel Scythe head exists; recoloured from the iron sica blade, the closest shape (a crescent blade)",
+    "to": "steel",
+    "group": "addon"
+  },
+  {
+    "target": "steel_short_seax_blade",
+    "source": "epicknightstfc:item/steel_short_sword_blade",
+    "mode": "copy",
+    "note": "no Steel Short Seax blade exists; copied from the Steel Short Sword Blade, the closest original weapon type",
+    "group": "addon"
+  },
+  {
+    "target": "steel_short_spear_blade",
+    "source": "epicknightstfc:item/steel_stiletto_blade",
+    "mode": "copy",
+    "note": "no Steel Short Spear blade exists; copied from the Steel Stiletto Blade, the closest original weapon type",
+    "group": "addon"
+  },
+  {
+    "target": "steel_sickle_blade",
+    "source": "epicknightstfc:item/iron_sica_blade",
+    "mode": "recolour",
+    "note": "no Steel Sickle blade exists; recoloured from the iron sica blade, the closest shape (a crescent blade)",
+    "to": "steel",
+    "group": "addon"
+  },
+  {
+    "target": "steel_sidesword_blade",
+    "source": "epicknightstfc:item/steel_estoc_blade",
+    "mode": "copy",
+    "note": "no Steel Sidesword blade exists; copied from the Steel Estoc Blade, the closest original weapon type",
+    "group": "addon"
+  },
+  {
+    "target": "steel_swiss_halberd_head",
+    "source": "epicknightstfc:item/steel_concave_halberd_head",
+    "mode": "copy",
+    "note": "no Steel Swiss Halberd head exists; copied from the Steel Concave Halberd Blade, the closest original weapon type",
+    "group": "addon"
+  },
+  {
+    "target": "steel_swordbreaker_blade",
+    "source": "epicknightstfc:item/steel_stiletto_blade",
+    "mode": "copy",
+    "note": "no Steel Swordbreaker blade exists; copied from the Steel Stiletto Blade, the closest original weapon type",
+    "group": "addon"
+  },
+  {
+    "target": "steel_two_handed_evening_star_head",
+    "source": "epicknightstfc:item/steel_morningstar_head",
+    "mode": "copy",
+    "note": "no Steel Two Handed Evening Star head exists; copied from the Steel Morningstar Head, the closest original weapon type",
+    "group": "addon"
+  },
+  {
+    "target": "steel_two_handed_messer_blade",
+    "source": "epicknightstfc:item/steel_claymore_blade",
+    "mode": "copy",
+    "note": "no Steel Two Handed Messer blade exists; copied from the Steel Claymore Blade, the closest original weapon type",
+    "group": "addon"
+  },
+  {
+    "target": "steel_voulge_blade",
+    "source": "epicknightstfc:item/steel_lochaber_axe_blade",
+    "mode": "copy",
+    "note": "no Steel Voulge blade exists; copied from the Steel Lochaber Axe Blade, the closest original weapon type",
+    "group": "addon"
+  },
+  {
+    "target": "steel_war_axe_blade",
+    "source": "epicknightstfc:item/steel_lochaber_axe_blade",
+    "mode": "copy",
+    "note": "no Steel War Axe blade exists; copied from the Steel Lochaber Axe Blade, the closest original weapon type",
+    "group": "addon"
+  },
+  {
+    "target": "steel_war_hammer_head",
+    "source": "epicknightstfc:item/steel_heavy_war_hammer_head",
+    "mode": "copy",
+    "note": "no Steel War Hammer head exists; copied from the Steel Heavy War Hammer Head, the closest original weapon type",
+    "group": "addon"
+  },
+  {
+    "target": "steel_welsh_guisarme_head",
+    "source": "epicknightstfc:item/steel_guisarme_head",
+    "mode": "copy",
+    "note": "no Steel Welsh Guisarme head exists; copied from the Steel Guisarme Head, the closest original weapon type",
+    "group": "addon"
+  },
+  {
+    "target": "avant_knees",
+    "source": "epicknightstfc:item/knight_knees",
+    "mode": "copy",
+    "note": "new knees part; copied from the knight knees",
+    "group": "addon"
+  },
+  {
+    "target": "burgundian_kettlehat_brim",
+    "source": "epicknightstfc:item/platemail_helmet_unfinished",
+    "mode": "copy",
+    "note": "new brim part; copied from the kettle hat's unfinished helmet",
+    "group": "addon"
+  },
+  {
+    "target": "cabasset_brim",
+    "source": "epicknightstfc:item/platemail_helmet_unfinished",
+    "mode": "copy",
+    "note": "new brim part; copied from the kettle hat's unfinished helmet",
+    "group": "addon"
+  },
+  {
+    "target": "chapel_brim",
+    "source": "epicknightstfc:item/platemail_helmet_unfinished",
+    "mode": "copy",
+    "note": "new brim part; copied from the kettle hat's unfinished helmet",
+    "group": "addon"
+  },
+  {
+    "target": "closed_barbute_visor",
+    "source": "epicknightstfc:item/knight_visor",
+    "mode": "copy",
+    "note": "new visor part; copied from the armet visor",
+    "group": "addon"
+  },
+  {
+    "target": "early_cabasset_brim",
+    "source": "epicknightstfc:item/platemail_helmet_unfinished",
+    "mode": "copy",
+    "note": "new brim part; copied from the kettle hat's unfinished helmet",
+    "group": "addon"
+  },
+  {
+    "target": "engraved_arms",
+    "source": "epicknightstfc:item/knight_arms",
+    "mode": "copy",
+    "note": "new arms part; copied from the knight arms",
+    "group": "addon"
+  },
+  {
+    "target": "engraved_close_visor",
+    "source": "epicknightstfc:item/knight_visor",
+    "mode": "copy",
+    "note": "new visor part; copied from the armet visor",
+    "group": "addon"
+  },
+  {
+    "target": "grilled_visor",
+    "source": "epicknightstfc:item/knight_visor",
+    "mode": "copy",
+    "note": "new visor part; copied from the armet visor",
+    "group": "addon"
+  },
+  {
+    "target": "late_burgonet_brim",
+    "source": "epicknightstfc:item/platemail_helmet_unfinished",
+    "mode": "copy",
+    "note": "new brim part; copied from the kettle hat's unfinished helmet",
+    "group": "addon"
+  },
+  {
+    "target": "late_kettlehat_brim",
+    "source": "epicknightstfc:item/platemail_helmet_unfinished",
+    "mode": "copy",
+    "note": "new brim part; copied from the kettle hat's unfinished helmet",
+    "group": "addon"
+  },
+  {
+    "target": "light_burgonet_brim",
+    "source": "epicknightstfc:item/platemail_helmet_unfinished",
+    "mode": "copy",
+    "note": "new brim part; copied from the kettle hat's unfinished helmet",
+    "group": "addon"
+  },
+  {
+    "target": "mamluk_brim",
+    "source": "epicknightstfc:item/platemail_helmet_unfinished",
+    "mode": "copy",
+    "note": "new brim part; copied from the kettle hat's unfinished helmet",
+    "group": "addon"
+  },
+  {
+    "target": "morion_brim",
+    "source": "epicknightstfc:item/platemail_helmet_unfinished",
+    "mode": "copy",
+    "note": "new brim part; copied from the kettle hat's unfinished helmet",
+    "group": "addon"
+  },
+  {
+    "target": "sugarloaf_visor",
+    "source": "epicknightstfc:item/knight_visor",
+    "mode": "copy",
+    "note": "new visor part; copied from the armet visor",
+    "group": "addon"
+  },
+  {
+    "target": "articulated_arms",
+    "source": "epicknightstfc:item/knight_arms",
+    "mode": "copy",
+    "note": "new arms part; copied from the knight arms",
+    "group": "addon"
+  },
+  {
+    "target": "avant_arms",
+    "source": "epicknightstfc:item/knight_arms",
+    "mode": "copy",
+    "note": "new arms part; copied from the knight arms",
+    "group": "addon"
+  },
+  {
+    "target": "bicoque_visor",
+    "source": "epicknightstfc:item/knight_visor",
+    "mode": "copy",
+    "note": "new visor part; copied from the armet visor",
+    "group": "addon"
+  },
+  {
+    "target": "british_armet_visor",
+    "source": "epicknightstfc:item/knight_visor",
+    "mode": "copy",
+    "note": "new visor part; copied from the armet visor",
+    "group": "addon"
+  },
+  {
+    "target": "close_visor",
+    "source": "epicknightstfc:item/knight_visor",
+    "mode": "copy",
+    "note": "new visor part; copied from the armet visor",
+    "group": "addon"
+  },
+  {
+    "target": "coat_of_plates_sabatons",
+    "source": "epicknightstfc:item/knight_pants",
+    "mode": "copy",
+    "note": "new sabatons part; copied from the knight pants",
+    "group": "addon"
+  },
+  {
+    "target": "coat_of_plates_arms",
+    "source": "epicknightstfc:item/knight_arms",
+    "mode": "copy",
+    "note": "new arms part; copied from the knight arms",
+    "group": "addon"
+  },
+  {
+    "target": "cuman_captain_visor",
+    "source": "epicknightstfc:item/knight_visor",
+    "mode": "copy",
+    "note": "new visor part; copied from the armet visor",
+    "group": "addon"
+  },
+  {
+    "target": "english_knight_arms",
+    "source": "epicknightstfc:item/knight_arms",
+    "mode": "copy",
+    "note": "new arms part; copied from the knight arms",
+    "group": "addon"
+  },
+  {
+    "target": "greenwich_armet_visor",
+    "source": "epicknightstfc:item/knight_visor",
+    "mode": "copy",
+    "note": "new visor part; copied from the armet visor",
+    "group": "addon"
+  },
+  {
+    "target": "greenwich_arms",
+    "source": "epicknightstfc:item/knight_arms",
+    "mode": "copy",
+    "note": "new arms part; copied from the knight arms",
+    "group": "addon"
+  },
+  {
+    "target": "heavy_cuirassier_arms",
+    "source": "epicknightstfc:item/knight_arms",
+    "mode": "copy",
+    "note": "new arms part; copied from the knight arms",
+    "group": "addon"
+  },
+  {
+    "target": "klappvisor_bascinet_visor",
+    "source": "epicknightstfc:item/knight_visor",
+    "mode": "copy",
+    "note": "new visor part; copied from the armet visor",
+    "group": "addon"
+  },
+  {
+    "target": "kulah_khud_brim",
+    "source": "epicknightstfc:item/platemail_helmet_unfinished",
+    "mode": "copy",
+    "note": "new brim part; copied from the kettle hat's unfinished helmet",
+    "group": "addon"
+  },
+  {
+    "target": "late_bascinet_visor",
+    "source": "epicknightstfc:item/knight_visor",
+    "mode": "copy",
+    "note": "new visor part; copied from the armet visor",
+    "group": "addon"
+  },
+  {
+    "target": "late_greathelm_visor",
+    "source": "epicknightstfc:item/knight_visor",
+    "mode": "copy",
+    "note": "new visor part; copied from the armet visor",
+    "group": "addon"
+  },
+  {
+    "target": "lion_visor",
+    "source": "epicknightstfc:item/knight_visor",
+    "mode": "copy",
+    "note": "new visor part; copied from the armet visor",
+    "group": "addon"
+  },
+  {
+    "target": "milanese_armet_visor",
+    "source": "epicknightstfc:item/knight_visor",
+    "mode": "copy",
+    "note": "new visor part; copied from the armet visor",
+    "group": "addon"
+  },
+  {
+    "target": "pikeman_sabatons",
+    "source": "epicknightstfc:item/knight_pants",
+    "mode": "copy",
+    "note": "new sabatons part; copied from the knight pants",
+    "group": "addon"
+  },
+  {
+    "target": "pikeman_arms",
+    "source": "epicknightstfc:item/knight_arms",
+    "mode": "copy",
+    "note": "new arms part; copied from the knight arms",
+    "group": "addon"
+  },
+  {
+    "target": "steel_puff_and_slash_arms",
+    "source": "epicknightstfc:item/knight_arms",
+    "mode": "copy",
+    "note": "new arms part; copied from the knight arms",
+    "group": "addon"
+  },
+  {
+    "target": "sturmhaube_visor",
+    "source": "epicknightstfc:item/knight_visor",
+    "mode": "copy",
+    "note": "new visor part; copied from the armet visor",
+    "group": "addon"
+  }
+]

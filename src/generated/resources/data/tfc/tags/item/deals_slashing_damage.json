@@ -1,0 +1,25 @@
+{
+  "replace": false,
+  "values": [
+    "#epicknightstfc:weapons/bastardsword",
+    "#epicknightstfc:weapons/claymore",
+    "#epicknightstfc:weapons/concavehalberd",
+    "#epicknightstfc:weapons/estoc",
+    "#epicknightstfc:weapons/katzbalger",
+    "#epicknightstfc:weapons/lochaberaxe",
+    "#epicknightstfc:weapons/ranseur",
+    "#epicknightstfc:weapons/zweihander",
+    "#epicknightstfc:weapons/flamebladedsword",
+    "#epicknightstfc:weapons/antiquesword",
+    "#epicknightstfc:weapons/celticsword",
+    "#epicknightstfc:weapons/gladius",
+    "#epicknightstfc:weapons/republic_gladius",
+    "#epicknightstfc:weapons/spatha",
+    "#epicknightstfc:weapons/early_spatha",
+    "#epicknightstfc:weapons/rhomphaia",
+    "#epicknightstfc:weapons/kopis",
+    "#epicknightstfc:weapons/gladiator",
+    "#epicknightstfc:weapons/singleedged",
+    "#epicknightstfc:weapons/sica"
+  ]
+}

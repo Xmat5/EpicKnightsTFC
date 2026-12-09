@@ -1,0 +1,49 @@
+{
+  "ingredient": [
+    {
+      "item": "magistuarmoryaddon:ceremonial_kastenbrust_boots"
+    },
+    {
+      "item": "magistuarmoryaddon:ceremonial_kastenbrust_chestplate"
+    },
+    {
+      "item": "magistuarmoryaddon:dark_grand_bascinet"
+    },
+    {
+      "item": "magistuarmoryaddon:dark_kastenbrust_boots"
+    },
+    {
+      "item": "magistuarmoryaddon:dark_kastenbrust_chestplate"
+    },
+    {
+      "item": "magistuarmoryaddon:dark_kastenbrust_leggings"
+    },
+    {
+      "item": "magistuarmoryaddon:darkblued_kastenbrust_boots"
+    },
+    {
+      "item": "magistuarmoryaddon:darkblued_kastenbrust_chestplate"
+    },
+    {
+      "item": "magistuarmoryaddon:darkblued_kastenbrust_leggings"
+    },
+    {
+      "item": "magistuarmoryaddon:fully_gilded_grand_bascinet"
+    },
+    {
+      "item": "magistuarmoryaddon:fully_gilded_kastenbrust_boots"
+    },
+    {
+      "item": "magistuarmoryaddon:fully_gilded_kastenbrust_chestplate"
+    },
+    {
+      "item": "magistuarmoryaddon:fully_gilded_kastenbrust_leggings"
+    },
+    {
+      "item": "magistuarmoryaddon:gilded_grand_bascinet"
+    }
+  ],
+  "piercing": 6.5,
+  "slashing": 9.5,
+  "crushing": 8.5
+}

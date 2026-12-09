@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    "antiquelegacy:iron_gladius",
+    "epicknightstfc:bronze_gladius",
+    "epicknightstfc:bismuth_bronze_gladius",
+    "epicknightstfc:black_bronze_gladius"
+  ]
+}

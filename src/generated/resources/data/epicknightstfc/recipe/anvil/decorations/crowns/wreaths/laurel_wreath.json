@@ -1,0 +1,16 @@
+{
+  "type": "tfc:anvil",
+  "ingredient": {
+    "item": "tfc:metal/sheet/gold"
+  },
+  "result": {
+    "count": 1,
+    "id": "antiquelegacy:golden_laurel_wreath_decoration"
+  },
+  "tier": 1,
+  "rules": [
+    "hit_last",
+    "bend_second_last",
+    "bend_third_last"
+  ]
+}

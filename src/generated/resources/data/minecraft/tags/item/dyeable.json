@@ -1,0 +1,145 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "epicknightstfc:bismuth_bronze_crown_decoration",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:bismuth_bronze_greek_crest_decoration",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:bismuth_bronze_greek_high_crest_decoration",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:bismuth_bronze_hair_plume_decoration",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:bismuth_bronze_heddernheim_helmet",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:bismuth_bronze_iron_thorax",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:bismuth_bronze_officer_squamata",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:bismuth_bronze_roman_crest_alt_decoration",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:bismuth_bronze_roman_crest_decoration",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:bismuth_bronze_roman_feathers_decoration",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:bismuth_bronze_roman_two_feathers_decoration",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:bismuth_bronze_triple_feather_decoration",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:bismuth_bronze_two_hair_plumes_decoration",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:black_bronze_crown_decoration",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:black_bronze_greek_crest_decoration",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:black_bronze_greek_high_crest_decoration",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:black_bronze_hair_plume_decoration",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:black_bronze_heddernheim_helmet",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:black_bronze_iron_thorax",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:black_bronze_officer_squamata",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:black_bronze_roman_crest_alt_decoration",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:black_bronze_roman_crest_decoration",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:black_bronze_roman_feathers_decoration",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:black_bronze_roman_two_feathers_decoration",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:black_bronze_triple_feather_decoration",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:black_bronze_two_hair_plumes_decoration",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:black_steel_crown_decoration",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:blue_steel_crown_decoration",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:brass_crown_decoration",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:bronze_crown_decoration",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:copper_crown_decoration",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:red_steel_crown_decoration",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:rose_gold_crown_decoration",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:silver_crown_decoration",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:sterling_silver_crown_decoration",
+      "required": false
+    }
+  ]
+}

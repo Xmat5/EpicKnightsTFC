@@ -1,0 +1,16 @@
+{
+  "type": "tfc:anvil",
+  "ingredient": {
+    "item": "tfc:metal/double_sheet/bronze"
+  },
+  "result": {
+    "count": 1,
+    "id": "antiquelegacy:bronze_pilos"
+  },
+  "tier": 2,
+  "rules": [
+    "draw_last",
+    "bend_second_last",
+    "shrink_any"
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "d d",
+    "cac",
+    "bbb"
+  ],
+  "key": {
+    "a": {
+      "tag": "c:plates/bronze"
+    },
+    "b": {
+      "item": "minecraft:leather"
+    },
+    "c": {
+      "tag": "magistuarmory:lamellar_rows/bronze"
+    },
+    "d": {
+      "tag": "c:nuggets/bronze"
+    }
+  },
+  "result": {
+    "count": 1,
+    "id": "antiquelegacy:scale_thorax"
+  }
+}

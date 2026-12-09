@@ -1,0 +1,31 @@
+{
+  "ingredient": [
+    {
+      "item": "epicknightstfc:red_steel_jousting_boots"
+    },
+    {
+      "item": "epicknightstfc:red_steel_jousting_leggings"
+    },
+    {
+      "item": "epicknightstfc:red_steel_jousting_chestplate"
+    },
+    {
+      "item": "epicknightstfc:red_steel_stechhelm"
+    },
+    {
+      "item": "epicknightstfc:blue_steel_jousting_boots"
+    },
+    {
+      "item": "epicknightstfc:blue_steel_jousting_leggings"
+    },
+    {
+      "item": "epicknightstfc:blue_steel_jousting_chestplate"
+    },
+    {
+      "item": "epicknightstfc:blue_steel_stechhelm"
+    }
+  ],
+  "piercing": 25.5,
+  "slashing": 13.0,
+  "crushing": 13.0
+}

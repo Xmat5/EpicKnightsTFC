@@ -1,0 +1,15 @@
+{
+  "type": "tfc:welding",
+  "first_input": {
+    "item": "tfc:metal/double_ingot/bronze"
+  },
+  "second_input": {
+    "item": "epicknightstfc:bronze_shield_brace"
+  },
+  "tier": 2,
+  "result": {
+    "count": 1,
+    "id": "magistuarmory:bronze_buckler"
+  },
+  "bonus": "copy_best"
+}

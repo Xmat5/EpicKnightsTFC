@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " i ",
+    " p ",
+    "   "
+  ],
+  "key": {
+    "i": {
+      "tag": "c:ingots/black_bronze"
+    },
+    "p": {
+      "item": "antiquelegacy:small_iron_plate"
+    }
+  },
+  "result": {
+    "count": 1,
+    "id": "epicknightstfc:black_bronze_gilding_template"
+  }
+}

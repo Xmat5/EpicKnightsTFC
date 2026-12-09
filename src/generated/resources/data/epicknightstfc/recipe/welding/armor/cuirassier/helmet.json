@@ -1,0 +1,15 @@
+{
+  "type": "tfc:welding",
+  "first_input": {
+    "item": "epicknightstfc:halfarmor_helmet_unfinished"
+  },
+  "second_input": {
+    "item": "tfc:metal/double_ingot/steel"
+  },
+  "tier": 4,
+  "result": {
+    "count": 1,
+    "id": "magistuarmory:cuirassier_helmet"
+  },
+  "bonus": "copy_worst"
+}

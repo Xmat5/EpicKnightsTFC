@@ -1,0 +1,16 @@
+{
+  "type": "tfc:anvil",
+  "ingredient": {
+    "item": "epicknightstfc:black_bronze_muscle_cuirass_unfinished"
+  },
+  "result": {
+    "count": 1,
+    "id": "epicknightstfc:black_bronze_muscle_cuirass"
+  },
+  "tier": 2,
+  "rules": [
+    "hit_last",
+    "hit_not_last",
+    "hit_any"
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "ingredient": [
+    {
+      "item": "magistuarmoryaddon:dark_jousting_boots"
+    },
+    {
+      "item": "magistuarmoryaddon:dark_jousting_chestplate"
+    },
+    {
+      "item": "magistuarmoryaddon:dark_jousting_helmet"
+    },
+    {
+      "item": "magistuarmoryaddon:dark_jousting_leggings"
+    },
+    {
+      "item": "magistuarmoryaddon:fully_gilded_jousting_boots"
+    },
+    {
+      "item": "magistuarmoryaddon:fully_gilded_jousting_chestplate"
+    },
+    {
+      "item": "magistuarmoryaddon:fully_gilded_jousting_helmet"
+    },
+    {
+      "item": "magistuarmoryaddon:fully_gilded_jousting_leggings"
+    }
+  ],
+  "piercing": 10.5,
+  "slashing": 9.5,
+  "crushing": 8.5
+}

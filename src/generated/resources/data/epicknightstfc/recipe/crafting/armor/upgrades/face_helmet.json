@@ -1,0 +1,28 @@
+{
+  "type": "tfc:advanced_shaped_crafting",
+  "pattern": [
+    "psp",
+    "ppp"
+  ],
+  "key": {
+    "p": {
+      "tag": "magistuarmory:small_plates/steel"
+    },
+    "s": {
+      "item": "magistuarmory:shishak"
+    }
+  },
+  "result": {
+    "modifiers": [
+      {
+        "type": "tfc:copy_forging_bonus"
+      }
+    ],
+    "stack": {
+      "count": 1,
+      "id": "magistuarmory:face_helmet"
+    }
+  },
+  "input_row": 0,
+  "input_column": 1
+}

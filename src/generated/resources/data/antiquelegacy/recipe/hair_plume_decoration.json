@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "bb ",
+    " a ",
+    "   "
+  ],
+  "key": {
+    "a": {
+      "tag": "c:nuggets/bronze"
+    },
+    "b": {
+      "item": "minecraft:string"
+    }
+  },
+  "result": {
+    "count": 1,
+    "id": "antiquelegacy:hair_plume_decoration"
+  }
+}

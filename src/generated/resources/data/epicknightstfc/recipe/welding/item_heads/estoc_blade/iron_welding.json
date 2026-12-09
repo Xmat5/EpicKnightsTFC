@@ -1,0 +1,15 @@
+{
+  "type": "tfc:welding",
+  "first_input": {
+    "item": "tfc:metal/sword_blade/wrought_iron"
+  },
+  "second_input": {
+    "item": "tfc:metal/knife_blade/wrought_iron"
+  },
+  "tier": 3,
+  "result": {
+    "count": 1,
+    "id": "epicknightstfc:iron_estoc_blade"
+  },
+  "bonus": "copy_best"
+}

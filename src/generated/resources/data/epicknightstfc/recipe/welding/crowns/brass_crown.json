@@ -1,0 +1,14 @@
+{
+  "type": "tfc:welding",
+  "first_input": {
+    "item": "epicknightstfc:brass_minicrown_decoration"
+  },
+  "second_input": {
+    "tag": "tfc:gems"
+  },
+  "tier": 0,
+  "result": {
+    "count": 1,
+    "id": "epicknightstfc:brass_crown_decoration"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "parent": "magistuarmory:item/iron_concavehalberd",
+  "textures": {
+    "layer0": "epicknightstfc:item/bismuth_bronze_concavehalberd"
+  },
+  "overrides": [
+    {
+      "predicate": {
+        "blocking": 1
+      },
+      "model": "epicknightstfc:item/bismuth_bronze_concave_edged_halberd_blocking"
+    }
+  ]
+}

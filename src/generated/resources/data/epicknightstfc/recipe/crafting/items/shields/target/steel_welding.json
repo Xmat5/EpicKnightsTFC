@@ -1,0 +1,15 @@
+{
+  "type": "tfc:welding",
+  "first_input": {
+    "item": "tfc:metal/sheet/steel"
+  },
+  "second_input": {
+    "item": "epicknightstfc:steel_shield_brace"
+  },
+  "tier": 4,
+  "result": {
+    "count": 1,
+    "id": "magistuarmory:steel_target"
+  },
+  "bonus": "copy_best"
+}

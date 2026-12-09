@@ -1,0 +1,15 @@
+{
+  "type": "tfc:welding",
+  "first_input": {
+    "item": "tfc:metal/hammer_head/wrought_iron"
+  },
+  "second_input": {
+    "item": "tfc:metal/double_ingot/wrought_iron"
+  },
+  "tier": 3,
+  "result": {
+    "count": 1,
+    "id": "epicknightstfc:iron_heavy_war_hammer_head"
+  },
+  "bonus": "copy_best"
+}

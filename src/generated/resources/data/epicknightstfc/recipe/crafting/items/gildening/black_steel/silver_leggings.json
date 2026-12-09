@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:smithing_transform",
+  "template": {
+    "item": "epicknightstfc:silver_gilding_template"
+  },
+  "base": {
+    "item": "epicknightstfc:black_steel_knight_leggings"
+  },
+  "addition": {
+    "tag": "c:ingots/silver"
+  },
+  "result": {
+    "count": 1,
+    "id": "epicknightstfc:silver_black_steel_knight_leggings"
+  }
+}

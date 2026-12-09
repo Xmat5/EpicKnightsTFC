@@ -1,0 +1,31 @@
+{
+  "type": "tfc:barrel_sealed",
+  "input_item": {
+    "type": "neoforge:compound",
+    "children": [
+      {
+        "item": "magistuarmory:torse_decoration"
+      },
+      {
+        "item": "magistuarmory:torse_and_mantle_decoration"
+      }
+    ],
+    "count": 1
+  },
+  "input_fluid": {
+    "amount": 25,
+    "fluid": "tfc:pink_dye"
+  },
+  "output_item": {
+    "modifiers": [
+      {
+        "type": "tfc:copy_input"
+      },
+      {
+        "type": "tfc:dye_leather",
+        "color": "pink"
+      }
+    ]
+  },
+  "duration": 1000
+}

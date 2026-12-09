@@ -1,0 +1,17 @@
+{
+  "type": "tfc:anvil",
+  "ingredient": {
+    "item": "tfc:metal/sword_blade/black_bronze"
+  },
+  "result": {
+    "count": 1,
+    "id": "epicknightstfc:black_bronze_katzbalger_blade"
+  },
+  "tier": 2,
+  "rules": [
+    "upset_any",
+    "hit_second_last",
+    "bend_any"
+  ],
+  "apply_bonus": true
+}

@@ -1,0 +1,35 @@
+{
+  "type": "tfc:advanced_shaped_crafting",
+  "pattern": [
+    "fhf",
+    "fcf",
+    "fsf"
+  ],
+  "key": {
+    "h": {
+      "item": "tfc:small_raw_hide"
+    },
+    "c": {
+      "item": "magistuarmory:halfarmor_chestplate"
+    },
+    "s": {
+      "tag": "c:rods/wooden"
+    },
+    "f": {
+      "item": "minecraft:feather"
+    }
+  },
+  "result": {
+    "modifiers": [
+      {
+        "type": "tfc:copy_forging_bonus"
+      }
+    ],
+    "stack": {
+      "count": 1,
+      "id": "magistuarmory:wingedhussar_chestplate"
+    }
+  },
+  "input_row": 1,
+  "input_column": 1
+}

@@ -1,0 +1,32 @@
+{
+  "type": "tfc:advanced_shaped_crafting",
+  "pattern": [
+    "  T",
+    " S ",
+    "P  "
+  ],
+  "key": {
+    "T": {
+      "item": "epicknightstfc:steel_stiletto_blade"
+    },
+    "S": {
+      "item": "minecraft:stick"
+    },
+    "P": {
+      "item": "magistuarmory:pole"
+    }
+  },
+  "result": {
+    "modifiers": [
+      {
+        "type": "tfc:copy_forging_bonus"
+      }
+    ],
+    "stack": {
+      "count": 1,
+      "id": "magistuarmory:steel_pike"
+    }
+  },
+  "input_row": 0,
+  "input_column": 2
+}

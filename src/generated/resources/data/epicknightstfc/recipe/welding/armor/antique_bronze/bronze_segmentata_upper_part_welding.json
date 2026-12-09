@@ -1,0 +1,14 @@
+{
+  "type": "tfc:welding",
+  "first_input": {
+    "item": "tfc:metal/sheet/wrought_iron"
+  },
+  "second_input": {
+    "item": "tfc:metal/double_ingot/bronze"
+  },
+  "tier": 2,
+  "result": {
+    "count": 1,
+    "id": "epicknightstfc:bronze_segmentata_upper_part"
+  }
+}

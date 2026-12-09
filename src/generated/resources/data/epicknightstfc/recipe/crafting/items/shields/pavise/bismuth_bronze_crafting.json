@@ -1,0 +1,29 @@
+{
+  "type": "tfc:advanced_shaped_crafting",
+  "pattern": [
+    " T ",
+    "TPT",
+    " T "
+  ],
+  "key": {
+    "T": {
+      "item": "tfc:metal/ingot/bismuth_bronze"
+    },
+    "P": {
+      "item": "magistuarmory:wood_pavese"
+    }
+  },
+  "result": {
+    "modifiers": [
+      {
+        "type": "tfc:copy_forging_bonus"
+      }
+    ],
+    "stack": {
+      "count": 1,
+      "id": "epicknightstfc:bismuth_bronze_pavese"
+    }
+  },
+  "input_row": 0,
+  "input_column": 0
+}

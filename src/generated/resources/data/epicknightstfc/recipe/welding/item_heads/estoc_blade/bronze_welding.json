@@ -1,0 +1,15 @@
+{
+  "type": "tfc:welding",
+  "first_input": {
+    "item": "tfc:metal/sword_blade/bronze"
+  },
+  "second_input": {
+    "item": "tfc:metal/knife_blade/bronze"
+  },
+  "tier": 2,
+  "result": {
+    "count": 1,
+    "id": "epicknightstfc:bronze_estoc_blade"
+  },
+  "bonus": "copy_best"
+}

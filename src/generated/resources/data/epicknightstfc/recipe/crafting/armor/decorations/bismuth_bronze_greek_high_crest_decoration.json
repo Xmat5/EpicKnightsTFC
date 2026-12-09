@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "ccc",
+    "cb ",
+    "ca "
+  ],
+  "key": {
+    "a": {
+      "tag": "c:nuggets/bismuth_bronze"
+    },
+    "b": {
+      "tag": "c:ingots/bismuth_bronze"
+    },
+    "c": {
+      "item": "minecraft:string"
+    }
+  },
+  "result": {
+    "count": 1,
+    "id": "epicknightstfc:bismuth_bronze_greek_high_crest_decoration"
+  }
+}

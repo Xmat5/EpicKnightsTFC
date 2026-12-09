@@ -1,0 +1,18 @@
+{
+  "replace": false,
+  "values": [
+    "#epicknightstfc:weapons/ahlspiess",
+    "#epicknightstfc:weapons/chivalrylance",
+    "#epicknightstfc:weapons/guisarme",
+    "#epicknightstfc:weapons/pike",
+    "#epicknightstfc:weapons/shortsword",
+    "#epicknightstfc:weapons/stylet",
+    "#epicknightstfc:weapons/antiquedagger",
+    "#epicknightstfc:weapons/antiquespear",
+    "#epicknightstfc:weapons/doru",
+    "#epicknightstfc:weapons/sarissa",
+    "#epicknightstfc:weapons/retiarius",
+    "#epicknightstfc:weapons/triarii_spear",
+    "#epicknightstfc:weapons/xiphos"
+  ]
+}

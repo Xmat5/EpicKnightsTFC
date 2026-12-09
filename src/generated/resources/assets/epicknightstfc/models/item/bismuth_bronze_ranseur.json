@@ -1,0 +1,14 @@
+{
+  "parent": "magistuarmory:item/iron_ranseur",
+  "textures": {
+    "layer0": "epicknightstfc:item/bismuth_bronze_ranseur"
+  },
+  "overrides": [
+    {
+      "predicate": {
+        "blocking": 1
+      },
+      "model": "epicknightstfc:item/bismuth_bronze_ranseur_blocking"
+    }
+  ]
+}

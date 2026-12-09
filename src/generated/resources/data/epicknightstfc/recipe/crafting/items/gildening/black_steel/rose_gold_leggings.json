@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:smithing_transform",
+  "template": {
+    "item": "epicknightstfc:rose_gold_gilding_template"
+  },
+  "base": {
+    "item": "epicknightstfc:black_steel_knight_leggings"
+  },
+  "addition": {
+    "tag": "c:ingots/rose_gold"
+  },
+  "result": {
+    "count": 1,
+    "id": "epicknightstfc:rose_gold_black_steel_knight_leggings"
+  }
+}

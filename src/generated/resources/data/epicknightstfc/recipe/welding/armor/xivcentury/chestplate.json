@@ -1,0 +1,15 @@
+{
+  "type": "tfc:welding",
+  "first_input": {
+    "item": "magistuarmory:halfarmor_chestplate"
+  },
+  "second_input": {
+    "item": "epicknightstfc:xivcenturyknight_arms"
+  },
+  "tier": 4,
+  "result": {
+    "count": 1,
+    "id": "magistuarmory:xivcenturyknight_chestplate"
+  },
+  "bonus": "copy_worst"
+}

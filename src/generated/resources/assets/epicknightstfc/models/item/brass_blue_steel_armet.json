@@ -1,0 +1,32 @@
+{
+  "credit": "Made with Blockbench",
+  "parent": "item/generated",
+  "overrides": [
+    {
+      "predicate": {
+        "magistuarmory:has_plume": 1
+      },
+      "model": "epicknightstfc:item/brass_blue_steel_armet_plume"
+    }
+  ],
+  "textures": {
+    "layer0": "magistuarmory:item/empty",
+    "layer1": "epicknightstfc:item/brass_bluesteel_knight_helmet_overlay"
+  },
+  "display": {
+    "gui": {
+      "translation": [
+        0,
+        1,
+        0
+      ]
+    },
+    "fixed": {
+      "translation": [
+        0,
+        1,
+        0
+      ]
+    }
+  }
+}

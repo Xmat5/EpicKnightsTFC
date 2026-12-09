@@ -1,0 +1,16 @@
+{
+  "type": "tfc:anvil",
+  "ingredient": {
+    "item": "tfc:metal/ingot/bronze"
+  },
+  "result": {
+    "count": 1,
+    "id": "antiquelegacy:bronze_small_wings_decoration"
+  },
+  "tier": 2,
+  "rules": [
+    "bend_last",
+    "upset_not_last",
+    "draw_any"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "parent": "magistuarmory:item/iron_estoc",
+  "textures": {
+    "layer0": "epicknightstfc:item/black_bronze_estoc"
+  },
+  "overrides": [
+    {
+      "predicate": {
+        "blocking": 1
+      },
+      "model": "epicknightstfc:item/black_bronze_estoc_blocking"
+    }
+  ]
+}

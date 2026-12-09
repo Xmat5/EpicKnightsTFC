@@ -1,0 +1,16 @@
+{
+  "type": "tfc:heating",
+  "ingredient": {
+    "item": "epicknightstfc:bismuth_bronze_musculata"
+  },
+  "result_fluid": {
+    "amount": 200,
+    "id": "tfc:metal/bismuth_bronze"
+  },
+  "result_item": {
+    "count": 1,
+    "id": "tfc:metal/sheet/wrought_iron"
+  },
+  "temperature": 970.0,
+  "use_durability": true
+}

@@ -1,0 +1,20 @@
+{
+  "type": "tfc:sewing",
+  "stitches": [
+    " # #  ## ",
+    "#### ####",
+    "####  ###",
+    "  ##  ## ",
+    "  ##  ## "
+  ],
+  "squares": [
+    "BWWBBBWB",
+    "WBWWWWBW",
+    "BBBWWWBB",
+    "BBWBBBWB"
+  ],
+  "result": {
+    "count": 1,
+    "id": "magistuarmory:horse_pattern"
+  }
+}

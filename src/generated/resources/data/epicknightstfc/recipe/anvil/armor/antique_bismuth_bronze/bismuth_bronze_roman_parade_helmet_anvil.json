@@ -1,0 +1,16 @@
+{
+  "type": "tfc:anvil",
+  "ingredient": {
+    "item": "tfc:metal/double_sheet/bismuth_bronze"
+  },
+  "result": {
+    "count": 1,
+    "id": "epicknightstfc:bismuth_bronze_roman_parade_helmet"
+  },
+  "tier": 2,
+  "rules": [
+    "punch_last",
+    "draw_not_last",
+    "hit_any"
+  ]
+}

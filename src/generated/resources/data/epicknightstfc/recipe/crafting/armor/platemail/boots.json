@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "S S",
+    "TBT"
+  ],
+  "key": {
+    "S": {
+      "item": "magistuarmory:leather_strip"
+    },
+    "B": {
+      "item": "minecraft:leather_boots"
+    },
+    "T": {
+      "item": "magistuarmory:steel_plate"
+    }
+  },
+  "result": {
+    "count": 1,
+    "id": "magistuarmory:platemail_boots"
+  }
+}

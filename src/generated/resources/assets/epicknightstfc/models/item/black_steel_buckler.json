@@ -1,0 +1,11 @@
+{
+  "parent": "magistuarmory:item/buckler",
+  "overrides": [
+    {
+      "predicate": {
+        "blocking": 1
+      },
+      "model": "epicknightstfc:item/black_steel_buckler_blocking"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "ccc",
+    "cb ",
+    "ca "
+  ],
+  "key": {
+    "a": {
+      "tag": "c:nuggets/black_bronze"
+    },
+    "b": {
+      "tag": "c:ingots/black_bronze"
+    },
+    "c": {
+      "item": "minecraft:string"
+    }
+  },
+  "result": {
+    "count": 1,
+    "id": "epicknightstfc:black_bronze_greek_high_crest_decoration"
+  }
+}

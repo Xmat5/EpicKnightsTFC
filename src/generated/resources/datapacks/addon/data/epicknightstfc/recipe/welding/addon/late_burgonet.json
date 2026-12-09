@@ -1,0 +1,21 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "magistuarmoryaddon"
+    }
+  ],
+  "type": "tfc:welding",
+  "first_input": {
+    "item": "epicknightstfc:halfarmor_helmet_unfinished"
+  },
+  "second_input": {
+    "item": "epicknightstfc:late_burgonet_brim"
+  },
+  "tier": 4,
+  "result": {
+    "count": 1,
+    "id": "magistuarmoryaddon:late_burgonet"
+  },
+  "bonus": "copy_worst"
+}

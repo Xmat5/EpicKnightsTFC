@@ -1,0 +1,196 @@
+{
+  "ingredient": [
+    {
+      "item": "magistuarmoryaddon:alla_tedesca_boots"
+    },
+    {
+      "item": "magistuarmoryaddon:alla_tedesca_chestplate"
+    },
+    {
+      "item": "magistuarmoryaddon:articulated_chestplate"
+    },
+    {
+      "item": "magistuarmoryaddon:avant_boots"
+    },
+    {
+      "item": "magistuarmoryaddon:avant_chestplate"
+    },
+    {
+      "item": "magistuarmoryaddon:avant_leggings"
+    },
+    {
+      "item": "magistuarmoryaddon:british_armet"
+    },
+    {
+      "item": "magistuarmoryaddon:close_helmet"
+    },
+    {
+      "item": "magistuarmoryaddon:closed_barbute"
+    },
+    {
+      "item": "magistuarmoryaddon:dark_gilded_greenwich_armet"
+    },
+    {
+      "item": "magistuarmoryaddon:dark_gilded_greenwich_boots"
+    },
+    {
+      "item": "magistuarmoryaddon:dark_gilded_greenwich_chestplate"
+    },
+    {
+      "item": "magistuarmoryaddon:dark_gilded_parade_boots"
+    },
+    {
+      "item": "magistuarmoryaddon:dark_gilded_parade_chestplate"
+    },
+    {
+      "item": "magistuarmoryaddon:dark_greenwich_armet"
+    },
+    {
+      "item": "magistuarmoryaddon:dark_greenwich_boots"
+    },
+    {
+      "item": "magistuarmoryaddon:dark_greenwich_chestplate"
+    },
+    {
+      "item": "magistuarmoryaddon:dark_knight_boots"
+    },
+    {
+      "item": "magistuarmoryaddon:dark_knight_chestplate"
+    },
+    {
+      "item": "magistuarmoryaddon:dark_knight_helmet"
+    },
+    {
+      "item": "magistuarmoryaddon:dark_knight_leggings"
+    },
+    {
+      "item": "magistuarmoryaddon:dark_peascod_chestplate"
+    },
+    {
+      "item": "magistuarmoryaddon:darkblued_armet"
+    },
+    {
+      "item": "magistuarmoryaddon:darkblued_greenwich_armet"
+    },
+    {
+      "item": "magistuarmoryaddon:darkblued_greenwich_boots"
+    },
+    {
+      "item": "magistuarmoryaddon:darkblued_greenwich_chestplate"
+    },
+    {
+      "item": "magistuarmoryaddon:darkblued_knight_boots"
+    },
+    {
+      "item": "magistuarmoryaddon:darkblued_knight_chestplate"
+    },
+    {
+      "item": "magistuarmoryaddon:darkblued_knight_leggings"
+    },
+    {
+      "item": "magistuarmoryaddon:embosed_parade_boots"
+    },
+    {
+      "item": "magistuarmoryaddon:embosed_parade_chestplate"
+    },
+    {
+      "item": "magistuarmoryaddon:english_knight_boots"
+    },
+    {
+      "item": "magistuarmoryaddon:english_knight_chestplate"
+    },
+    {
+      "item": "magistuarmoryaddon:engraved_chestplate"
+    },
+    {
+      "item": "magistuarmoryaddon:engraved_close_helmet"
+    },
+    {
+      "item": "magistuarmoryaddon:fully_gilded_armet"
+    },
+    {
+      "item": "magistuarmoryaddon:fully_gilded_articulated_chestplate"
+    },
+    {
+      "item": "magistuarmoryaddon:fully_gilded_greenwich_armet"
+    },
+    {
+      "item": "magistuarmoryaddon:fully_gilded_greenwich_boots"
+    },
+    {
+      "item": "magistuarmoryaddon:fully_gilded_greenwich_chestplate"
+    },
+    {
+      "item": "magistuarmoryaddon:fully_gilded_grilled_helmet"
+    },
+    {
+      "item": "magistuarmoryaddon:fully_gilded_knight_boots"
+    },
+    {
+      "item": "magistuarmoryaddon:fully_gilded_knight_chestplate"
+    },
+    {
+      "item": "magistuarmoryaddon:fully_gilded_knight_leggings"
+    },
+    {
+      "item": "magistuarmoryaddon:fully_gilded_milanese_armet"
+    },
+    {
+      "item": "magistuarmoryaddon:gilded_close_helmet"
+    },
+    {
+      "item": "magistuarmoryaddon:gilded_dark_close_helmet"
+    },
+    {
+      "item": "magistuarmoryaddon:gilded_dark_peascod_chestplate"
+    },
+    {
+      "item": "magistuarmoryaddon:gilded_darkblued_greenwich_armet"
+    },
+    {
+      "item": "magistuarmoryaddon:gilded_darkblued_greenwich_boots"
+    },
+    {
+      "item": "magistuarmoryaddon:gilded_darkblued_greenwich_chestplate"
+    },
+    {
+      "item": "magistuarmoryaddon:gilded_greenwich_armet"
+    },
+    {
+      "item": "magistuarmoryaddon:gilded_greenwich_boots"
+    },
+    {
+      "item": "magistuarmoryaddon:gilded_greenwich_chestplate"
+    },
+    {
+      "item": "magistuarmoryaddon:gilded_grilled_helmet"
+    },
+    {
+      "item": "magistuarmoryaddon:gilded_peascod_chestplate"
+    },
+    {
+      "item": "magistuarmoryaddon:greenwich_armet"
+    },
+    {
+      "item": "magistuarmoryaddon:greenwich_boots"
+    },
+    {
+      "item": "magistuarmoryaddon:greenwich_chestplate"
+    },
+    {
+      "item": "magistuarmoryaddon:grilled_helmet"
+    },
+    {
+      "item": "magistuarmoryaddon:lion_helmet"
+    },
+    {
+      "item": "magistuarmoryaddon:milanese_armet"
+    },
+    {
+      "item": "magistuarmoryaddon:peascod_chestplate"
+    }
+  ],
+  "piercing": 6.5,
+  "slashing": 9.5,
+  "crushing": 8.5
+}

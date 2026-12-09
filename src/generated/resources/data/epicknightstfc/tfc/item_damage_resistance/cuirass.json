@@ -1,0 +1,22 @@
+{
+  "ingredient": [
+    {
+      "item": "magistuarmory:cuirassier_helmet"
+    },
+    {
+      "item": "magistuarmory:cuirassier_chestplate"
+    },
+    {
+      "item": "magistuarmory:wingedhussar_chestplate"
+    },
+    {
+      "item": "magistuarmory:cuirassier_leggings"
+    },
+    {
+      "item": "magistuarmory:cuirassier_boots"
+    }
+  ],
+  "piercing": 6.0,
+  "slashing": 3.5,
+  "crushing": 5.0
+}

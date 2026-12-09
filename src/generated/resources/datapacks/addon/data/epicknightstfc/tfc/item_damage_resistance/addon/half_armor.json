@@ -1,0 +1,34 @@
+{
+  "ingredient": [
+    {
+      "item": "magistuarmoryaddon:cervelliere"
+    },
+    {
+      "item": "magistuarmoryaddon:gilded_half_armor"
+    },
+    {
+      "item": "magistuarmoryaddon:gilded_steel_puff_and_slash_boots"
+    },
+    {
+      "item": "magistuarmoryaddon:gilded_steel_puff_and_slash_chestplate"
+    },
+    {
+      "item": "magistuarmoryaddon:pikeman_boots"
+    },
+    {
+      "item": "magistuarmoryaddon:pikeman_chestplate"
+    },
+    {
+      "item": "magistuarmoryaddon:silvered_dark_half_armor"
+    },
+    {
+      "item": "magistuarmoryaddon:steel_puff_and_slash_boots"
+    },
+    {
+      "item": "magistuarmoryaddon:steel_puff_and_slash_chestplate"
+    }
+  ],
+  "piercing": 5.0,
+  "slashing": 3.5,
+  "crushing": 4.0
+}

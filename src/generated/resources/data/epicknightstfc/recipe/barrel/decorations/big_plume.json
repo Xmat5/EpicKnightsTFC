@@ -1,0 +1,16 @@
+{
+  "type": "tfc:barrel_sealed",
+  "input_item": {
+    "item": "magistuarmory:feathers_decoration",
+    "count": 1
+  },
+  "input_fluid": {
+    "amount": 25,
+    "fluid": "tfc:red_dye"
+  },
+  "output_item": {
+    "count": 1,
+    "id": "magistuarmory:big_plume_decoration"
+  },
+  "duration": 1000
+}

@@ -1,0 +1,12 @@
+{
+  "type": "tfc:heating",
+  "ingredient": {
+    "item": "epicknightstfc:bismuth_bronze_single_edged_sword_blade"
+  },
+  "result_fluid": {
+    "amount": 200,
+    "id": "tfc:metal/bismuth_bronze"
+  },
+  "temperature": 985.0,
+  "use_durability": true
+}

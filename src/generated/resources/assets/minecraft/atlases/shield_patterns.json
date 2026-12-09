@@ -1,0 +1,4191 @@
+{
+  "sources": [
+    {
+      "type": "single",
+      "resource": "epicknightstfc:entity/bismuth_bronze_ellipticalshield_pattern"
+    },
+    {
+      "type": "single",
+      "resource": "epicknightstfc:entity/bismuth_bronze_ellipticalshield_nopattern"
+    },
+    {
+      "type": "single",
+      "resource": "epicknightstfc:entity/black_bronze_ellipticalshield_pattern"
+    },
+    {
+      "type": "single",
+      "resource": "epicknightstfc:entity/black_bronze_ellipticalshield_nopattern"
+    },
+    {
+      "type": "single",
+      "resource": "epicknightstfc:entity/black_steel_ellipticalshield_pattern"
+    },
+    {
+      "type": "single",
+      "resource": "epicknightstfc:entity/black_steel_ellipticalshield_nopattern"
+    },
+    {
+      "type": "single",
+      "resource": "epicknightstfc:entity/blue_steel_ellipticalshield_pattern"
+    },
+    {
+      "type": "single",
+      "resource": "epicknightstfc:entity/blue_steel_ellipticalshield_nopattern"
+    },
+    {
+      "type": "single",
+      "resource": "epicknightstfc:entity/red_steel_ellipticalshield_pattern"
+    },
+    {
+      "type": "single",
+      "resource": "epicknightstfc:entity/red_steel_ellipticalshield_nopattern"
+    },
+    {
+      "type": "single",
+      "resource": "epicknightstfc:entity/bismuth_bronze_heatershield_pattern"
+    },
+    {
+      "type": "single",
+      "resource": "epicknightstfc:entity/bismuth_bronze_heatershield_nopattern"
+    },
+    {
+      "type": "single",
+      "resource": "epicknightstfc:entity/black_bronze_heatershield_pattern"
+    },
+    {
+      "type": "single",
+      "resource": "epicknightstfc:entity/black_bronze_heatershield_nopattern"
+    },
+    {
+      "type": "single",
+      "resource": "epicknightstfc:entity/black_steel_heatershield_pattern"
+    },
+    {
+      "type": "single",
+      "resource": "epicknightstfc:entity/black_steel_heatershield_nopattern"
+    },
+    {
+      "type": "single",
+      "resource": "epicknightstfc:entity/blue_steel_heatershield_pattern"
+    },
+    {
+      "type": "single",
+      "resource": "epicknightstfc:entity/blue_steel_heatershield_nopattern"
+    },
+    {
+      "type": "single",
+      "resource": "epicknightstfc:entity/red_steel_heatershield_pattern"
+    },
+    {
+      "type": "single",
+      "resource": "epicknightstfc:entity/red_steel_heatershield_nopattern"
+    },
+    {
+      "type": "single",
+      "resource": "epicknightstfc:entity/bismuth_bronze_kiteshield_pattern"
+    },
+    {
+      "type": "single",
+      "resource": "epicknightstfc:entity/bismuth_bronze_kiteshield_nopattern"
+    },
+    {
+      "type": "single",
+      "resource": "epicknightstfc:entity/black_bronze_kiteshield_pattern"
+    },
+    {
+      "type": "single",
+      "resource": "epicknightstfc:entity/black_bronze_kiteshield_nopattern"
+    },
+    {
+      "type": "single",
+      "resource": "epicknightstfc:entity/black_steel_kiteshield_pattern"
+    },
+    {
+      "type": "single",
+      "resource": "epicknightstfc:entity/black_steel_kiteshield_nopattern"
+    },
+    {
+      "type": "single",
+      "resource": "epicknightstfc:entity/blue_steel_kiteshield_pattern"
+    },
+    {
+      "type": "single",
+      "resource": "epicknightstfc:entity/blue_steel_kiteshield_nopattern"
+    },
+    {
+      "type": "single",
+      "resource": "epicknightstfc:entity/red_steel_kiteshield_pattern"
+    },
+    {
+      "type": "single",
+      "resource": "epicknightstfc:entity/red_steel_kiteshield_nopattern"
+    },
+    {
+      "type": "single",
+      "resource": "epicknightstfc:entity/bismuth_bronze_pavese_pattern"
+    },
+    {
+      "type": "single",
+      "resource": "epicknightstfc:entity/bismuth_bronze_pavese_nopattern"
+    },
+    {
+      "type": "single",
+      "resource": "epicknightstfc:entity/black_bronze_pavese_pattern"
+    },
+    {
+      "type": "single",
+      "resource": "epicknightstfc:entity/black_bronze_pavese_nopattern"
+    },
+    {
+      "type": "single",
+      "resource": "epicknightstfc:entity/black_steel_pavese_pattern"
+    },
+    {
+      "type": "single",
+      "resource": "epicknightstfc:entity/black_steel_pavese_nopattern"
+    },
+    {
+      "type": "single",
+      "resource": "epicknightstfc:entity/blue_steel_pavese_pattern"
+    },
+    {
+      "type": "single",
+      "resource": "epicknightstfc:entity/blue_steel_pavese_nopattern"
+    },
+    {
+      "type": "single",
+      "resource": "epicknightstfc:entity/red_steel_pavese_pattern"
+    },
+    {
+      "type": "single",
+      "resource": "epicknightstfc:entity/red_steel_pavese_nopattern"
+    },
+    {
+      "type": "single",
+      "resource": "epicknightstfc:entity/bismuth_bronze_roundshield_pattern"
+    },
+    {
+      "type": "single",
+      "resource": "epicknightstfc:entity/bismuth_bronze_roundshield_nopattern"
+    },
+    {
+      "type": "single",
+      "resource": "epicknightstfc:entity/black_bronze_roundshield_pattern"
+    },
+    {
+      "type": "single",
+      "resource": "epicknightstfc:entity/black_bronze_roundshield_nopattern"
+    },
+    {
+      "type": "single",
+      "resource": "epicknightstfc:entity/black_steel_roundshield_pattern"
+    },
+    {
+      "type": "single",
+      "resource": "epicknightstfc:entity/black_steel_roundshield_nopattern"
+    },
+    {
+      "type": "single",
+      "resource": "epicknightstfc:entity/blue_steel_roundshield_pattern"
+    },
+    {
+      "type": "single",
+      "resource": "epicknightstfc:entity/blue_steel_roundshield_nopattern"
+    },
+    {
+      "type": "single",
+      "resource": "epicknightstfc:entity/red_steel_roundshield_pattern"
+    },
+    {
+      "type": "single",
+      "resource": "epicknightstfc:entity/red_steel_roundshield_nopattern"
+    },
+    {
+      "type": "single",
+      "resource": "epicknightstfc:entity/bismuth_bronze_tartsche_pattern"
+    },
+    {
+      "type": "single",
+      "resource": "epicknightstfc:entity/bismuth_bronze_tartsche_nopattern"
+    },
+    {
+      "type": "single",
+      "resource": "epicknightstfc:entity/black_bronze_tartsche_pattern"
+    },
+    {
+      "type": "single",
+      "resource": "epicknightstfc:entity/black_bronze_tartsche_nopattern"
+    },
+    {
+      "type": "single",
+      "resource": "epicknightstfc:entity/black_steel_tartsche_pattern"
+    },
+    {
+      "type": "single",
+      "resource": "epicknightstfc:entity/black_steel_tartsche_nopattern"
+    },
+    {
+      "type": "single",
+      "resource": "epicknightstfc:entity/blue_steel_tartsche_pattern"
+    },
+    {
+      "type": "single",
+      "resource": "epicknightstfc:entity/blue_steel_tartsche_nopattern"
+    },
+    {
+      "type": "single",
+      "resource": "epicknightstfc:entity/red_steel_tartsche_pattern"
+    },
+    {
+      "type": "single",
+      "resource": "epicknightstfc:entity/red_steel_tartsche_nopattern"
+    },
+    {
+      "type": "single",
+      "resource": "epicknightstfc:entity/bismuth_bronze_target_nopattern"
+    },
+    {
+      "type": "single",
+      "resource": "epicknightstfc:entity/black_bronze_target_nopattern"
+    },
+    {
+      "type": "single",
+      "resource": "epicknightstfc:entity/black_steel_target_nopattern"
+    },
+    {
+      "type": "single",
+      "resource": "epicknightstfc:entity/blue_steel_target_nopattern"
+    },
+    {
+      "type": "single",
+      "resource": "epicknightstfc:entity/red_steel_target_nopattern"
+    },
+    {
+      "type": "single",
+      "resource": "epicknightstfc:entity/bismuth_bronze_rondache_nopattern"
+    },
+    {
+      "type": "single",
+      "resource": "epicknightstfc:entity/black_bronze_rondache_nopattern"
+    },
+    {
+      "type": "single",
+      "resource": "epicknightstfc:entity/black_steel_rondache_nopattern"
+    },
+    {
+      "type": "single",
+      "resource": "epicknightstfc:entity/blue_steel_rondache_nopattern"
+    },
+    {
+      "type": "single",
+      "resource": "epicknightstfc:entity/red_steel_rondache_nopattern"
+    },
+    {
+      "type": "single",
+      "resource": "epicknightstfc:entity/bismuth_bronze_buckler_nopattern"
+    },
+    {
+      "type": "single",
+      "resource": "epicknightstfc:entity/black_bronze_buckler_nopattern"
+    },
+    {
+      "type": "single",
+      "resource": "epicknightstfc:entity/black_steel_buckler_nopattern"
+    },
+    {
+      "type": "single",
+      "resource": "epicknightstfc:entity/blue_steel_buckler_nopattern"
+    },
+    {
+      "type": "single",
+      "resource": "epicknightstfc:entity/red_steel_buckler_nopattern"
+    },
+    {
+      "type": "single",
+      "resource": "epicknightstfc:entity/wood_pavese_pattern"
+    },
+    {
+      "type": "single",
+      "resource": "epicknightstfc:entity/wood_pavese_nopattern"
+    },
+    {
+      "type": "single",
+      "resource": "epicknightstfc:entity/black_bronze_republic_scutum_pattern"
+    },
+    {
+      "type": "single",
+      "resource": "epicknightstfc:entity/black_bronze_republic_scutum_nopattern"
+    },
+    {
+      "type": "single",
+      "resource": "epicknightstfc:entity/black_bronze_imperial_scutum_pattern"
+    },
+    {
+      "type": "single",
+      "resource": "epicknightstfc:entity/black_bronze_imperial_scutum_nopattern"
+    },
+    {
+      "type": "single",
+      "resource": "epicknightstfc:entity/black_bronze_hoplon_pattern"
+    },
+    {
+      "type": "single",
+      "resource": "epicknightstfc:entity/black_bronze_hoplon_nopattern"
+    },
+    {
+      "type": "single",
+      "resource": "epicknightstfc:entity/black_bronze_tureos_pattern"
+    },
+    {
+      "type": "single",
+      "resource": "epicknightstfc:entity/black_bronze_tureos_nopattern"
+    },
+    {
+      "type": "single",
+      "resource": "epicknightstfc:entity/bismuth_bronze_republic_scutum_pattern"
+    },
+    {
+      "type": "single",
+      "resource": "epicknightstfc:entity/bismuth_bronze_republic_scutum_nopattern"
+    },
+    {
+      "type": "single",
+      "resource": "epicknightstfc:entity/bismuth_bronze_imperial_scutum_pattern"
+    },
+    {
+      "type": "single",
+      "resource": "epicknightstfc:entity/bismuth_bronze_imperial_scutum_nopattern"
+    },
+    {
+      "type": "single",
+      "resource": "epicknightstfc:entity/bismuth_bronze_hoplon_pattern"
+    },
+    {
+      "type": "single",
+      "resource": "epicknightstfc:entity/bismuth_bronze_hoplon_nopattern"
+    },
+    {
+      "type": "single",
+      "resource": "epicknightstfc:entity/bismuth_bronze_tureos_pattern"
+    },
+    {
+      "type": "single",
+      "resource": "epicknightstfc:entity/bismuth_bronze_tureos_nopattern"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/ellipticalshield/amphithere",
+      "sprite": "epicknightstfc:entity/ellipticalshield/amphithere"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/ellipticalshield/apostolic_cross",
+      "sprite": "epicknightstfc:entity/ellipticalshield/apostolic_cross"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/ellipticalshield/base",
+      "sprite": "epicknightstfc:entity/ellipticalshield/base"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/ellipticalshield/bird",
+      "sprite": "epicknightstfc:entity/ellipticalshield/bird"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/ellipticalshield/border",
+      "sprite": "epicknightstfc:entity/ellipticalshield/border"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/ellipticalshield/bowl",
+      "sprite": "epicknightstfc:entity/ellipticalshield/bowl"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/ellipticalshield/bricks",
+      "sprite": "epicknightstfc:entity/ellipticalshield/bricks"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/ellipticalshield/bull",
+      "sprite": "epicknightstfc:entity/ellipticalshield/bull"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/ellipticalshield/chess",
+      "sprite": "epicknightstfc:entity/ellipticalshield/chess"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/ellipticalshield/circle",
+      "sprite": "epicknightstfc:entity/ellipticalshield/circle"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/ellipticalshield/creeper",
+      "sprite": "epicknightstfc:entity/ellipticalshield/creeper"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/ellipticalshield/cross",
+      "sprite": "epicknightstfc:entity/ellipticalshield/cross"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/ellipticalshield/crusader_cross",
+      "sprite": "epicknightstfc:entity/ellipticalshield/crusader_cross"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/ellipticalshield/curly_border",
+      "sprite": "epicknightstfc:entity/ellipticalshield/curly_border"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/ellipticalshield/diagonal_left",
+      "sprite": "epicknightstfc:entity/ellipticalshield/diagonal_left"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/ellipticalshield/diagonal_right",
+      "sprite": "epicknightstfc:entity/ellipticalshield/diagonal_right"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/ellipticalshield/diagonal_up_left",
+      "sprite": "epicknightstfc:entity/ellipticalshield/diagonal_up_left"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/ellipticalshield/diagonal_up_right",
+      "sprite": "epicknightstfc:entity/ellipticalshield/diagonal_up_right"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/ellipticalshield/dragon",
+      "sprite": "epicknightstfc:entity/ellipticalshield/dragon"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/ellipticalshield/dread",
+      "sprite": "epicknightstfc:entity/ellipticalshield/dread"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/ellipticalshield/eagle",
+      "sprite": "epicknightstfc:entity/ellipticalshield/eagle"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/ellipticalshield/eye",
+      "sprite": "epicknightstfc:entity/ellipticalshield/eye"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/ellipticalshield/fae",
+      "sprite": "epicknightstfc:entity/ellipticalshield/fae"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/ellipticalshield/feather",
+      "sprite": "epicknightstfc:entity/ellipticalshield/feather"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/ellipticalshield/fire",
+      "sprite": "epicknightstfc:entity/ellipticalshield/fire"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/ellipticalshield/fire_head",
+      "sprite": "epicknightstfc:entity/ellipticalshield/fire_head"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/ellipticalshield/flower",
+      "sprite": "epicknightstfc:entity/ellipticalshield/flower"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/ellipticalshield/globe",
+      "sprite": "epicknightstfc:entity/ellipticalshield/globe"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/ellipticalshield/gorgon",
+      "sprite": "epicknightstfc:entity/ellipticalshield/gorgon"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/ellipticalshield/gradient",
+      "sprite": "epicknightstfc:entity/ellipticalshield/gradient"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/ellipticalshield/gradient_up",
+      "sprite": "epicknightstfc:entity/ellipticalshield/gradient_up"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/ellipticalshield/half_horizontal",
+      "sprite": "epicknightstfc:entity/ellipticalshield/half_horizontal"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/ellipticalshield/half_horizontal_bottom",
+      "sprite": "epicknightstfc:entity/ellipticalshield/half_horizontal_bottom"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/ellipticalshield/half_vertical",
+      "sprite": "epicknightstfc:entity/ellipticalshield/half_vertical"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/ellipticalshield/half_vertical_right",
+      "sprite": "epicknightstfc:entity/ellipticalshield/half_vertical_right"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/ellipticalshield/hippocampus",
+      "sprite": "epicknightstfc:entity/ellipticalshield/hippocampus"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/ellipticalshield/hippogryph_head",
+      "sprite": "epicknightstfc:entity/ellipticalshield/hippogryph_head"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/ellipticalshield/horse",
+      "sprite": "epicknightstfc:entity/ellipticalshield/horse"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/ellipticalshield/ice",
+      "sprite": "epicknightstfc:entity/ellipticalshield/ice"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/ellipticalshield/ice_head",
+      "sprite": "epicknightstfc:entity/ellipticalshield/ice_head"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/ellipticalshield/lighting",
+      "sprite": "epicknightstfc:entity/ellipticalshield/lighting"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/ellipticalshield/lighting_head",
+      "sprite": "epicknightstfc:entity/ellipticalshield/lighting_head"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/ellipticalshield/lily",
+      "sprite": "epicknightstfc:entity/ellipticalshield/lily"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/ellipticalshield/lion1",
+      "sprite": "epicknightstfc:entity/ellipticalshield/lion1"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/ellipticalshield/lion2",
+      "sprite": "epicknightstfc:entity/ellipticalshield/lion2"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/ellipticalshield/mermaid",
+      "sprite": "epicknightstfc:entity/ellipticalshield/mermaid"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/ellipticalshield/mojang",
+      "sprite": "epicknightstfc:entity/ellipticalshield/mojang"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/ellipticalshield/orthodox_cross",
+      "sprite": "epicknightstfc:entity/ellipticalshield/orthodox_cross"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/ellipticalshield/piglin",
+      "sprite": "epicknightstfc:entity/ellipticalshield/piglin"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/ellipticalshield/rhombus",
+      "sprite": "epicknightstfc:entity/ellipticalshield/rhombus"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/ellipticalshield/sea_serpent",
+      "sprite": "epicknightstfc:entity/ellipticalshield/sea_serpent"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/ellipticalshield/skull",
+      "sprite": "epicknightstfc:entity/ellipticalshield/skull"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/ellipticalshield/small_stripes",
+      "sprite": "epicknightstfc:entity/ellipticalshield/small_stripes"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/ellipticalshield/snake",
+      "sprite": "epicknightstfc:entity/ellipticalshield/snake"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/ellipticalshield/square_bottom_left",
+      "sprite": "epicknightstfc:entity/ellipticalshield/square_bottom_left"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/ellipticalshield/square_bottom_right",
+      "sprite": "epicknightstfc:entity/ellipticalshield/square_bottom_right"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/ellipticalshield/square_top_left",
+      "sprite": "epicknightstfc:entity/ellipticalshield/square_top_left"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/ellipticalshield/square_top_right",
+      "sprite": "epicknightstfc:entity/ellipticalshield/square_top_right"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/ellipticalshield/straight_cross",
+      "sprite": "epicknightstfc:entity/ellipticalshield/straight_cross"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/ellipticalshield/stripe_bottom",
+      "sprite": "epicknightstfc:entity/ellipticalshield/stripe_bottom"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/ellipticalshield/stripe_center",
+      "sprite": "epicknightstfc:entity/ellipticalshield/stripe_center"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/ellipticalshield/stripe_downleft",
+      "sprite": "epicknightstfc:entity/ellipticalshield/stripe_downleft"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/ellipticalshield/stripe_downright",
+      "sprite": "epicknightstfc:entity/ellipticalshield/stripe_downright"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/ellipticalshield/stripe_left",
+      "sprite": "epicknightstfc:entity/ellipticalshield/stripe_left"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/ellipticalshield/stripe_middle",
+      "sprite": "epicknightstfc:entity/ellipticalshield/stripe_middle"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/ellipticalshield/stripe_right",
+      "sprite": "epicknightstfc:entity/ellipticalshield/stripe_right"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/ellipticalshield/stripe_top",
+      "sprite": "epicknightstfc:entity/ellipticalshield/stripe_top"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/ellipticalshield/sun",
+      "sprite": "epicknightstfc:entity/ellipticalshield/sun"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/ellipticalshield/swords",
+      "sprite": "epicknightstfc:entity/ellipticalshield/swords"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/ellipticalshield/tower",
+      "sprite": "epicknightstfc:entity/ellipticalshield/tower"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/ellipticalshield/tree",
+      "sprite": "epicknightstfc:entity/ellipticalshield/tree"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/ellipticalshield/triangle_bottom",
+      "sprite": "epicknightstfc:entity/ellipticalshield/triangle_bottom"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/ellipticalshield/triangle_top",
+      "sprite": "epicknightstfc:entity/ellipticalshield/triangle_top"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/ellipticalshield/triangles_bottom",
+      "sprite": "epicknightstfc:entity/ellipticalshield/triangles_bottom"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/ellipticalshield/triangles_top",
+      "sprite": "epicknightstfc:entity/ellipticalshield/triangles_top"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/ellipticalshield/troll",
+      "sprite": "epicknightstfc:entity/ellipticalshield/troll"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/ellipticalshield/two_headed_eagle",
+      "sprite": "epicknightstfc:entity/ellipticalshield/two_headed_eagle"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/ellipticalshield/unicorn",
+      "sprite": "epicknightstfc:entity/ellipticalshield/unicorn"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/ellipticalshield/weezer",
+      "sprite": "epicknightstfc:entity/ellipticalshield/weezer"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/heatershield/amphithere",
+      "sprite": "epicknightstfc:entity/heatershield/amphithere"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/heatershield/apostolic_cross",
+      "sprite": "epicknightstfc:entity/heatershield/apostolic_cross"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/heatershield/base",
+      "sprite": "epicknightstfc:entity/heatershield/base"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/heatershield/bird",
+      "sprite": "epicknightstfc:entity/heatershield/bird"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/heatershield/border",
+      "sprite": "epicknightstfc:entity/heatershield/border"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/heatershield/bowl",
+      "sprite": "epicknightstfc:entity/heatershield/bowl"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/heatershield/bricks",
+      "sprite": "epicknightstfc:entity/heatershield/bricks"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/heatershield/bull",
+      "sprite": "epicknightstfc:entity/heatershield/bull"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/heatershield/chess",
+      "sprite": "epicknightstfc:entity/heatershield/chess"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/heatershield/circle",
+      "sprite": "epicknightstfc:entity/heatershield/circle"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/heatershield/creeper",
+      "sprite": "epicknightstfc:entity/heatershield/creeper"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/heatershield/cross",
+      "sprite": "epicknightstfc:entity/heatershield/cross"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/heatershield/crusader_cross",
+      "sprite": "epicknightstfc:entity/heatershield/crusader_cross"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/heatershield/curly_border",
+      "sprite": "epicknightstfc:entity/heatershield/curly_border"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/heatershield/diagonal_left",
+      "sprite": "epicknightstfc:entity/heatershield/diagonal_left"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/heatershield/diagonal_right",
+      "sprite": "epicknightstfc:entity/heatershield/diagonal_right"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/heatershield/diagonal_up_left",
+      "sprite": "epicknightstfc:entity/heatershield/diagonal_up_left"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/heatershield/diagonal_up_right",
+      "sprite": "epicknightstfc:entity/heatershield/diagonal_up_right"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/heatershield/dragon",
+      "sprite": "epicknightstfc:entity/heatershield/dragon"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/heatershield/dread",
+      "sprite": "epicknightstfc:entity/heatershield/dread"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/heatershield/eagle",
+      "sprite": "epicknightstfc:entity/heatershield/eagle"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/heatershield/eye",
+      "sprite": "epicknightstfc:entity/heatershield/eye"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/heatershield/fae",
+      "sprite": "epicknightstfc:entity/heatershield/fae"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/heatershield/feather",
+      "sprite": "epicknightstfc:entity/heatershield/feather"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/heatershield/fire",
+      "sprite": "epicknightstfc:entity/heatershield/fire"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/heatershield/fire_head",
+      "sprite": "epicknightstfc:entity/heatershield/fire_head"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/heatershield/flower",
+      "sprite": "epicknightstfc:entity/heatershield/flower"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/heatershield/globe",
+      "sprite": "epicknightstfc:entity/heatershield/globe"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/heatershield/gorgon",
+      "sprite": "epicknightstfc:entity/heatershield/gorgon"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/heatershield/gradient",
+      "sprite": "epicknightstfc:entity/heatershield/gradient"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/heatershield/gradient_up",
+      "sprite": "epicknightstfc:entity/heatershield/gradient_up"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/heatershield/half_horizontal",
+      "sprite": "epicknightstfc:entity/heatershield/half_horizontal"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/heatershield/half_horizontal_bottom",
+      "sprite": "epicknightstfc:entity/heatershield/half_horizontal_bottom"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/heatershield/half_vertical",
+      "sprite": "epicknightstfc:entity/heatershield/half_vertical"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/heatershield/half_vertical_right",
+      "sprite": "epicknightstfc:entity/heatershield/half_vertical_right"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/heatershield/hippocampus",
+      "sprite": "epicknightstfc:entity/heatershield/hippocampus"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/heatershield/hippogryph_head",
+      "sprite": "epicknightstfc:entity/heatershield/hippogryph_head"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/heatershield/horse",
+      "sprite": "epicknightstfc:entity/heatershield/horse"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/heatershield/ice",
+      "sprite": "epicknightstfc:entity/heatershield/ice"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/heatershield/ice_head",
+      "sprite": "epicknightstfc:entity/heatershield/ice_head"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/heatershield/lighting",
+      "sprite": "epicknightstfc:entity/heatershield/lighting"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/heatershield/lighting_head",
+      "sprite": "epicknightstfc:entity/heatershield/lighting_head"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/heatershield/lily",
+      "sprite": "epicknightstfc:entity/heatershield/lily"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/heatershield/lion1",
+      "sprite": "epicknightstfc:entity/heatershield/lion1"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/heatershield/lion2",
+      "sprite": "epicknightstfc:entity/heatershield/lion2"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/heatershield/mermaid",
+      "sprite": "epicknightstfc:entity/heatershield/mermaid"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/heatershield/mojang",
+      "sprite": "epicknightstfc:entity/heatershield/mojang"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/heatershield/orthodox_cross",
+      "sprite": "epicknightstfc:entity/heatershield/orthodox_cross"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/heatershield/piglin",
+      "sprite": "epicknightstfc:entity/heatershield/piglin"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/heatershield/rhombus",
+      "sprite": "epicknightstfc:entity/heatershield/rhombus"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/heatershield/sea_serpent",
+      "sprite": "epicknightstfc:entity/heatershield/sea_serpent"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/heatershield/skull",
+      "sprite": "epicknightstfc:entity/heatershield/skull"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/heatershield/small_stripes",
+      "sprite": "epicknightstfc:entity/heatershield/small_stripes"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/heatershield/snake",
+      "sprite": "epicknightstfc:entity/heatershield/snake"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/heatershield/square_bottom_left",
+      "sprite": "epicknightstfc:entity/heatershield/square_bottom_left"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/heatershield/square_bottom_right",
+      "sprite": "epicknightstfc:entity/heatershield/square_bottom_right"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/heatershield/square_top_left",
+      "sprite": "epicknightstfc:entity/heatershield/square_top_left"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/heatershield/square_top_right",
+      "sprite": "epicknightstfc:entity/heatershield/square_top_right"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/heatershield/straight_cross",
+      "sprite": "epicknightstfc:entity/heatershield/straight_cross"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/heatershield/stripe_bottom",
+      "sprite": "epicknightstfc:entity/heatershield/stripe_bottom"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/heatershield/stripe_center",
+      "sprite": "epicknightstfc:entity/heatershield/stripe_center"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/heatershield/stripe_downleft",
+      "sprite": "epicknightstfc:entity/heatershield/stripe_downleft"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/heatershield/stripe_downright",
+      "sprite": "epicknightstfc:entity/heatershield/stripe_downright"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/heatershield/stripe_left",
+      "sprite": "epicknightstfc:entity/heatershield/stripe_left"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/heatershield/stripe_middle",
+      "sprite": "epicknightstfc:entity/heatershield/stripe_middle"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/heatershield/stripe_right",
+      "sprite": "epicknightstfc:entity/heatershield/stripe_right"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/heatershield/stripe_top",
+      "sprite": "epicknightstfc:entity/heatershield/stripe_top"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/heatershield/sun",
+      "sprite": "epicknightstfc:entity/heatershield/sun"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/heatershield/swords",
+      "sprite": "epicknightstfc:entity/heatershield/swords"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/heatershield/tower",
+      "sprite": "epicknightstfc:entity/heatershield/tower"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/heatershield/tree",
+      "sprite": "epicknightstfc:entity/heatershield/tree"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/heatershield/triangle_bottom",
+      "sprite": "epicknightstfc:entity/heatershield/triangle_bottom"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/heatershield/triangle_top",
+      "sprite": "epicknightstfc:entity/heatershield/triangle_top"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/heatershield/triangles_bottom",
+      "sprite": "epicknightstfc:entity/heatershield/triangles_bottom"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/heatershield/triangles_top",
+      "sprite": "epicknightstfc:entity/heatershield/triangles_top"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/heatershield/troll",
+      "sprite": "epicknightstfc:entity/heatershield/troll"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/heatershield/two_headed_eagle",
+      "sprite": "epicknightstfc:entity/heatershield/two_headed_eagle"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/heatershield/unicorn",
+      "sprite": "epicknightstfc:entity/heatershield/unicorn"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/heatershield/weezer",
+      "sprite": "epicknightstfc:entity/heatershield/weezer"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/kiteshield/amphithere",
+      "sprite": "epicknightstfc:entity/kiteshield/amphithere"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/kiteshield/apostolic_cross",
+      "sprite": "epicknightstfc:entity/kiteshield/apostolic_cross"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/kiteshield/base",
+      "sprite": "epicknightstfc:entity/kiteshield/base"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/kiteshield/bird",
+      "sprite": "epicknightstfc:entity/kiteshield/bird"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/kiteshield/border",
+      "sprite": "epicknightstfc:entity/kiteshield/border"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/kiteshield/bowl",
+      "sprite": "epicknightstfc:entity/kiteshield/bowl"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/kiteshield/bricks",
+      "sprite": "epicknightstfc:entity/kiteshield/bricks"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/kiteshield/bull",
+      "sprite": "epicknightstfc:entity/kiteshield/bull"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/kiteshield/chess",
+      "sprite": "epicknightstfc:entity/kiteshield/chess"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/kiteshield/circle",
+      "sprite": "epicknightstfc:entity/kiteshield/circle"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/kiteshield/creeper",
+      "sprite": "epicknightstfc:entity/kiteshield/creeper"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/kiteshield/cross",
+      "sprite": "epicknightstfc:entity/kiteshield/cross"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/kiteshield/crusader_cross",
+      "sprite": "epicknightstfc:entity/kiteshield/crusader_cross"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/kiteshield/curly_border",
+      "sprite": "epicknightstfc:entity/kiteshield/curly_border"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/kiteshield/diagonal_left",
+      "sprite": "epicknightstfc:entity/kiteshield/diagonal_left"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/kiteshield/diagonal_right",
+      "sprite": "epicknightstfc:entity/kiteshield/diagonal_right"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/kiteshield/diagonal_up_left",
+      "sprite": "epicknightstfc:entity/kiteshield/diagonal_up_left"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/kiteshield/diagonal_up_right",
+      "sprite": "epicknightstfc:entity/kiteshield/diagonal_up_right"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/kiteshield/dragon",
+      "sprite": "epicknightstfc:entity/kiteshield/dragon"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/kiteshield/dread",
+      "sprite": "epicknightstfc:entity/kiteshield/dread"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/kiteshield/eagle",
+      "sprite": "epicknightstfc:entity/kiteshield/eagle"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/kiteshield/eye",
+      "sprite": "epicknightstfc:entity/kiteshield/eye"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/kiteshield/fae",
+      "sprite": "epicknightstfc:entity/kiteshield/fae"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/kiteshield/feather",
+      "sprite": "epicknightstfc:entity/kiteshield/feather"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/kiteshield/fire",
+      "sprite": "epicknightstfc:entity/kiteshield/fire"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/kiteshield/fire_head",
+      "sprite": "epicknightstfc:entity/kiteshield/fire_head"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/kiteshield/flower",
+      "sprite": "epicknightstfc:entity/kiteshield/flower"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/kiteshield/globe",
+      "sprite": "epicknightstfc:entity/kiteshield/globe"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/kiteshield/gorgon",
+      "sprite": "epicknightstfc:entity/kiteshield/gorgon"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/kiteshield/gradient",
+      "sprite": "epicknightstfc:entity/kiteshield/gradient"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/kiteshield/gradient_up",
+      "sprite": "epicknightstfc:entity/kiteshield/gradient_up"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/kiteshield/half_horizontal",
+      "sprite": "epicknightstfc:entity/kiteshield/half_horizontal"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/kiteshield/half_horizontal_bottom",
+      "sprite": "epicknightstfc:entity/kiteshield/half_horizontal_bottom"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/kiteshield/half_vertical",
+      "sprite": "epicknightstfc:entity/kiteshield/half_vertical"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/kiteshield/half_vertical_right",
+      "sprite": "epicknightstfc:entity/kiteshield/half_vertical_right"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/kiteshield/hippocampus",
+      "sprite": "epicknightstfc:entity/kiteshield/hippocampus"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/kiteshield/hippogryph_head",
+      "sprite": "epicknightstfc:entity/kiteshield/hippogryph_head"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/kiteshield/horse",
+      "sprite": "epicknightstfc:entity/kiteshield/horse"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/kiteshield/ice",
+      "sprite": "epicknightstfc:entity/kiteshield/ice"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/kiteshield/ice_head",
+      "sprite": "epicknightstfc:entity/kiteshield/ice_head"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/kiteshield/lighting",
+      "sprite": "epicknightstfc:entity/kiteshield/lighting"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/kiteshield/lighting_head",
+      "sprite": "epicknightstfc:entity/kiteshield/lighting_head"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/kiteshield/lily",
+      "sprite": "epicknightstfc:entity/kiteshield/lily"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/kiteshield/lion1",
+      "sprite": "epicknightstfc:entity/kiteshield/lion1"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/kiteshield/lion2",
+      "sprite": "epicknightstfc:entity/kiteshield/lion2"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/kiteshield/mermaid",
+      "sprite": "epicknightstfc:entity/kiteshield/mermaid"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/kiteshield/mojang",
+      "sprite": "epicknightstfc:entity/kiteshield/mojang"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/kiteshield/orthodox_cross",
+      "sprite": "epicknightstfc:entity/kiteshield/orthodox_cross"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/kiteshield/piglin",
+      "sprite": "epicknightstfc:entity/kiteshield/piglin"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/kiteshield/rhombus",
+      "sprite": "epicknightstfc:entity/kiteshield/rhombus"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/kiteshield/sea_serpent",
+      "sprite": "epicknightstfc:entity/kiteshield/sea_serpent"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/kiteshield/skull",
+      "sprite": "epicknightstfc:entity/kiteshield/skull"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/kiteshield/small_stripes",
+      "sprite": "epicknightstfc:entity/kiteshield/small_stripes"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/kiteshield/snake",
+      "sprite": "epicknightstfc:entity/kiteshield/snake"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/kiteshield/square_bottom_left",
+      "sprite": "epicknightstfc:entity/kiteshield/square_bottom_left"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/kiteshield/square_bottom_right",
+      "sprite": "epicknightstfc:entity/kiteshield/square_bottom_right"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/kiteshield/square_top_left",
+      "sprite": "epicknightstfc:entity/kiteshield/square_top_left"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/kiteshield/square_top_right",
+      "sprite": "epicknightstfc:entity/kiteshield/square_top_right"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/kiteshield/straight_cross",
+      "sprite": "epicknightstfc:entity/kiteshield/straight_cross"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/kiteshield/stripe_bottom",
+      "sprite": "epicknightstfc:entity/kiteshield/stripe_bottom"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/kiteshield/stripe_center",
+      "sprite": "epicknightstfc:entity/kiteshield/stripe_center"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/kiteshield/stripe_downleft",
+      "sprite": "epicknightstfc:entity/kiteshield/stripe_downleft"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/kiteshield/stripe_downright",
+      "sprite": "epicknightstfc:entity/kiteshield/stripe_downright"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/kiteshield/stripe_left",
+      "sprite": "epicknightstfc:entity/kiteshield/stripe_left"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/kiteshield/stripe_middle",
+      "sprite": "epicknightstfc:entity/kiteshield/stripe_middle"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/kiteshield/stripe_right",
+      "sprite": "epicknightstfc:entity/kiteshield/stripe_right"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/kiteshield/stripe_top",
+      "sprite": "epicknightstfc:entity/kiteshield/stripe_top"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/kiteshield/sun",
+      "sprite": "epicknightstfc:entity/kiteshield/sun"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/kiteshield/swords",
+      "sprite": "epicknightstfc:entity/kiteshield/swords"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/kiteshield/tower",
+      "sprite": "epicknightstfc:entity/kiteshield/tower"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/kiteshield/tree",
+      "sprite": "epicknightstfc:entity/kiteshield/tree"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/kiteshield/triangle_bottom",
+      "sprite": "epicknightstfc:entity/kiteshield/triangle_bottom"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/kiteshield/triangle_top",
+      "sprite": "epicknightstfc:entity/kiteshield/triangle_top"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/kiteshield/triangles_bottom",
+      "sprite": "epicknightstfc:entity/kiteshield/triangles_bottom"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/kiteshield/triangles_top",
+      "sprite": "epicknightstfc:entity/kiteshield/triangles_top"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/kiteshield/troll",
+      "sprite": "epicknightstfc:entity/kiteshield/troll"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/kiteshield/two_headed_eagle",
+      "sprite": "epicknightstfc:entity/kiteshield/two_headed_eagle"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/kiteshield/unicorn",
+      "sprite": "epicknightstfc:entity/kiteshield/unicorn"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/kiteshield/weezer",
+      "sprite": "epicknightstfc:entity/kiteshield/weezer"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/pavese/amphithere",
+      "sprite": "epicknightstfc:entity/pavese/amphithere"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/pavese/apostolic_cross",
+      "sprite": "epicknightstfc:entity/pavese/apostolic_cross"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/pavese/base",
+      "sprite": "epicknightstfc:entity/pavese/base"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/pavese/bird",
+      "sprite": "epicknightstfc:entity/pavese/bird"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/pavese/border",
+      "sprite": "epicknightstfc:entity/pavese/border"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/pavese/bowl",
+      "sprite": "epicknightstfc:entity/pavese/bowl"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/pavese/bricks",
+      "sprite": "epicknightstfc:entity/pavese/bricks"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/pavese/bull",
+      "sprite": "epicknightstfc:entity/pavese/bull"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/pavese/chess",
+      "sprite": "epicknightstfc:entity/pavese/chess"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/pavese/circle",
+      "sprite": "epicknightstfc:entity/pavese/circle"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/pavese/creeper",
+      "sprite": "epicknightstfc:entity/pavese/creeper"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/pavese/cross",
+      "sprite": "epicknightstfc:entity/pavese/cross"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/pavese/crusader_cross",
+      "sprite": "epicknightstfc:entity/pavese/crusader_cross"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/pavese/curly_border",
+      "sprite": "epicknightstfc:entity/pavese/curly_border"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/pavese/diagonal_left",
+      "sprite": "epicknightstfc:entity/pavese/diagonal_left"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/pavese/diagonal_right",
+      "sprite": "epicknightstfc:entity/pavese/diagonal_right"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/pavese/diagonal_up_left",
+      "sprite": "epicknightstfc:entity/pavese/diagonal_up_left"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/pavese/diagonal_up_right",
+      "sprite": "epicknightstfc:entity/pavese/diagonal_up_right"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/pavese/dragon",
+      "sprite": "epicknightstfc:entity/pavese/dragon"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/pavese/dread",
+      "sprite": "epicknightstfc:entity/pavese/dread"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/pavese/eagle",
+      "sprite": "epicknightstfc:entity/pavese/eagle"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/pavese/eye",
+      "sprite": "epicknightstfc:entity/pavese/eye"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/pavese/fae",
+      "sprite": "epicknightstfc:entity/pavese/fae"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/pavese/feather",
+      "sprite": "epicknightstfc:entity/pavese/feather"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/pavese/fire",
+      "sprite": "epicknightstfc:entity/pavese/fire"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/pavese/fire_head",
+      "sprite": "epicknightstfc:entity/pavese/fire_head"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/pavese/flower",
+      "sprite": "epicknightstfc:entity/pavese/flower"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/pavese/globe",
+      "sprite": "epicknightstfc:entity/pavese/globe"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/pavese/gorgon",
+      "sprite": "epicknightstfc:entity/pavese/gorgon"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/pavese/gradient",
+      "sprite": "epicknightstfc:entity/pavese/gradient"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/pavese/gradient_up",
+      "sprite": "epicknightstfc:entity/pavese/gradient_up"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/pavese/half_horizontal",
+      "sprite": "epicknightstfc:entity/pavese/half_horizontal"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/pavese/half_horizontal_bottom",
+      "sprite": "epicknightstfc:entity/pavese/half_horizontal_bottom"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/pavese/half_vertical",
+      "sprite": "epicknightstfc:entity/pavese/half_vertical"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/pavese/half_vertical_right",
+      "sprite": "epicknightstfc:entity/pavese/half_vertical_right"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/pavese/hippocampus",
+      "sprite": "epicknightstfc:entity/pavese/hippocampus"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/pavese/hippogryph_head",
+      "sprite": "epicknightstfc:entity/pavese/hippogryph_head"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/pavese/horse",
+      "sprite": "epicknightstfc:entity/pavese/horse"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/pavese/ice",
+      "sprite": "epicknightstfc:entity/pavese/ice"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/pavese/ice_head",
+      "sprite": "epicknightstfc:entity/pavese/ice_head"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/pavese/lighting",
+      "sprite": "epicknightstfc:entity/pavese/lighting"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/pavese/lighting_head",
+      "sprite": "epicknightstfc:entity/pavese/lighting_head"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/pavese/lily",
+      "sprite": "epicknightstfc:entity/pavese/lily"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/pavese/lion1",
+      "sprite": "epicknightstfc:entity/pavese/lion1"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/pavese/lion2",
+      "sprite": "epicknightstfc:entity/pavese/lion2"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/pavese/mermaid",
+      "sprite": "epicknightstfc:entity/pavese/mermaid"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/pavese/mojang",
+      "sprite": "epicknightstfc:entity/pavese/mojang"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/pavese/orthodox_cross",
+      "sprite": "epicknightstfc:entity/pavese/orthodox_cross"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/pavese/piglin",
+      "sprite": "epicknightstfc:entity/pavese/piglin"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/pavese/rhombus",
+      "sprite": "epicknightstfc:entity/pavese/rhombus"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/pavese/sea_serpent",
+      "sprite": "epicknightstfc:entity/pavese/sea_serpent"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/pavese/skull",
+      "sprite": "epicknightstfc:entity/pavese/skull"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/pavese/small_stripes",
+      "sprite": "epicknightstfc:entity/pavese/small_stripes"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/pavese/snake",
+      "sprite": "epicknightstfc:entity/pavese/snake"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/pavese/square_bottom_left",
+      "sprite": "epicknightstfc:entity/pavese/square_bottom_left"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/pavese/square_bottom_right",
+      "sprite": "epicknightstfc:entity/pavese/square_bottom_right"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/pavese/square_top_left",
+      "sprite": "epicknightstfc:entity/pavese/square_top_left"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/pavese/square_top_right",
+      "sprite": "epicknightstfc:entity/pavese/square_top_right"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/pavese/straight_cross",
+      "sprite": "epicknightstfc:entity/pavese/straight_cross"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/pavese/stripe_bottom",
+      "sprite": "epicknightstfc:entity/pavese/stripe_bottom"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/pavese/stripe_center",
+      "sprite": "epicknightstfc:entity/pavese/stripe_center"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/pavese/stripe_downleft",
+      "sprite": "epicknightstfc:entity/pavese/stripe_downleft"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/pavese/stripe_downright",
+      "sprite": "epicknightstfc:entity/pavese/stripe_downright"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/pavese/stripe_left",
+      "sprite": "epicknightstfc:entity/pavese/stripe_left"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/pavese/stripe_middle",
+      "sprite": "epicknightstfc:entity/pavese/stripe_middle"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/pavese/stripe_right",
+      "sprite": "epicknightstfc:entity/pavese/stripe_right"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/pavese/stripe_top",
+      "sprite": "epicknightstfc:entity/pavese/stripe_top"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/pavese/sun",
+      "sprite": "epicknightstfc:entity/pavese/sun"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/pavese/swords",
+      "sprite": "epicknightstfc:entity/pavese/swords"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/pavese/tower",
+      "sprite": "epicknightstfc:entity/pavese/tower"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/pavese/tree",
+      "sprite": "epicknightstfc:entity/pavese/tree"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/pavese/triangle_bottom",
+      "sprite": "epicknightstfc:entity/pavese/triangle_bottom"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/pavese/triangle_top",
+      "sprite": "epicknightstfc:entity/pavese/triangle_top"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/pavese/triangles_bottom",
+      "sprite": "epicknightstfc:entity/pavese/triangles_bottom"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/pavese/triangles_top",
+      "sprite": "epicknightstfc:entity/pavese/triangles_top"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/pavese/troll",
+      "sprite": "epicknightstfc:entity/pavese/troll"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/pavese/two_headed_eagle",
+      "sprite": "epicknightstfc:entity/pavese/two_headed_eagle"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/pavese/unicorn",
+      "sprite": "epicknightstfc:entity/pavese/unicorn"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/pavese/weezer",
+      "sprite": "epicknightstfc:entity/pavese/weezer"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/roundshield/amphithere",
+      "sprite": "epicknightstfc:entity/roundshield/amphithere"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/roundshield/apostolic_cross",
+      "sprite": "epicknightstfc:entity/roundshield/apostolic_cross"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/roundshield/base",
+      "sprite": "epicknightstfc:entity/roundshield/base"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/roundshield/bird",
+      "sprite": "epicknightstfc:entity/roundshield/bird"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/roundshield/border",
+      "sprite": "epicknightstfc:entity/roundshield/border"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/roundshield/bowl",
+      "sprite": "epicknightstfc:entity/roundshield/bowl"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/roundshield/bricks",
+      "sprite": "epicknightstfc:entity/roundshield/bricks"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/roundshield/bull",
+      "sprite": "epicknightstfc:entity/roundshield/bull"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/roundshield/chess",
+      "sprite": "epicknightstfc:entity/roundshield/chess"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/roundshield/circle",
+      "sprite": "epicknightstfc:entity/roundshield/circle"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/roundshield/creeper",
+      "sprite": "epicknightstfc:entity/roundshield/creeper"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/roundshield/cross",
+      "sprite": "epicknightstfc:entity/roundshield/cross"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/roundshield/crusader_cross",
+      "sprite": "epicknightstfc:entity/roundshield/crusader_cross"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/roundshield/curly_border",
+      "sprite": "epicknightstfc:entity/roundshield/curly_border"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/roundshield/diagonal_left",
+      "sprite": "epicknightstfc:entity/roundshield/diagonal_left"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/roundshield/diagonal_right",
+      "sprite": "epicknightstfc:entity/roundshield/diagonal_right"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/roundshield/diagonal_up_left",
+      "sprite": "epicknightstfc:entity/roundshield/diagonal_up_left"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/roundshield/diagonal_up_right",
+      "sprite": "epicknightstfc:entity/roundshield/diagonal_up_right"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/roundshield/dragon",
+      "sprite": "epicknightstfc:entity/roundshield/dragon"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/roundshield/dread",
+      "sprite": "epicknightstfc:entity/roundshield/dread"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/roundshield/eagle",
+      "sprite": "epicknightstfc:entity/roundshield/eagle"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/roundshield/eye",
+      "sprite": "epicknightstfc:entity/roundshield/eye"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/roundshield/fae",
+      "sprite": "epicknightstfc:entity/roundshield/fae"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/roundshield/feather",
+      "sprite": "epicknightstfc:entity/roundshield/feather"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/roundshield/fire",
+      "sprite": "epicknightstfc:entity/roundshield/fire"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/roundshield/fire_head",
+      "sprite": "epicknightstfc:entity/roundshield/fire_head"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/roundshield/flower",
+      "sprite": "epicknightstfc:entity/roundshield/flower"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/roundshield/globe",
+      "sprite": "epicknightstfc:entity/roundshield/globe"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/roundshield/gorgon",
+      "sprite": "epicknightstfc:entity/roundshield/gorgon"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/roundshield/gradient",
+      "sprite": "epicknightstfc:entity/roundshield/gradient"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/roundshield/gradient_up",
+      "sprite": "epicknightstfc:entity/roundshield/gradient_up"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/roundshield/half_horizontal",
+      "sprite": "epicknightstfc:entity/roundshield/half_horizontal"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/roundshield/half_horizontal_bottom",
+      "sprite": "epicknightstfc:entity/roundshield/half_horizontal_bottom"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/roundshield/half_vertical",
+      "sprite": "epicknightstfc:entity/roundshield/half_vertical"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/roundshield/half_vertical_right",
+      "sprite": "epicknightstfc:entity/roundshield/half_vertical_right"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/roundshield/hippocampus",
+      "sprite": "epicknightstfc:entity/roundshield/hippocampus"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/roundshield/hippogryph_head",
+      "sprite": "epicknightstfc:entity/roundshield/hippogryph_head"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/roundshield/horse",
+      "sprite": "epicknightstfc:entity/roundshield/horse"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/roundshield/ice",
+      "sprite": "epicknightstfc:entity/roundshield/ice"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/roundshield/ice_head",
+      "sprite": "epicknightstfc:entity/roundshield/ice_head"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/roundshield/lighting",
+      "sprite": "epicknightstfc:entity/roundshield/lighting"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/roundshield/lighting_head",
+      "sprite": "epicknightstfc:entity/roundshield/lighting_head"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/roundshield/lily",
+      "sprite": "epicknightstfc:entity/roundshield/lily"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/roundshield/lion1",
+      "sprite": "epicknightstfc:entity/roundshield/lion1"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/roundshield/lion2",
+      "sprite": "epicknightstfc:entity/roundshield/lion2"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/roundshield/mermaid",
+      "sprite": "epicknightstfc:entity/roundshield/mermaid"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/roundshield/mojang",
+      "sprite": "epicknightstfc:entity/roundshield/mojang"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/roundshield/orthodox_cross",
+      "sprite": "epicknightstfc:entity/roundshield/orthodox_cross"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/roundshield/piglin",
+      "sprite": "epicknightstfc:entity/roundshield/piglin"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/roundshield/rhombus",
+      "sprite": "epicknightstfc:entity/roundshield/rhombus"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/roundshield/sea_serpent",
+      "sprite": "epicknightstfc:entity/roundshield/sea_serpent"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/roundshield/skull",
+      "sprite": "epicknightstfc:entity/roundshield/skull"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/roundshield/small_stripes",
+      "sprite": "epicknightstfc:entity/roundshield/small_stripes"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/roundshield/snake",
+      "sprite": "epicknightstfc:entity/roundshield/snake"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/roundshield/square_bottom_left",
+      "sprite": "epicknightstfc:entity/roundshield/square_bottom_left"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/roundshield/square_bottom_right",
+      "sprite": "epicknightstfc:entity/roundshield/square_bottom_right"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/roundshield/square_top_left",
+      "sprite": "epicknightstfc:entity/roundshield/square_top_left"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/roundshield/square_top_right",
+      "sprite": "epicknightstfc:entity/roundshield/square_top_right"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/roundshield/straight_cross",
+      "sprite": "epicknightstfc:entity/roundshield/straight_cross"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/roundshield/stripe_bottom",
+      "sprite": "epicknightstfc:entity/roundshield/stripe_bottom"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/roundshield/stripe_center",
+      "sprite": "epicknightstfc:entity/roundshield/stripe_center"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/roundshield/stripe_downleft",
+      "sprite": "epicknightstfc:entity/roundshield/stripe_downleft"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/roundshield/stripe_downright",
+      "sprite": "epicknightstfc:entity/roundshield/stripe_downright"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/roundshield/stripe_left",
+      "sprite": "epicknightstfc:entity/roundshield/stripe_left"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/roundshield/stripe_middle",
+      "sprite": "epicknightstfc:entity/roundshield/stripe_middle"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/roundshield/stripe_right",
+      "sprite": "epicknightstfc:entity/roundshield/stripe_right"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/roundshield/stripe_top",
+      "sprite": "epicknightstfc:entity/roundshield/stripe_top"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/roundshield/sun",
+      "sprite": "epicknightstfc:entity/roundshield/sun"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/roundshield/swords",
+      "sprite": "epicknightstfc:entity/roundshield/swords"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/roundshield/tower",
+      "sprite": "epicknightstfc:entity/roundshield/tower"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/roundshield/tree",
+      "sprite": "epicknightstfc:entity/roundshield/tree"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/roundshield/triangle_bottom",
+      "sprite": "epicknightstfc:entity/roundshield/triangle_bottom"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/roundshield/triangle_top",
+      "sprite": "epicknightstfc:entity/roundshield/triangle_top"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/roundshield/triangles_bottom",
+      "sprite": "epicknightstfc:entity/roundshield/triangles_bottom"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/roundshield/triangles_top",
+      "sprite": "epicknightstfc:entity/roundshield/triangles_top"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/roundshield/troll",
+      "sprite": "epicknightstfc:entity/roundshield/troll"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/roundshield/two_headed_eagle",
+      "sprite": "epicknightstfc:entity/roundshield/two_headed_eagle"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/roundshield/unicorn",
+      "sprite": "epicknightstfc:entity/roundshield/unicorn"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/roundshield/weezer",
+      "sprite": "epicknightstfc:entity/roundshield/weezer"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/tartsche/amphithere",
+      "sprite": "epicknightstfc:entity/tartsche/amphithere"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/tartsche/apostolic_cross",
+      "sprite": "epicknightstfc:entity/tartsche/apostolic_cross"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/tartsche/base",
+      "sprite": "epicknightstfc:entity/tartsche/base"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/tartsche/bird",
+      "sprite": "epicknightstfc:entity/tartsche/bird"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/tartsche/border",
+      "sprite": "epicknightstfc:entity/tartsche/border"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/tartsche/bowl",
+      "sprite": "epicknightstfc:entity/tartsche/bowl"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/tartsche/bricks",
+      "sprite": "epicknightstfc:entity/tartsche/bricks"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/tartsche/bull",
+      "sprite": "epicknightstfc:entity/tartsche/bull"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/tartsche/chess",
+      "sprite": "epicknightstfc:entity/tartsche/chess"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/tartsche/circle",
+      "sprite": "epicknightstfc:entity/tartsche/circle"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/tartsche/creeper",
+      "sprite": "epicknightstfc:entity/tartsche/creeper"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/tartsche/cross",
+      "sprite": "epicknightstfc:entity/tartsche/cross"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/tartsche/crusader_cross",
+      "sprite": "epicknightstfc:entity/tartsche/crusader_cross"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/tartsche/curly_border",
+      "sprite": "epicknightstfc:entity/tartsche/curly_border"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/tartsche/diagonal_left",
+      "sprite": "epicknightstfc:entity/tartsche/diagonal_left"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/tartsche/diagonal_right",
+      "sprite": "epicknightstfc:entity/tartsche/diagonal_right"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/tartsche/diagonal_up_left",
+      "sprite": "epicknightstfc:entity/tartsche/diagonal_up_left"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/tartsche/diagonal_up_right",
+      "sprite": "epicknightstfc:entity/tartsche/diagonal_up_right"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/tartsche/dragon",
+      "sprite": "epicknightstfc:entity/tartsche/dragon"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/tartsche/dread",
+      "sprite": "epicknightstfc:entity/tartsche/dread"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/tartsche/eagle",
+      "sprite": "epicknightstfc:entity/tartsche/eagle"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/tartsche/eye",
+      "sprite": "epicknightstfc:entity/tartsche/eye"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/tartsche/fae",
+      "sprite": "epicknightstfc:entity/tartsche/fae"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/tartsche/feather",
+      "sprite": "epicknightstfc:entity/tartsche/feather"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/tartsche/fire",
+      "sprite": "epicknightstfc:entity/tartsche/fire"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/tartsche/fire_head",
+      "sprite": "epicknightstfc:entity/tartsche/fire_head"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/tartsche/flower",
+      "sprite": "epicknightstfc:entity/tartsche/flower"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/tartsche/globe",
+      "sprite": "epicknightstfc:entity/tartsche/globe"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/tartsche/gorgon",
+      "sprite": "epicknightstfc:entity/tartsche/gorgon"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/tartsche/gradient",
+      "sprite": "epicknightstfc:entity/tartsche/gradient"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/tartsche/gradient_up",
+      "sprite": "epicknightstfc:entity/tartsche/gradient_up"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/tartsche/half_horizontal",
+      "sprite": "epicknightstfc:entity/tartsche/half_horizontal"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/tartsche/half_horizontal_bottom",
+      "sprite": "epicknightstfc:entity/tartsche/half_horizontal_bottom"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/tartsche/half_vertical",
+      "sprite": "epicknightstfc:entity/tartsche/half_vertical"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/tartsche/half_vertical_right",
+      "sprite": "epicknightstfc:entity/tartsche/half_vertical_right"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/tartsche/hippocampus",
+      "sprite": "epicknightstfc:entity/tartsche/hippocampus"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/tartsche/hippogryph_head",
+      "sprite": "epicknightstfc:entity/tartsche/hippogryph_head"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/tartsche/horse",
+      "sprite": "epicknightstfc:entity/tartsche/horse"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/tartsche/ice",
+      "sprite": "epicknightstfc:entity/tartsche/ice"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/tartsche/ice_head",
+      "sprite": "epicknightstfc:entity/tartsche/ice_head"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/tartsche/lighting",
+      "sprite": "epicknightstfc:entity/tartsche/lighting"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/tartsche/lighting_head",
+      "sprite": "epicknightstfc:entity/tartsche/lighting_head"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/tartsche/lily",
+      "sprite": "epicknightstfc:entity/tartsche/lily"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/tartsche/lion1",
+      "sprite": "epicknightstfc:entity/tartsche/lion1"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/tartsche/lion2",
+      "sprite": "epicknightstfc:entity/tartsche/lion2"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/tartsche/mermaid",
+      "sprite": "epicknightstfc:entity/tartsche/mermaid"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/tartsche/mojang",
+      "sprite": "epicknightstfc:entity/tartsche/mojang"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/tartsche/orthodox_cross",
+      "sprite": "epicknightstfc:entity/tartsche/orthodox_cross"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/tartsche/piglin",
+      "sprite": "epicknightstfc:entity/tartsche/piglin"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/tartsche/rhombus",
+      "sprite": "epicknightstfc:entity/tartsche/rhombus"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/tartsche/sea_serpent",
+      "sprite": "epicknightstfc:entity/tartsche/sea_serpent"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/tartsche/skull",
+      "sprite": "epicknightstfc:entity/tartsche/skull"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/tartsche/small_stripes",
+      "sprite": "epicknightstfc:entity/tartsche/small_stripes"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/tartsche/snake",
+      "sprite": "epicknightstfc:entity/tartsche/snake"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/tartsche/square_bottom_left",
+      "sprite": "epicknightstfc:entity/tartsche/square_bottom_left"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/tartsche/square_bottom_right",
+      "sprite": "epicknightstfc:entity/tartsche/square_bottom_right"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/tartsche/square_top_left",
+      "sprite": "epicknightstfc:entity/tartsche/square_top_left"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/tartsche/square_top_right",
+      "sprite": "epicknightstfc:entity/tartsche/square_top_right"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/tartsche/straight_cross",
+      "sprite": "epicknightstfc:entity/tartsche/straight_cross"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/tartsche/stripe_bottom",
+      "sprite": "epicknightstfc:entity/tartsche/stripe_bottom"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/tartsche/stripe_center",
+      "sprite": "epicknightstfc:entity/tartsche/stripe_center"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/tartsche/stripe_downleft",
+      "sprite": "epicknightstfc:entity/tartsche/stripe_downleft"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/tartsche/stripe_downright",
+      "sprite": "epicknightstfc:entity/tartsche/stripe_downright"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/tartsche/stripe_left",
+      "sprite": "epicknightstfc:entity/tartsche/stripe_left"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/tartsche/stripe_middle",
+      "sprite": "epicknightstfc:entity/tartsche/stripe_middle"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/tartsche/stripe_right",
+      "sprite": "epicknightstfc:entity/tartsche/stripe_right"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/tartsche/stripe_top",
+      "sprite": "epicknightstfc:entity/tartsche/stripe_top"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/tartsche/sun",
+      "sprite": "epicknightstfc:entity/tartsche/sun"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/tartsche/swords",
+      "sprite": "epicknightstfc:entity/tartsche/swords"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/tartsche/tower",
+      "sprite": "epicknightstfc:entity/tartsche/tower"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/tartsche/tree",
+      "sprite": "epicknightstfc:entity/tartsche/tree"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/tartsche/triangle_bottom",
+      "sprite": "epicknightstfc:entity/tartsche/triangle_bottom"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/tartsche/triangle_top",
+      "sprite": "epicknightstfc:entity/tartsche/triangle_top"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/tartsche/triangles_bottom",
+      "sprite": "epicknightstfc:entity/tartsche/triangles_bottom"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/tartsche/triangles_top",
+      "sprite": "epicknightstfc:entity/tartsche/triangles_top"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/tartsche/troll",
+      "sprite": "epicknightstfc:entity/tartsche/troll"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/tartsche/two_headed_eagle",
+      "sprite": "epicknightstfc:entity/tartsche/two_headed_eagle"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/tartsche/unicorn",
+      "sprite": "epicknightstfc:entity/tartsche/unicorn"
+    },
+    {
+      "type": "single",
+      "resource": "magistuarmory:entity/tartsche/weezer",
+      "sprite": "epicknightstfc:entity/tartsche/weezer"
+    },
+    {
+      "type": "single",
+      "resource": "antiquelegacy:entity/republic_scutum/amphithere",
+      "sprite": "epicknightstfc:entity/republic_scutum/amphithere"
+    },
+    {
+      "type": "single",
+      "resource": "antiquelegacy:entity/republic_scutum/apostolic_cross",
+      "sprite": "epicknightstfc:entity/republic_scutum/apostolic_cross"
+    },
+    {
+      "type": "single",
+      "resource": "antiquelegacy:entity/republic_scutum/base",
+      "sprite": "epicknightstfc:entity/republic_scutum/base"
+    },
+    {
+      "type": "single",
+      "resource": "antiquelegacy:entity/republic_scutum/bird",
+      "sprite": "epicknightstfc:entity/republic_scutum/bird"
+    },
+    {
+      "type": "single",
+      "resource": "antiquelegacy:entity/republic_scutum/border",
+      "sprite": "epicknightstfc:entity/republic_scutum/border"
+    },
+    {
+      "type": "single",
+      "resource": "antiquelegacy:entity/republic_scutum/bowl",
+      "sprite": "epicknightstfc:entity/republic_scutum/bowl"
+    },
+    {
+      "type": "single",
+      "resource": "antiquelegacy:entity/republic_scutum/bricks",
+      "sprite": "epicknightstfc:entity/republic_scutum/bricks"
+    },
+    {
+      "type": "single",
+      "resource": "antiquelegacy:entity/republic_scutum/bull",
+      "sprite": "epicknightstfc:entity/republic_scutum/bull"
+    },
+    {
+      "type": "single",
+      "resource": "antiquelegacy:entity/republic_scutum/chess",
+      "sprite": "epicknightstfc:entity/republic_scutum/chess"
+    },
+    {
+      "type": "single",
+      "resource": "antiquelegacy:entity/republic_scutum/circle",
+      "sprite": "epicknightstfc:entity/republic_scutum/circle"
+    },
+    {
+      "type": "single",
+      "resource": "antiquelegacy:entity/republic_scutum/creeper",
+      "sprite": "epicknightstfc:entity/republic_scutum/creeper"
+    },
+    {
+      "type": "single",
+      "resource": "antiquelegacy:entity/republic_scutum/cross",
+      "sprite": "epicknightstfc:entity/republic_scutum/cross"
+    },
+    {
+      "type": "single",
+      "resource": "antiquelegacy:entity/republic_scutum/crusader_cross",
+      "sprite": "epicknightstfc:entity/republic_scutum/crusader_cross"
+    },
+    {
+      "type": "single",
+      "resource": "antiquelegacy:entity/republic_scutum/curly_border",
+      "sprite": "epicknightstfc:entity/republic_scutum/curly_border"
+    },
+    {
+      "type": "single",
+      "resource": "antiquelegacy:entity/republic_scutum/diagonal_left",
+      "sprite": "epicknightstfc:entity/republic_scutum/diagonal_left"
+    },
+    {
+      "type": "single",
+      "resource": "antiquelegacy:entity/republic_scutum/diagonal_right",
+      "sprite": "epicknightstfc:entity/republic_scutum/diagonal_right"
+    },
+    {
+      "type": "single",
+      "resource": "antiquelegacy:entity/republic_scutum/diagonal_up_left",
+      "sprite": "epicknightstfc:entity/republic_scutum/diagonal_up_left"
+    },
+    {
+      "type": "single",
+      "resource": "antiquelegacy:entity/republic_scutum/diagonal_up_right",
+      "sprite": "epicknightstfc:entity/republic_scutum/diagonal_up_right"
+    },
+    {
+      "type": "single",
+      "resource": "antiquelegacy:entity/republic_scutum/dragon",
+      "sprite": "epicknightstfc:entity/republic_scutum/dragon"
+    },
+    {
+      "type": "single",
+      "resource": "antiquelegacy:entity/republic_scutum/dread",
+      "sprite": "epicknightstfc:entity/republic_scutum/dread"
+    },
+    {
+      "type": "single",
+      "resource": "antiquelegacy:entity/republic_scutum/eagle",
+      "sprite": "epicknightstfc:entity/republic_scutum/eagle"
+    },
+    {
+      "type": "single",
+      "resource": "antiquelegacy:entity/republic_scutum/eye",
+      "sprite": "epicknightstfc:entity/republic_scutum/eye"
+    },
+    {
+      "type": "single",
+      "resource": "antiquelegacy:entity/republic_scutum/fae",
+      "sprite": "epicknightstfc:entity/republic_scutum/fae"
+    },
+    {
+      "type": "single",
+      "resource": "antiquelegacy:entity/republic_scutum/feather",
+      "sprite": "epicknightstfc:entity/republic_scutum/feather"
+    },
+    {
+      "type": "single",
+      "resource": "antiquelegacy:entity/republic_scutum/fire",
+      "sprite": "epicknightstfc:entity/republic_scutum/fire"
+    },
+    {
+      "type": "single",
+      "resource": "antiquelegacy:entity/republic_scutum/half_horizontal",
+      "sprite": "epicknightstfc:entity/republic_scutum/half_horizontal"
+    },
+    {
+      "type": "single",
+      "resource": "antiquelegacy:entity/republic_scutum/half_horizontal_bottom",
+      "sprite": "epicknightstfc:entity/republic_scutum/half_horizontal_bottom"
+    },
+    {
+      "type": "single",
+      "resource": "antiquelegacy:entity/republic_scutum/half_vertical",
+      "sprite": "epicknightstfc:entity/republic_scutum/half_vertical"
+    },
+    {
+      "type": "single",
+      "resource": "antiquelegacy:entity/republic_scutum/half_vertical_right",
+      "sprite": "epicknightstfc:entity/republic_scutum/half_vertical_right"
+    },
+    {
+      "type": "single",
+      "resource": "antiquelegacy:entity/republic_scutum/horse",
+      "sprite": "epicknightstfc:entity/republic_scutum/horse"
+    },
+    {
+      "type": "single",
+      "resource": "antiquelegacy:entity/republic_scutum/ice",
+      "sprite": "epicknightstfc:entity/republic_scutum/ice"
+    },
+    {
+      "type": "single",
+      "resource": "antiquelegacy:entity/republic_scutum/ice_head",
+      "sprite": "epicknightstfc:entity/republic_scutum/ice_head"
+    },
+    {
+      "type": "single",
+      "resource": "antiquelegacy:entity/republic_scutum/lighting",
+      "sprite": "epicknightstfc:entity/republic_scutum/lighting"
+    },
+    {
+      "type": "single",
+      "resource": "antiquelegacy:entity/republic_scutum/lighting_head",
+      "sprite": "epicknightstfc:entity/republic_scutum/lighting_head"
+    },
+    {
+      "type": "single",
+      "resource": "antiquelegacy:entity/republic_scutum/lily",
+      "sprite": "epicknightstfc:entity/republic_scutum/lily"
+    },
+    {
+      "type": "single",
+      "resource": "antiquelegacy:entity/republic_scutum/lion1",
+      "sprite": "epicknightstfc:entity/republic_scutum/lion1"
+    },
+    {
+      "type": "single",
+      "resource": "antiquelegacy:entity/republic_scutum/lion2",
+      "sprite": "epicknightstfc:entity/republic_scutum/lion2"
+    },
+    {
+      "type": "single",
+      "resource": "antiquelegacy:entity/republic_scutum/mermaid",
+      "sprite": "epicknightstfc:entity/republic_scutum/mermaid"
+    },
+    {
+      "type": "single",
+      "resource": "antiquelegacy:entity/republic_scutum/mojang",
+      "sprite": "epicknightstfc:entity/republic_scutum/mojang"
+    },
+    {
+      "type": "single",
+      "resource": "antiquelegacy:entity/republic_scutum/orthodox_cross",
+      "sprite": "epicknightstfc:entity/republic_scutum/orthodox_cross"
+    },
+    {
+      "type": "single",
+      "resource": "antiquelegacy:entity/republic_scutum/piglin",
+      "sprite": "epicknightstfc:entity/republic_scutum/piglin"
+    },
+    {
+      "type": "single",
+      "resource": "antiquelegacy:entity/republic_scutum/rhombus",
+      "sprite": "epicknightstfc:entity/republic_scutum/rhombus"
+    },
+    {
+      "type": "single",
+      "resource": "antiquelegacy:entity/republic_scutum/sea_serpent",
+      "sprite": "epicknightstfc:entity/republic_scutum/sea_serpent"
+    },
+    {
+      "type": "single",
+      "resource": "antiquelegacy:entity/republic_scutum/skull",
+      "sprite": "epicknightstfc:entity/republic_scutum/skull"
+    },
+    {
+      "type": "single",
+      "resource": "antiquelegacy:entity/republic_scutum/small_stripes",
+      "sprite": "epicknightstfc:entity/republic_scutum/small_stripes"
+    },
+    {
+      "type": "single",
+      "resource": "antiquelegacy:entity/republic_scutum/snake",
+      "sprite": "epicknightstfc:entity/republic_scutum/snake"
+    },
+    {
+      "type": "single",
+      "resource": "antiquelegacy:entity/republic_scutum/square_bottom_left",
+      "sprite": "epicknightstfc:entity/republic_scutum/square_bottom_left"
+    },
+    {
+      "type": "single",
+      "resource": "antiquelegacy:entity/republic_scutum/square_bottom_right",
+      "sprite": "epicknightstfc:entity/republic_scutum/square_bottom_right"
+    },
+    {
+      "type": "single",
+      "resource": "antiquelegacy:entity/republic_scutum/square_top_left",
+      "sprite": "epicknightstfc:entity/republic_scutum/square_top_left"
+    },
+    {
+      "type": "single",
+      "resource": "antiquelegacy:entity/republic_scutum/square_top_right",
+      "sprite": "epicknightstfc:entity/republic_scutum/square_top_right"
+    },
+    {
+      "type": "single",
+      "resource": "antiquelegacy:entity/republic_scutum/straight_cross",
+      "sprite": "epicknightstfc:entity/republic_scutum/straight_cross"
+    },
+    {
+      "type": "single",
+      "resource": "antiquelegacy:entity/republic_scutum/stripe_bottom",
+      "sprite": "epicknightstfc:entity/republic_scutum/stripe_bottom"
+    },
+    {
+      "type": "single",
+      "resource": "antiquelegacy:entity/republic_scutum/stripe_center",
+      "sprite": "epicknightstfc:entity/republic_scutum/stripe_center"
+    },
+    {
+      "type": "single",
+      "resource": "antiquelegacy:entity/republic_scutum/stripe_downleft",
+      "sprite": "epicknightstfc:entity/republic_scutum/stripe_downleft"
+    },
+    {
+      "type": "single",
+      "resource": "antiquelegacy:entity/republic_scutum/stripe_downright",
+      "sprite": "epicknightstfc:entity/republic_scutum/stripe_downright"
+    },
+    {
+      "type": "single",
+      "resource": "antiquelegacy:entity/republic_scutum/stripe_left",
+      "sprite": "epicknightstfc:entity/republic_scutum/stripe_left"
+    },
+    {
+      "type": "single",
+      "resource": "antiquelegacy:entity/republic_scutum/stripe_middle",
+      "sprite": "epicknightstfc:entity/republic_scutum/stripe_middle"
+    },
+    {
+      "type": "single",
+      "resource": "antiquelegacy:entity/republic_scutum/stripe_right",
+      "sprite": "epicknightstfc:entity/republic_scutum/stripe_right"
+    },
+    {
+      "type": "single",
+      "resource": "antiquelegacy:entity/republic_scutum/stripe_top",
+      "sprite": "epicknightstfc:entity/republic_scutum/stripe_top"
+    },
+    {
+      "type": "single",
+      "resource": "antiquelegacy:entity/republic_scutum/sun",
+      "sprite": "epicknightstfc:entity/republic_scutum/sun"
+    },
+    {
+      "type": "single",
+      "resource": "antiquelegacy:entity/republic_scutum/swords",
+      "sprite": "epicknightstfc:entity/republic_scutum/swords"
+    },
+    {
+      "type": "single",
+      "resource": "antiquelegacy:entity/republic_scutum/tower",
+      "sprite": "epicknightstfc:entity/republic_scutum/tower"
+    },
+    {
+      "type": "single",
+      "resource": "antiquelegacy:entity/republic_scutum/tree",
+      "sprite": "epicknightstfc:entity/republic_scutum/tree"
+    },
+    {
+      "type": "single",
+      "resource": "antiquelegacy:entity/republic_scutum/triangle_bottom",
+      "sprite": "epicknightstfc:entity/republic_scutum/triangle_bottom"
+    },
+    {
+      "type": "single",
+      "resource": "antiquelegacy:entity/republic_scutum/triangle_top",
+      "sprite": "epicknightstfc:entity/republic_scutum/triangle_top"
+    },
+    {
+      "type": "single",
+      "resource": "antiquelegacy:entity/republic_scutum/triangles_bottom",
+      "sprite": "epicknightstfc:entity/republic_scutum/triangles_bottom"
+    },
+    {
+      "type": "single",
+      "resource": "antiquelegacy:entity/republic_scutum/troll",
+      "sprite": "epicknightstfc:entity/republic_scutum/troll"
+    },
+    {
+      "type": "single",
+      "resource": "antiquelegacy:entity/republic_scutum/two-headed_eagle",
+      "sprite": "epicknightstfc:entity/republic_scutum/two_headed_eagle"
+    },
+    {
+      "type": "single",
+      "resource": "antiquelegacy:entity/republic_scutum/unicorn",
+      "sprite": "epicknightstfc:entity/republic_scutum/unicorn"
+    },
+    {
+      "type": "single",
+      "resource": "antiquelegacy:entity/republic_scutum/weezer",
+      "sprite": "epicknightstfc:entity/republic_scutum/weezer"
+    },
+    {
+      "type": "single",
+      "resource": "antiquelegacy:entity/imperial_scutum/amphithere",
+      "sprite": "epicknightstfc:entity/imperial_scutum/amphithere"
+    },
+    {
+      "type": "single",
+      "resource": "antiquelegacy:entity/imperial_scutum/apostolic_cross",
+      "sprite": "epicknightstfc:entity/imperial_scutum/apostolic_cross"
+    },
+    {
+      "type": "single",
+      "resource": "antiquelegacy:entity/imperial_scutum/base",
+      "sprite": "epicknightstfc:entity/imperial_scutum/base"
+    },
+    {
+      "type": "single",
+      "resource": "antiquelegacy:entity/imperial_scutum/bird",
+      "sprite": "epicknightstfc:entity/imperial_scutum/bird"
+    },
+    {
+      "type": "single",
+      "resource": "antiquelegacy:entity/imperial_scutum/border",
+      "sprite": "epicknightstfc:entity/imperial_scutum/border"
+    },
+    {
+      "type": "single",
+      "resource": "antiquelegacy:entity/imperial_scutum/bowl",
+      "sprite": "epicknightstfc:entity/imperial_scutum/bowl"
+    },
+    {
+      "type": "single",
+      "resource": "antiquelegacy:entity/imperial_scutum/bricks",
+      "sprite": "epicknightstfc:entity/imperial_scutum/bricks"
+    },
+    {
+      "type": "single",
+      "resource": "antiquelegacy:entity/imperial_scutum/bull",
+      "sprite": "epicknightstfc:entity/imperial_scutum/bull"
+    },
+    {
+      "type": "single",
+      "resource": "antiquelegacy:entity/imperial_scutum/chess",
+      "sprite": "epicknightstfc:entity/imperial_scutum/chess"
+    },
+    {
+      "type": "single",
+      "resource": "antiquelegacy:entity/imperial_scutum/circle",
+      "sprite": "epicknightstfc:entity/imperial_scutum/circle"
+    },
+    {
+      "type": "single",
+      "resource": "antiquelegacy:entity/imperial_scutum/creeper",
+      "sprite": "epicknightstfc:entity/imperial_scutum/creeper"
+    },
+    {
+      "type": "single",
+      "resource": "antiquelegacy:entity/imperial_scutum/cross",
+      "sprite": "epicknightstfc:entity/imperial_scutum/cross"
+    },
+    {
+      "type": "single",
+      "resource": "antiquelegacy:entity/imperial_scutum/crusader_cross",
+      "sprite": "epicknightstfc:entity/imperial_scutum/crusader_cross"
+    },
+    {
+      "type": "single",
+      "resource": "antiquelegacy:entity/imperial_scutum/curly_border",
+      "sprite": "epicknightstfc:entity/imperial_scutum/curly_border"
+    },
+    {
+      "type": "single",
+      "resource": "antiquelegacy:entity/imperial_scutum/diagonal_left",
+      "sprite": "epicknightstfc:entity/imperial_scutum/diagonal_left"
+    },
+    {
+      "type": "single",
+      "resource": "antiquelegacy:entity/imperial_scutum/diagonal_right",
+      "sprite": "epicknightstfc:entity/imperial_scutum/diagonal_right"
+    },
+    {
+      "type": "single",
+      "resource": "antiquelegacy:entity/imperial_scutum/diagonal_up_left",
+      "sprite": "epicknightstfc:entity/imperial_scutum/diagonal_up_left"
+    },
+    {
+      "type": "single",
+      "resource": "antiquelegacy:entity/imperial_scutum/diagonal_up_right",
+      "sprite": "epicknightstfc:entity/imperial_scutum/diagonal_up_right"
+    },
+    {
+      "type": "single",
+      "resource": "antiquelegacy:entity/imperial_scutum/dragon",
+      "sprite": "epicknightstfc:entity/imperial_scutum/dragon"
+    },
+    {
+      "type": "single",
+      "resource": "antiquelegacy:entity/imperial_scutum/dread",
+      "sprite": "epicknightstfc:entity/imperial_scutum/dread"
+    },
+    {
+      "type": "single",
+      "resource": "antiquelegacy:entity/imperial_scutum/eagle",
+      "sprite": "epicknightstfc:entity/imperial_scutum/eagle"
+    },
+    {
+      "type": "single",
+      "resource": "antiquelegacy:entity/imperial_scutum/eye",
+      "sprite": "epicknightstfc:entity/imperial_scutum/eye"
+    },
+    {
+      "type": "single",
+      "resource": "antiquelegacy:entity/imperial_scutum/fae",
+      "sprite": "epicknightstfc:entity/imperial_scutum/fae"
+    },
+    {
+      "type": "single",
+      "resource": "antiquelegacy:entity/imperial_scutum/feather",
+      "sprite": "epicknightstfc:entity/imperial_scutum/feather"
+    },
+    {
+      "type": "single",
+      "resource": "antiquelegacy:entity/imperial_scutum/fire",
+      "sprite": "epicknightstfc:entity/imperial_scutum/fire"
+    },
+    {
+      "type": "single",
+      "resource": "antiquelegacy:entity/imperial_scutum/half_horizontal",
+      "sprite": "epicknightstfc:entity/imperial_scutum/half_horizontal"
+    },
+    {
+      "type": "single",
+      "resource": "antiquelegacy:entity/imperial_scutum/half_horizontal_bottom",
+      "sprite": "epicknightstfc:entity/imperial_scutum/half_horizontal_bottom"
+    },
+    {
+      "type": "single",
+      "resource": "antiquelegacy:entity/imperial_scutum/half_vertical",
+      "sprite": "epicknightstfc:entity/imperial_scutum/half_vertical"
+    },
+    {
+      "type": "single",
+      "resource": "antiquelegacy:entity/imperial_scutum/half_vertical_right",
+      "sprite": "epicknightstfc:entity/imperial_scutum/half_vertical_right"
+    },
+    {
+      "type": "single",
+      "resource": "antiquelegacy:entity/imperial_scutum/horse",
+      "sprite": "epicknightstfc:entity/imperial_scutum/horse"
+    },
+    {
+      "type": "single",
+      "resource": "antiquelegacy:entity/imperial_scutum/ice",
+      "sprite": "epicknightstfc:entity/imperial_scutum/ice"
+    },
+    {
+      "type": "single",
+      "resource": "antiquelegacy:entity/imperial_scutum/ice_head",
+      "sprite": "epicknightstfc:entity/imperial_scutum/ice_head"
+    },
+    {
+      "type": "single",
+      "resource": "antiquelegacy:entity/imperial_scutum/lighting",
+      "sprite": "epicknightstfc:entity/imperial_scutum/lighting"
+    },
+    {
+      "type": "single",
+      "resource": "antiquelegacy:entity/imperial_scutum/lighting_head",
+      "sprite": "epicknightstfc:entity/imperial_scutum/lighting_head"
+    },
+    {
+      "type": "single",
+      "resource": "antiquelegacy:entity/imperial_scutum/lily",
+      "sprite": "epicknightstfc:entity/imperial_scutum/lily"
+    },
+    {
+      "type": "single",
+      "resource": "antiquelegacy:entity/imperial_scutum/lion1",
+      "sprite": "epicknightstfc:entity/imperial_scutum/lion1"
+    },
+    {
+      "type": "single",
+      "resource": "antiquelegacy:entity/imperial_scutum/lion2",
+      "sprite": "epicknightstfc:entity/imperial_scutum/lion2"
+    },
+    {
+      "type": "single",
+      "resource": "antiquelegacy:entity/imperial_scutum/mermaid",
+      "sprite": "epicknightstfc:entity/imperial_scutum/mermaid"
+    },
+    {
+      "type": "single",
+      "resource": "antiquelegacy:entity/imperial_scutum/mojang",
+      "sprite": "epicknightstfc:entity/imperial_scutum/mojang"
+    },
+    {
+      "type": "single",
+      "resource": "antiquelegacy:entity/imperial_scutum/orthodox_cross",
+      "sprite": "epicknightstfc:entity/imperial_scutum/orthodox_cross"
+    },
+    {
+      "type": "single",
+      "resource": "antiquelegacy:entity/imperial_scutum/piglin",
+      "sprite": "epicknightstfc:entity/imperial_scutum/piglin"
+    },
+    {
+      "type": "single",
+      "resource": "antiquelegacy:entity/imperial_scutum/rhombus",
+      "sprite": "epicknightstfc:entity/imperial_scutum/rhombus"
+    },
+    {
+      "type": "single",
+      "resource": "antiquelegacy:entity/imperial_scutum/sea_serpent",
+      "sprite": "epicknightstfc:entity/imperial_scutum/sea_serpent"
+    },
+    {
+      "type": "single",
+      "resource": "antiquelegacy:entity/imperial_scutum/skull",
+      "sprite": "epicknightstfc:entity/imperial_scutum/skull"
+    },
+    {
+      "type": "single",
+      "resource": "antiquelegacy:entity/imperial_scutum/small_stripes",
+      "sprite": "epicknightstfc:entity/imperial_scutum/small_stripes"
+    },
+    {
+      "type": "single",
+      "resource": "antiquelegacy:entity/imperial_scutum/snake",
+      "sprite": "epicknightstfc:entity/imperial_scutum/snake"
+    },
+    {
+      "type": "single",
+      "resource": "antiquelegacy:entity/imperial_scutum/square_bottom_left",
+      "sprite": "epicknightstfc:entity/imperial_scutum/square_bottom_left"
+    },
+    {
+      "type": "single",
+      "resource": "antiquelegacy:entity/imperial_scutum/square_bottom_right",
+      "sprite": "epicknightstfc:entity/imperial_scutum/square_bottom_right"
+    },
+    {
+      "type": "single",
+      "resource": "antiquelegacy:entity/imperial_scutum/square_top_left",
+      "sprite": "epicknightstfc:entity/imperial_scutum/square_top_left"
+    },
+    {
+      "type": "single",
+      "resource": "antiquelegacy:entity/imperial_scutum/square_top_right",
+      "sprite": "epicknightstfc:entity/imperial_scutum/square_top_right"
+    },
+    {
+      "type": "single",
+      "resource": "antiquelegacy:entity/imperial_scutum/straight_cross",
+      "sprite": "epicknightstfc:entity/imperial_scutum/straight_cross"
+    },
+    {
+      "type": "single",
+      "resource": "antiquelegacy:entity/imperial_scutum/stripe_bottom",
+      "sprite": "epicknightstfc:entity/imperial_scutum/stripe_bottom"
+    },
+    {
+      "type": "single",
+      "resource": "antiquelegacy:entity/imperial_scutum/stripe_center",
+      "sprite": "epicknightstfc:entity/imperial_scutum/stripe_center"
+    },
+    {
+      "type": "single",
+      "resource": "antiquelegacy:entity/imperial_scutum/stripe_downleft",
+      "sprite": "epicknightstfc:entity/imperial_scutum/stripe_downleft"
+    },
+    {
+      "type": "single",
+      "resource": "antiquelegacy:entity/imperial_scutum/stripe_downright",
+      "sprite": "epicknightstfc:entity/imperial_scutum/stripe_downright"
+    },
+    {
+      "type": "single",
+      "resource": "antiquelegacy:entity/imperial_scutum/stripe_left",
+      "sprite": "epicknightstfc:entity/imperial_scutum/stripe_left"
+    },
+    {
+      "type": "single",
+      "resource": "antiquelegacy:entity/imperial_scutum/stripe_middle",
+      "sprite": "epicknightstfc:entity/imperial_scutum/stripe_middle"
+    },
+    {
+      "type": "single",
+      "resource": "antiquelegacy:entity/imperial_scutum/stripe_right",
+      "sprite": "epicknightstfc:entity/imperial_scutum/stripe_right"
+    },
+    {
+      "type": "single",
+      "resource": "antiquelegacy:entity/imperial_scutum/stripe_top",
+      "sprite": "epicknightstfc:entity/imperial_scutum/stripe_top"
+    },
+    {
+      "type": "single",
+      "resource": "antiquelegacy:entity/imperial_scutum/sun",
+      "sprite": "epicknightstfc:entity/imperial_scutum/sun"
+    },
+    {
+      "type": "single",
+      "resource": "antiquelegacy:entity/imperial_scutum/swords",
+      "sprite": "epicknightstfc:entity/imperial_scutum/swords"
+    },
+    {
+      "type": "single",
+      "resource": "antiquelegacy:entity/imperial_scutum/tower",
+      "sprite": "epicknightstfc:entity/imperial_scutum/tower"
+    },
+    {
+      "type": "single",
+      "resource": "antiquelegacy:entity/imperial_scutum/tree",
+      "sprite": "epicknightstfc:entity/imperial_scutum/tree"
+    },
+    {
+      "type": "single",
+      "resource": "antiquelegacy:entity/imperial_scutum/triangle_bottom",
+      "sprite": "epicknightstfc:entity/imperial_scutum/triangle_bottom"
+    },
+    {
+      "type": "single",
+      "resource": "antiquelegacy:entity/imperial_scutum/triangle_top",
+      "sprite": "epicknightstfc:entity/imperial_scutum/triangle_top"
+    },
+    {
+      "type": "single",
+      "resource": "antiquelegacy:entity/imperial_scutum/triangles_bottom",
+      "sprite": "epicknightstfc:entity/imperial_scutum/triangles_bottom"
+    },
+    {
+      "type": "single",
+      "resource": "antiquelegacy:entity/imperial_scutum/troll",
+      "sprite": "epicknightstfc:entity/imperial_scutum/troll"
+    },
+    {
+      "type": "single",
+      "resource": "antiquelegacy:entity/imperial_scutum/two-headed_eagle",
+      "sprite": "epicknightstfc:entity/imperial_scutum/two_headed_eagle"
+    },
+    {
+      "type": "single",
+      "resource": "antiquelegacy:entity/imperial_scutum/unicorn",
+      "sprite": "epicknightstfc:entity/imperial_scutum/unicorn"
+    },
+    {
+      "type": "single",
+      "resource": "antiquelegacy:entity/imperial_scutum/weezer",
+      "sprite": "epicknightstfc:entity/imperial_scutum/weezer"
+    },
+    {
+      "type": "single",
+      "resource": "antiquelegacy:entity/hoplon/amphithere",
+      "sprite": "epicknightstfc:entity/hoplon/amphithere"
+    },
+    {
+      "type": "single",
+      "resource": "antiquelegacy:entity/hoplon/apostolic_cross",
+      "sprite": "epicknightstfc:entity/hoplon/apostolic_cross"
+    },
+    {
+      "type": "single",
+      "resource": "antiquelegacy:entity/hoplon/base",
+      "sprite": "epicknightstfc:entity/hoplon/base"
+    },
+    {
+      "type": "single",
+      "resource": "antiquelegacy:entity/hoplon/bird",
+      "sprite": "epicknightstfc:entity/hoplon/bird"
+    },
+    {
+      "type": "single",
+      "resource": "antiquelegacy:entity/hoplon/border",
+      "sprite": "epicknightstfc:entity/hoplon/border"
+    },
+    {
+      "type": "single",
+      "resource": "antiquelegacy:entity/hoplon/bowl",
+      "sprite": "epicknightstfc:entity/hoplon/bowl"
+    },
+    {
+      "type": "single",
+      "resource": "antiquelegacy:entity/hoplon/bricks",
+      "sprite": "epicknightstfc:entity/hoplon/bricks"
+    },
+    {
+      "type": "single",
+      "resource": "antiquelegacy:entity/hoplon/bull",
+      "sprite": "epicknightstfc:entity/hoplon/bull"
+    },
+    {
+      "type": "single",
+      "resource": "antiquelegacy:entity/hoplon/chess",
+      "sprite": "epicknightstfc:entity/hoplon/chess"
+    },
+    {
+      "type": "single",
+      "resource": "antiquelegacy:entity/hoplon/circle",
+      "sprite": "epicknightstfc:entity/hoplon/circle"
+    },
+    {
+      "type": "single",
+      "resource": "antiquelegacy:entity/hoplon/creeper",
+      "sprite": "epicknightstfc:entity/hoplon/creeper"
+    },
+    {
+      "type": "single",
+      "resource": "antiquelegacy:entity/hoplon/cross",
+      "sprite": "epicknightstfc:entity/hoplon/cross"
+    },
+    {
+      "type": "single",
+      "resource": "antiquelegacy:entity/hoplon/crusader_cross",
+      "sprite": "epicknightstfc:entity/hoplon/crusader_cross"
+    },
+    {
+      "type": "single",
+      "resource": "antiquelegacy:entity/hoplon/curly_border",
+      "sprite": "epicknightstfc:entity/hoplon/curly_border"
+    },
+    {
+      "type": "single",
+      "resource": "antiquelegacy:entity/hoplon/diagonal_left",
+      "sprite": "epicknightstfc:entity/hoplon/diagonal_left"
+    },
+    {
+      "type": "single",
+      "resource": "antiquelegacy:entity/hoplon/diagonal_right",
+      "sprite": "epicknightstfc:entity/hoplon/diagonal_right"
+    },
+    {
+      "type": "single",
+      "resource": "antiquelegacy:entity/hoplon/diagonal_up_left",
+      "sprite": "epicknightstfc:entity/hoplon/diagonal_up_left"
+    },
+    {
+      "type": "single",
+      "resource": "antiquelegacy:entity/hoplon/diagonal_up_right",
+      "sprite": "epicknightstfc:entity/hoplon/diagonal_up_right"
+    },
+    {
+      "type": "single",
+      "resource": "antiquelegacy:entity/hoplon/dragon",
+      "sprite": "epicknightstfc:entity/hoplon/dragon"
+    },
+    {
+      "type": "single",
+      "resource": "antiquelegacy:entity/hoplon/dread",
+      "sprite": "epicknightstfc:entity/hoplon/dread"
+    },
+    {
+      "type": "single",
+      "resource": "antiquelegacy:entity/hoplon/eagle",
+      "sprite": "epicknightstfc:entity/hoplon/eagle"
+    },
+    {
+      "type": "single",
+      "resource": "antiquelegacy:entity/hoplon/eye",
+      "sprite": "epicknightstfc:entity/hoplon/eye"
+    },
+    {
+      "type": "single",
+      "resource": "antiquelegacy:entity/hoplon/fae",
+      "sprite": "epicknightstfc:entity/hoplon/fae"
+    },
+    {
+      "type": "single",
+      "resource": "antiquelegacy:entity/hoplon/feather",
+      "sprite": "epicknightstfc:entity/hoplon/feather"
+    },
+    {
+      "type": "single",
+      "resource": "antiquelegacy:entity/hoplon/fire",
+      "sprite": "epicknightstfc:entity/hoplon/fire"
+    },
+    {
+      "type": "single",
+      "resource": "antiquelegacy:entity/hoplon/fire_head",
+      "sprite": "epicknightstfc:entity/hoplon/fire_head"
+    },
+    {
+      "type": "single",
+      "resource": "antiquelegacy:entity/hoplon/flower",
+      "sprite": "epicknightstfc:entity/hoplon/flower"
+    },
+    {
+      "type": "single",
+      "resource": "antiquelegacy:entity/hoplon/globe",
+      "sprite": "epicknightstfc:entity/hoplon/globe"
+    },
+    {
+      "type": "single",
+      "resource": "antiquelegacy:entity/hoplon/gorgon",
+      "sprite": "epicknightstfc:entity/hoplon/gorgon"
+    },
+    {
+      "type": "single",
+      "resource": "antiquelegacy:entity/hoplon/gradient",
+      "sprite": "epicknightstfc:entity/hoplon/gradient"
+    },
+    {
+      "type": "single",
+      "resource": "antiquelegacy:entity/hoplon/gradient_up",
+      "sprite": "epicknightstfc:entity/hoplon/gradient_up"
+    },
+    {
+      "type": "single",
+      "resource": "antiquelegacy:entity/hoplon/half_horizontal",
+      "sprite": "epicknightstfc:entity/hoplon/half_horizontal"
+    },
+    {
+      "type": "single",
+      "resource": "antiquelegacy:entity/hoplon/half_horizontal_bottom",
+      "sprite": "epicknightstfc:entity/hoplon/half_horizontal_bottom"
+    },
+    {
+      "type": "single",
+      "resource": "antiquelegacy:entity/hoplon/half_vertical",
+      "sprite": "epicknightstfc:entity/hoplon/half_vertical"
+    },
+    {
+      "type": "single",
+      "resource": "antiquelegacy:entity/hoplon/half_vertical_right",
+      "sprite": "epicknightstfc:entity/hoplon/half_vertical_right"
+    },
+    {
+      "type": "single",
+      "resource": "antiquelegacy:entity/hoplon/hippocampus",
+      "sprite": "epicknightstfc:entity/hoplon/hippocampus"
+    },
+    {
+      "type": "single",
+      "resource": "antiquelegacy:entity/hoplon/hippogryph_head",
+      "sprite": "epicknightstfc:entity/hoplon/hippogryph_head"
+    },
+    {
+      "type": "single",
+      "resource": "antiquelegacy:entity/hoplon/horse",
+      "sprite": "epicknightstfc:entity/hoplon/horse"
+    },
+    {
+      "type": "single",
+      "resource": "antiquelegacy:entity/hoplon/ice",
+      "sprite": "epicknightstfc:entity/hoplon/ice"
+    },
+    {
+      "type": "single",
+      "resource": "antiquelegacy:entity/hoplon/ice_head",
+      "sprite": "epicknightstfc:entity/hoplon/ice_head"
+    },
+    {
+      "type": "single",
+      "resource": "antiquelegacy:entity/hoplon/lighting",
+      "sprite": "epicknightstfc:entity/hoplon/lighting"
+    },
+    {
+      "type": "single",
+      "resource": "antiquelegacy:entity/hoplon/lighting_head",
+      "sprite": "epicknightstfc:entity/hoplon/lighting_head"
+    },
+    {
+      "type": "single",
+      "resource": "antiquelegacy:entity/hoplon/lily",
+      "sprite": "epicknightstfc:entity/hoplon/lily"
+    },
+    {
+      "type": "single",
+      "resource": "antiquelegacy:entity/hoplon/lion1",
+      "sprite": "epicknightstfc:entity/hoplon/lion1"
+    },
+    {
+      "type": "single",
+      "resource": "antiquelegacy:entity/hoplon/lion2",
+      "sprite": "epicknightstfc:entity/hoplon/lion2"
+    },
+    {
+      "type": "single",
+      "resource": "antiquelegacy:entity/hoplon/mermaid",
+      "sprite": "epicknightstfc:entity/hoplon/mermaid"
+    },
+    {
+      "type": "single",
+      "resource": "antiquelegacy:entity/hoplon/mojang",
+      "sprite": "epicknightstfc:entity/hoplon/mojang"
+    },
+    {
+      "type": "single",
+      "resource": "antiquelegacy:entity/hoplon/orthodox_cross",
+      "sprite": "epicknightstfc:entity/hoplon/orthodox_cross"
+    },
+    {
+      "type": "single",
+      "resource": "antiquelegacy:entity/hoplon/piglin",
+      "sprite": "epicknightstfc:entity/hoplon/piglin"
+    },
+    {
+      "type": "single",
+      "resource": "antiquelegacy:entity/hoplon/rhombus",
+      "sprite": "epicknightstfc:entity/hoplon/rhombus"
+    },
+    {
+      "type": "single",
+      "resource": "antiquelegacy:entity/hoplon/sea_serpent",
+      "sprite": "epicknightstfc:entity/hoplon/sea_serpent"
+    },
+    {
+      "type": "single",
+      "resource": "antiquelegacy:entity/hoplon/skull",
+      "sprite": "epicknightstfc:entity/hoplon/skull"
+    },
+    {
+      "type": "single",
+      "resource": "antiquelegacy:entity/hoplon/small_stripes",
+      "sprite": "epicknightstfc:entity/hoplon/small_stripes"
+    },
+    {
+      "type": "single",
+      "resource": "antiquelegacy:entity/hoplon/snake",
+      "sprite": "epicknightstfc:entity/hoplon/snake"
+    },
+    {
+      "type": "single",
+      "resource": "antiquelegacy:entity/hoplon/square_bottom_left",
+      "sprite": "epicknightstfc:entity/hoplon/square_bottom_left"
+    },
+    {
+      "type": "single",
+      "resource": "antiquelegacy:entity/hoplon/square_bottom_right",
+      "sprite": "epicknightstfc:entity/hoplon/square_bottom_right"
+    },
+    {
+      "type": "single",
+      "resource": "antiquelegacy:entity/hoplon/square_top_left",
+      "sprite": "epicknightstfc:entity/hoplon/square_top_left"
+    },
+    {
+      "type": "single",
+      "resource": "antiquelegacy:entity/hoplon/square_top_right",
+      "sprite": "epicknightstfc:entity/hoplon/square_top_right"
+    },
+    {
+      "type": "single",
+      "resource": "antiquelegacy:entity/hoplon/straight_cross",
+      "sprite": "epicknightstfc:entity/hoplon/straight_cross"
+    },
+    {
+      "type": "single",
+      "resource": "antiquelegacy:entity/hoplon/stripe_bottom",
+      "sprite": "epicknightstfc:entity/hoplon/stripe_bottom"
+    },
+    {
+      "type": "single",
+      "resource": "antiquelegacy:entity/hoplon/stripe_center",
+      "sprite": "epicknightstfc:entity/hoplon/stripe_center"
+    },
+    {
+      "type": "single",
+      "resource": "antiquelegacy:entity/hoplon/stripe_downleft",
+      "sprite": "epicknightstfc:entity/hoplon/stripe_downleft"
+    },
+    {
+      "type": "single",
+      "resource": "antiquelegacy:entity/hoplon/stripe_downright",
+      "sprite": "epicknightstfc:entity/hoplon/stripe_downright"
+    },
+    {
+      "type": "single",
+      "resource": "antiquelegacy:entity/hoplon/stripe_left",
+      "sprite": "epicknightstfc:entity/hoplon/stripe_left"
+    },
+    {
+      "type": "single",
+      "resource": "antiquelegacy:entity/hoplon/stripe_middle",
+      "sprite": "epicknightstfc:entity/hoplon/stripe_middle"
+    },
+    {
+      "type": "single",
+      "resource": "antiquelegacy:entity/hoplon/stripe_right",
+      "sprite": "epicknightstfc:entity/hoplon/stripe_right"
+    },
+    {
+      "type": "single",
+      "resource": "antiquelegacy:entity/hoplon/stripe_top",
+      "sprite": "epicknightstfc:entity/hoplon/stripe_top"
+    },
+    {
+      "type": "single",
+      "resource": "antiquelegacy:entity/hoplon/sun",
+      "sprite": "epicknightstfc:entity/hoplon/sun"
+    },
+    {
+      "type": "single",
+      "resource": "antiquelegacy:entity/hoplon/swords",
+      "sprite": "epicknightstfc:entity/hoplon/swords"
+    },
+    {
+      "type": "single",
+      "resource": "antiquelegacy:entity/hoplon/tower",
+      "sprite": "epicknightstfc:entity/hoplon/tower"
+    },
+    {
+      "type": "single",
+      "resource": "antiquelegacy:entity/hoplon/tree",
+      "sprite": "epicknightstfc:entity/hoplon/tree"
+    },
+    {
+      "type": "single",
+      "resource": "antiquelegacy:entity/hoplon/triangle_bottom",
+      "sprite": "epicknightstfc:entity/hoplon/triangle_bottom"
+    },
+    {
+      "type": "single",
+      "resource": "antiquelegacy:entity/hoplon/triangle_top",
+      "sprite": "epicknightstfc:entity/hoplon/triangle_top"
+    },
+    {
+      "type": "single",
+      "resource": "antiquelegacy:entity/hoplon/triangles_bottom",
+      "sprite": "epicknightstfc:entity/hoplon/triangles_bottom"
+    },
+    {
+      "type": "single",
+      "resource": "antiquelegacy:entity/hoplon/triangles_top",
+      "sprite": "epicknightstfc:entity/hoplon/triangles_top"
+    },
+    {
+      "type": "single",
+      "resource": "antiquelegacy:entity/hoplon/troll",
+      "sprite": "epicknightstfc:entity/hoplon/troll"
+    },
+    {
+      "type": "single",
+      "resource": "antiquelegacy:entity/hoplon/two-headed_eagle",
+      "sprite": "epicknightstfc:entity/hoplon/two_headed_eagle"
+    },
+    {
+      "type": "single",
+      "resource": "antiquelegacy:entity/hoplon/unicorn",
+      "sprite": "epicknightstfc:entity/hoplon/unicorn"
+    },
+    {
+      "type": "single",
+      "resource": "antiquelegacy:entity/hoplon/weezer",
+      "sprite": "epicknightstfc:entity/hoplon/weezer"
+    },
+    {
+      "type": "single",
+      "resource": "antiquelegacy:entity/tureos/amphithere",
+      "sprite": "epicknightstfc:entity/tureos/amphithere"
+    },
+    {
+      "type": "single",
+      "resource": "antiquelegacy:entity/tureos/apostolic_cross",
+      "sprite": "epicknightstfc:entity/tureos/apostolic_cross"
+    },
+    {
+      "type": "single",
+      "resource": "antiquelegacy:entity/tureos/base",
+      "sprite": "epicknightstfc:entity/tureos/base"
+    },
+    {
+      "type": "single",
+      "resource": "antiquelegacy:entity/tureos/bird",
+      "sprite": "epicknightstfc:entity/tureos/bird"
+    },
+    {
+      "type": "single",
+      "resource": "antiquelegacy:entity/tureos/border",
+      "sprite": "epicknightstfc:entity/tureos/border"
+    },
+    {
+      "type": "single",
+      "resource": "antiquelegacy:entity/tureos/bowl",
+      "sprite": "epicknightstfc:entity/tureos/bowl"
+    },
+    {
+      "type": "single",
+      "resource": "antiquelegacy:entity/tureos/bricks",
+      "sprite": "epicknightstfc:entity/tureos/bricks"
+    },
+    {
+      "type": "single",
+      "resource": "antiquelegacy:entity/tureos/bull",
+      "sprite": "epicknightstfc:entity/tureos/bull"
+    },
+    {
+      "type": "single",
+      "resource": "antiquelegacy:entity/tureos/chess",
+      "sprite": "epicknightstfc:entity/tureos/chess"
+    },
+    {
+      "type": "single",
+      "resource": "antiquelegacy:entity/tureos/circle",
+      "sprite": "epicknightstfc:entity/tureos/circle"
+    },
+    {
+      "type": "single",
+      "resource": "antiquelegacy:entity/tureos/creeper",
+      "sprite": "epicknightstfc:entity/tureos/creeper"
+    },
+    {
+      "type": "single",
+      "resource": "antiquelegacy:entity/tureos/cross",
+      "sprite": "epicknightstfc:entity/tureos/cross"
+    },
+    {
+      "type": "single",
+      "resource": "antiquelegacy:entity/tureos/crusader_cross",
+      "sprite": "epicknightstfc:entity/tureos/crusader_cross"
+    },
+    {
+      "type": "single",
+      "resource": "antiquelegacy:entity/tureos/curly_border",
+      "sprite": "epicknightstfc:entity/tureos/curly_border"
+    },
+    {
+      "type": "single",
+      "resource": "antiquelegacy:entity/tureos/diagonal_left",
+      "sprite": "epicknightstfc:entity/tureos/diagonal_left"
+    },
+    {
+      "type": "single",
+      "resource": "antiquelegacy:entity/tureos/diagonal_right",
+      "sprite": "epicknightstfc:entity/tureos/diagonal_right"
+    },
+    {
+      "type": "single",
+      "resource": "antiquelegacy:entity/tureos/diagonal_up_left",
+      "sprite": "epicknightstfc:entity/tureos/diagonal_up_left"
+    },
+    {
+      "type": "single",
+      "resource": "antiquelegacy:entity/tureos/diagonal_up_right",
+      "sprite": "epicknightstfc:entity/tureos/diagonal_up_right"
+    },
+    {
+      "type": "single",
+      "resource": "antiquelegacy:entity/tureos/dragon",
+      "sprite": "epicknightstfc:entity/tureos/dragon"
+    },
+    {
+      "type": "single",
+      "resource": "antiquelegacy:entity/tureos/dread",
+      "sprite": "epicknightstfc:entity/tureos/dread"
+    },
+    {
+      "type": "single",
+      "resource": "antiquelegacy:entity/tureos/eagle",
+      "sprite": "epicknightstfc:entity/tureos/eagle"
+    },
+    {
+      "type": "single",
+      "resource": "antiquelegacy:entity/tureos/eye",
+      "sprite": "epicknightstfc:entity/tureos/eye"
+    },
+    {
+      "type": "single",
+      "resource": "antiquelegacy:entity/tureos/fae",
+      "sprite": "epicknightstfc:entity/tureos/fae"
+    },
+    {
+      "type": "single",
+      "resource": "antiquelegacy:entity/tureos/feather",
+      "sprite": "epicknightstfc:entity/tureos/feather"
+    },
+    {
+      "type": "single",
+      "resource": "antiquelegacy:entity/tureos/fire",
+      "sprite": "epicknightstfc:entity/tureos/fire"
+    },
+    {
+      "type": "single",
+      "resource": "antiquelegacy:entity/tureos/half_horizontal",
+      "sprite": "epicknightstfc:entity/tureos/half_horizontal"
+    },
+    {
+      "type": "single",
+      "resource": "antiquelegacy:entity/tureos/half_horizontal_bottom",
+      "sprite": "epicknightstfc:entity/tureos/half_horizontal_bottom"
+    },
+    {
+      "type": "single",
+      "resource": "antiquelegacy:entity/tureos/half_vertical",
+      "sprite": "epicknightstfc:entity/tureos/half_vertical"
+    },
+    {
+      "type": "single",
+      "resource": "antiquelegacy:entity/tureos/half_vertical_right",
+      "sprite": "epicknightstfc:entity/tureos/half_vertical_right"
+    },
+    {
+      "type": "single",
+      "resource": "antiquelegacy:entity/tureos/horse",
+      "sprite": "epicknightstfc:entity/tureos/horse"
+    },
+    {
+      "type": "single",
+      "resource": "antiquelegacy:entity/tureos/ice",
+      "sprite": "epicknightstfc:entity/tureos/ice"
+    },
+    {
+      "type": "single",
+      "resource": "antiquelegacy:entity/tureos/ice_head",
+      "sprite": "epicknightstfc:entity/tureos/ice_head"
+    },
+    {
+      "type": "single",
+      "resource": "antiquelegacy:entity/tureos/lighting",
+      "sprite": "epicknightstfc:entity/tureos/lighting"
+    },
+    {
+      "type": "single",
+      "resource": "antiquelegacy:entity/tureos/lighting_head",
+      "sprite": "epicknightstfc:entity/tureos/lighting_head"
+    },
+    {
+      "type": "single",
+      "resource": "antiquelegacy:entity/tureos/lily",
+      "sprite": "epicknightstfc:entity/tureos/lily"
+    },
+    {
+      "type": "single",
+      "resource": "antiquelegacy:entity/tureos/lion1",
+      "sprite": "epicknightstfc:entity/tureos/lion1"
+    },
+    {
+      "type": "single",
+      "resource": "antiquelegacy:entity/tureos/lion2",
+      "sprite": "epicknightstfc:entity/tureos/lion2"
+    },
+    {
+      "type": "single",
+      "resource": "antiquelegacy:entity/tureos/mermaid",
+      "sprite": "epicknightstfc:entity/tureos/mermaid"
+    },
+    {
+      "type": "single",
+      "resource": "antiquelegacy:entity/tureos/mojang",
+      "sprite": "epicknightstfc:entity/tureos/mojang"
+    },
+    {
+      "type": "single",
+      "resource": "antiquelegacy:entity/tureos/orthodox_cross",
+      "sprite": "epicknightstfc:entity/tureos/orthodox_cross"
+    },
+    {
+      "type": "single",
+      "resource": "antiquelegacy:entity/tureos/piglin",
+      "sprite": "epicknightstfc:entity/tureos/piglin"
+    },
+    {
+      "type": "single",
+      "resource": "antiquelegacy:entity/tureos/rhombus",
+      "sprite": "epicknightstfc:entity/tureos/rhombus"
+    },
+    {
+      "type": "single",
+      "resource": "antiquelegacy:entity/tureos/sea_serpent",
+      "sprite": "epicknightstfc:entity/tureos/sea_serpent"
+    },
+    {
+      "type": "single",
+      "resource": "antiquelegacy:entity/tureos/skull",
+      "sprite": "epicknightstfc:entity/tureos/skull"
+    },
+    {
+      "type": "single",
+      "resource": "antiquelegacy:entity/tureos/small_stripes",
+      "sprite": "epicknightstfc:entity/tureos/small_stripes"
+    },
+    {
+      "type": "single",
+      "resource": "antiquelegacy:entity/tureos/snake",
+      "sprite": "epicknightstfc:entity/tureos/snake"
+    },
+    {
+      "type": "single",
+      "resource": "antiquelegacy:entity/tureos/square_bottom_left",
+      "sprite": "epicknightstfc:entity/tureos/square_bottom_left"
+    },
+    {
+      "type": "single",
+      "resource": "antiquelegacy:entity/tureos/square_bottom_right",
+      "sprite": "epicknightstfc:entity/tureos/square_bottom_right"
+    },
+    {
+      "type": "single",
+      "resource": "antiquelegacy:entity/tureos/square_top_left",
+      "sprite": "epicknightstfc:entity/tureos/square_top_left"
+    },
+    {
+      "type": "single",
+      "resource": "antiquelegacy:entity/tureos/square_top_right",
+      "sprite": "epicknightstfc:entity/tureos/square_top_right"
+    },
+    {
+      "type": "single",
+      "resource": "antiquelegacy:entity/tureos/straight_cross",
+      "sprite": "epicknightstfc:entity/tureos/straight_cross"
+    },
+    {
+      "type": "single",
+      "resource": "antiquelegacy:entity/tureos/stripe_bottom",
+      "sprite": "epicknightstfc:entity/tureos/stripe_bottom"
+    },
+    {
+      "type": "single",
+      "resource": "antiquelegacy:entity/tureos/stripe_center",
+      "sprite": "epicknightstfc:entity/tureos/stripe_center"
+    },
+    {
+      "type": "single",
+      "resource": "antiquelegacy:entity/tureos/stripe_downleft",
+      "sprite": "epicknightstfc:entity/tureos/stripe_downleft"
+    },
+    {
+      "type": "single",
+      "resource": "antiquelegacy:entity/tureos/stripe_downright",
+      "sprite": "epicknightstfc:entity/tureos/stripe_downright"
+    },
+    {
+      "type": "single",
+      "resource": "antiquelegacy:entity/tureos/stripe_left",
+      "sprite": "epicknightstfc:entity/tureos/stripe_left"
+    },
+    {
+      "type": "single",
+      "resource": "antiquelegacy:entity/tureos/stripe_middle",
+      "sprite": "epicknightstfc:entity/tureos/stripe_middle"
+    },
+    {
+      "type": "single",
+      "resource": "antiquelegacy:entity/tureos/stripe_right",
+      "sprite": "epicknightstfc:entity/tureos/stripe_right"
+    },
+    {
+      "type": "single",
+      "resource": "antiquelegacy:entity/tureos/stripe_top",
+      "sprite": "epicknightstfc:entity/tureos/stripe_top"
+    },
+    {
+      "type": "single",
+      "resource": "antiquelegacy:entity/tureos/sun",
+      "sprite": "epicknightstfc:entity/tureos/sun"
+    },
+    {
+      "type": "single",
+      "resource": "antiquelegacy:entity/tureos/swords",
+      "sprite": "epicknightstfc:entity/tureos/swords"
+    },
+    {
+      "type": "single",
+      "resource": "antiquelegacy:entity/tureos/tower",
+      "sprite": "epicknightstfc:entity/tureos/tower"
+    },
+    {
+      "type": "single",
+      "resource": "antiquelegacy:entity/tureos/tree",
+      "sprite": "epicknightstfc:entity/tureos/tree"
+    },
+    {
+      "type": "single",
+      "resource": "antiquelegacy:entity/tureos/triangle_bottom",
+      "sprite": "epicknightstfc:entity/tureos/triangle_bottom"
+    },
+    {
+      "type": "single",
+      "resource": "antiquelegacy:entity/tureos/triangle_top",
+      "sprite": "epicknightstfc:entity/tureos/triangle_top"
+    },
+    {
+      "type": "single",
+      "resource": "antiquelegacy:entity/tureos/triangles_bottom",
+      "sprite": "epicknightstfc:entity/tureos/triangles_bottom"
+    },
+    {
+      "type": "single",
+      "resource": "antiquelegacy:entity/tureos/troll",
+      "sprite": "epicknightstfc:entity/tureos/troll"
+    },
+    {
+      "type": "single",
+      "resource": "antiquelegacy:entity/tureos/two-headed_eagle",
+      "sprite": "epicknightstfc:entity/tureos/two_headed_eagle"
+    },
+    {
+      "type": "single",
+      "resource": "antiquelegacy:entity/tureos/unicorn",
+      "sprite": "epicknightstfc:entity/tureos/unicorn"
+    },
+    {
+      "type": "single",
+      "resource": "antiquelegacy:entity/tureos/weezer",
+      "sprite": "epicknightstfc:entity/tureos/weezer"
+    }
+  ]
+}

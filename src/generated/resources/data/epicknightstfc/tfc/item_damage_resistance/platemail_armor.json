@@ -1,0 +1,28 @@
+{
+  "ingredient": [
+    {
+      "item": "magistuarmory:kettlehat"
+    },
+    {
+      "item": "magistuarmory:platemail_chestplate"
+    },
+    {
+      "item": "magistuarmory:platemail_leggings"
+    },
+    {
+      "item": "epicknightstfc:black_steel_platemail_leggings"
+    },
+    {
+      "item": "epicknightstfc:black_steel_platemail_chestplate"
+    },
+    {
+      "item": "epicknightstfc:black_steel_kettlehat"
+    },
+    {
+      "item": "magistuarmory:platemail_boots"
+    }
+  ],
+  "piercing": 10.0,
+  "slashing": 13.0,
+  "crushing": 4.0
+}

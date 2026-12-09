@@ -1,0 +1,16 @@
+{
+  "type": "tfc:anvil",
+  "ingredient": {
+    "item": "epicknightstfc:iron_gladius_blade"
+  },
+  "result": {
+    "count": 1,
+    "id": "epicknightstfc:iron_republic_gladius_blade"
+  },
+  "tier": 3,
+  "rules": [
+    "hit_last",
+    "punch_second_last",
+    "draw_any"
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " bb",
+    "bbb",
+    " a "
+  ],
+  "key": {
+    "a": {
+      "tag": "c:ingots/bronze"
+    },
+    "b": {
+      "item": "minecraft:string"
+    }
+  },
+  "result": {
+    "count": 1,
+    "id": "antiquelegacy:roman_crest_decoration"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "ingredient": [
+    {
+      "item": "epicknights_open_helms:open_dark_sallet_helmet"
+    },
+    {
+      "item": "epicknights_open_helms:open_late_dark_sallet_helmet"
+    },
+    {
+      "item": "epicknights_open_helms:open_blued_sallet_helmet"
+    },
+    {
+      "item": "epicknights_open_helms:open_fully_glided_sallet_helmet"
+    },
+    {
+      "item": "epicknights_open_helms:open_glided_dark_sallet_helmet"
+    },
+    {
+      "item": "epicknights_open_helms:open_glided_sallet_helmet"
+    },
+    {
+      "item": "epicknights_open_helms:open_late_sallet_helmet"
+    },
+    {
+      "item": "epicknights_open_helms:open_patrician_helmet"
+    },
+    {
+      "item": "epicknights_open_helms:open_sallet_without_neck_helmet"
+    },
+    {
+      "item": "epicknights_open_helms:open_two_eye_sallet_helmet"
+    }
+  ],
+  "piercing": 6.5,
+  "slashing": 9.5,
+  "crushing": 8.5
+}

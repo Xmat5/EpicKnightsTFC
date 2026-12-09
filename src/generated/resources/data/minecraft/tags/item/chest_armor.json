@@ -1,0 +1,329 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "epicknightstfc:bismuth_bronze_bell_cuirass",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:bismuth_bronze_cardiophylax",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:bismuth_bronze_hamata",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:bismuth_bronze_hamata_optio",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:bismuth_bronze_iron_thorax",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:bismuth_bronze_laurel_wreath_decoration",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:bismuth_bronze_left_gladiator_shoulder_pad_decoration",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:bismuth_bronze_left_hand_manika_decoration",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:bismuth_bronze_muscle_cuirass",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:bismuth_bronze_musculata",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:bismuth_bronze_officer_squamata",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:bismuth_bronze_right_gladiator_shoulder_pad_decoration",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:bismuth_bronze_right_hand_manika_decoration",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:bismuth_bronze_scale_thorax",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:bismuth_bronze_scythian_scale_thorax",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:bismuth_bronze_segmentata",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:bismuth_bronze_squamata",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:black_bronze_bell_cuirass",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:black_bronze_cardiophylax",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:black_bronze_hamata",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:black_bronze_hamata_optio",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:black_bronze_iron_thorax",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:black_bronze_laurel_wreath_decoration",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:black_bronze_left_gladiator_shoulder_pad_decoration",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:black_bronze_left_hand_manika_decoration",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:black_bronze_muscle_cuirass",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:black_bronze_musculata",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:black_bronze_officer_squamata",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:black_bronze_right_gladiator_shoulder_pad_decoration",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:black_bronze_right_hand_manika_decoration",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:black_bronze_scale_thorax",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:black_bronze_scythian_scale_thorax",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:black_bronze_segmentata",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:black_bronze_squamata",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:black_steel_gothic_chestplate",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:black_steel_halfarmor_chestplate",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:black_steel_jousting_chestplate",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:black_steel_kastenbrust_chestplate",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:black_steel_knight_chestplate",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:black_steel_laurel_wreath_decoration",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:black_steel_maximilian_chestplate",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:black_steel_platemail_chestplate",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:blue_steel_gothic_chestplate",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:blue_steel_halfarmor_chestplate",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:blue_steel_jousting_chestplate",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:blue_steel_kastenbrust_chestplate",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:blue_steel_knight_chestplate",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:blue_steel_laurel_wreath_decoration",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:blue_steel_maximilian_chestplate",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:brass_black_steel_knight_chestplate",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:brass_blue_steel_knight_chestplate",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:brass_laurel_wreath_decoration",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:brass_red_steel_knight_chestplate",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:brass_steel_ceremonial_chestplate",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:bronze_laurel_wreath_decoration",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:copper_laurel_wreath_decoration",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:gold_black_steel_knight_chestplate",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:gold_blue_steel_knight_chestplate",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:gold_red_steel_knight_chestplate",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:red_steel_gothic_chestplate",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:red_steel_halfarmor_chestplate",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:red_steel_jousting_chestplate",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:red_steel_kastenbrust_chestplate",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:red_steel_knight_chestplate",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:red_steel_laurel_wreath_decoration",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:red_steel_maximilian_chestplate",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:rose_gold_black_steel_knight_chestplate",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:rose_gold_blue_steel_knight_chestplate",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:rose_gold_laurel_wreath_decoration",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:rose_gold_red_steel_knight_chestplate",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:rose_gold_steel_ceremonial_chestplate",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:silver_black_steel_knight_chestplate",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:silver_blue_steel_knight_chestplate",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:silver_laurel_wreath_decoration",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:silver_red_steel_knight_chestplate",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:silver_steel_ceremonial_chestplate",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:sterling_silver_black_steel_knight_chestplate",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:sterling_silver_blue_steel_knight_chestplate",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:sterling_silver_laurel_wreath_decoration",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:sterling_silver_red_steel_knight_chestplate",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:sterling_silver_steel_ceremonial_chestplate",
+      "required": false
+    }
+  ]
+}

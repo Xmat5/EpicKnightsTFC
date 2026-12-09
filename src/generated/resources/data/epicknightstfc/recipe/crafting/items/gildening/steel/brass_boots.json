@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:smithing_transform",
+  "template": {
+    "item": "epicknightstfc:brass_gilding_template"
+  },
+  "base": {
+    "item": "magistuarmory:knight_boots"
+  },
+  "addition": {
+    "tag": "c:ingots/brass"
+  },
+  "result": {
+    "count": 1,
+    "id": "epicknightstfc:brass_steel_ceremonial_boots"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "type": "tfc:anvil",
+  "ingredient": {
+    "item": "tfc:metal/ingot/bronze"
+  },
+  "result": {
+    "count": 1,
+    "id": "antiquelegacy:bronze_horns_decoration"
+  },
+  "tier": 2,
+  "rules": [
+    "shrink_last",
+    "hit_not_last",
+    "bend_any"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "type": "tfc:anvil",
+  "ingredient": {
+    "item": "tfc:metal/double_sheet/black_bronze"
+  },
+  "result": {
+    "count": 1,
+    "id": "epicknightstfc:black_bronze_apulo_corinthian_helmet"
+  },
+  "tier": 2,
+  "rules": [
+    "hit_last",
+    "upset_not_last",
+    "bend_any"
+  ]
+}

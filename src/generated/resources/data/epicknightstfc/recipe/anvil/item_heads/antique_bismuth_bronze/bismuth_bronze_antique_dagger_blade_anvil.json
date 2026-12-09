@@ -1,0 +1,16 @@
+{
+  "type": "tfc:anvil",
+  "ingredient": {
+    "item": "tfc:metal/ingot/bismuth_bronze"
+  },
+  "result": {
+    "count": 1,
+    "id": "epicknightstfc:bismuth_bronze_antique_dagger_blade"
+  },
+  "tier": 2,
+  "rules": [
+    "punch_last",
+    "hit_not_last",
+    "draw_any"
+  ]
+}

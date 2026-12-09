@@ -1,0 +1,17 @@
+{
+  "type": "tfc:anvil",
+  "ingredient": {
+    "item": "epicknightstfc:copper_zweihander_blade"
+  },
+  "result": {
+    "count": 1,
+    "id": "epicknightstfc:copper_flame_bladed_sword_blade"
+  },
+  "tier": 1,
+  "rules": [
+    "hit_last",
+    "bend_not_last",
+    "draw_any"
+  ],
+  "apply_bonus": true
+}

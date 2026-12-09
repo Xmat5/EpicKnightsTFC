@@ -1,0 +1,7 @@
+{
+  "parent": "magistuarmory:item/iron_heavymace",
+  "textures": {
+    "0": "epicknightstfc:item/blue_steel_heavymace",
+    "particle": "epicknightstfc:item/blue_steel_heavymace"
+  }
+}

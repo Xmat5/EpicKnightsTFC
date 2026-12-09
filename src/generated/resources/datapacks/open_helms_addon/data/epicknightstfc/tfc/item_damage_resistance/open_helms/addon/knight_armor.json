@@ -1,0 +1,58 @@
+{
+  "ingredient": [
+    {
+      "item": "epicknights_open_helms:open_british_armet_helmet"
+    },
+    {
+      "item": "epicknights_open_helms:open_close_helm_helmet"
+    },
+    {
+      "item": "epicknights_open_helms:open_gilded_dark_greenwich_helmet"
+    },
+    {
+      "item": "epicknights_open_helms:open_dark_greenwich_helmet"
+    },
+    {
+      "item": "epicknights_open_helms:open_dark_armet_helmet"
+    },
+    {
+      "item": "epicknights_open_helms:open_blue_armet_helmet"
+    },
+    {
+      "item": "epicknights_open_helms:open_blue_greenwich_helmet"
+    },
+    {
+      "item": "epicknights_open_helms:open_engraved_close_helm_helmet"
+    },
+    {
+      "item": "epicknights_open_helms:open_fully_glided_armet_helmet"
+    },
+    {
+      "item": "epicknights_open_helms:open_fully_glided_greenwich_helmet"
+    },
+    {
+      "item": "epicknights_open_helms:open_glided_milanese_helmet"
+    },
+    {
+      "item": "epicknights_open_helms:open_glided_close_helm_helmet"
+    },
+    {
+      "item": "epicknights_open_helms:open_glided_dark_helm_helmet"
+    },
+    {
+      "item": "epicknights_open_helms:open_glided_blue_greenwich_helmet"
+    },
+    {
+      "item": "epicknights_open_helms:open_glided_greenwich_helmet"
+    },
+    {
+      "item": "epicknights_open_helms:open_greenwich_helmet"
+    },
+    {
+      "item": "epicknights_open_helms:open_milanese_helmet"
+    }
+  ],
+  "piercing": 6.5,
+  "slashing": 9.5,
+  "crushing": 8.5
+}

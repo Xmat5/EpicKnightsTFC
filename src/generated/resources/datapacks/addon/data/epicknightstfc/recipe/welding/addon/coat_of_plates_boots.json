@@ -1,0 +1,21 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "magistuarmoryaddon"
+    }
+  ],
+  "type": "tfc:welding",
+  "first_input": {
+    "item": "magistuarmory:chainmail_boots"
+  },
+  "second_input": {
+    "item": "epicknightstfc:coat_of_plates_sabatons"
+  },
+  "tier": 4,
+  "result": {
+    "count": 1,
+    "id": "magistuarmoryaddon:coat_of_plates_boots"
+  },
+  "bonus": "copy_worst"
+}

@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:smithing_transform",
+  "template": {
+    "item": "epicknightstfc:silver_gilding_template"
+  },
+  "base": {
+    "item": "epicknightstfc:blue_steel_knight_boots"
+  },
+  "addition": {
+    "tag": "c:ingots/silver"
+  },
+  "result": {
+    "count": 1,
+    "id": "epicknightstfc:silver_blue_steel_knight_boots"
+  }
+}

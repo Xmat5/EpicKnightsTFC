@@ -1,0 +1,15 @@
+{
+  "type": "tfc:welding",
+  "first_input": {
+    "item": "magistuarmory:chainmail_helmet"
+  },
+  "second_input": {
+    "item": "epicknightstfc:platemail_helmet_unfinished"
+  },
+  "tier": 4,
+  "result": {
+    "count": 1,
+    "id": "magistuarmory:kettlehat"
+  },
+  "bonus": "copy_worst"
+}

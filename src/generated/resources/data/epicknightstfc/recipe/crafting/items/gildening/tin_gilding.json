@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " i ",
+    " p ",
+    "   "
+  ],
+  "key": {
+    "i": {
+      "tag": "c:ingots/tin"
+    },
+    "p": {
+      "item": "antiquelegacy:small_bronze_plate"
+    }
+  },
+  "result": {
+    "count": 1,
+    "id": "epicknightstfc:tin_gilding_template"
+  }
+}

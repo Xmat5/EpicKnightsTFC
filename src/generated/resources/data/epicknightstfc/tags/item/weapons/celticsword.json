@@ -1,0 +1,11 @@
+{
+  "replace": false,
+  "values": [
+    "antiquelegacy:iron_celtic_sword",
+    "epicknightstfc:bronze_celtic_sword",
+    "epicknightstfc:bismuth_bronze_celtic_sword",
+    "epicknightstfc:black_bronze_celtic_sword",
+    "epicknightstfc:iron_black_bronze_celtic_sword",
+    "epicknightstfc:iron_bismuth_bronze_celtic_sword"
+  ]
+}

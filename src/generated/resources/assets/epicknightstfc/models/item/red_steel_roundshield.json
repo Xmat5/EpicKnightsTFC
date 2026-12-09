@@ -1,0 +1,11 @@
+{
+  "parent": "magistuarmory:item/roundshield",
+  "overrides": [
+    {
+      "predicate": {
+        "blocking": 1
+      },
+      "model": "epicknightstfc:item/red_steel_roundshield_blocking"
+    }
+  ]
+}

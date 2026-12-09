@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "WFW",
+    "W W",
+    "W W"
+  ],
+  "key": {
+    "W": {
+      "item": "tfc:wool_cloth"
+    },
+    "F": {
+      "item": "magistuarmory:feathers_decoration"
+    }
+  },
+  "result": {
+    "count": 1,
+    "id": "magistuarmory:pantyhose"
+  }
+}

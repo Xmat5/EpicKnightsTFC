@@ -1,0 +1,7 @@
+{
+  "parent": "magistuarmory:item/iron_morgenstern",
+  "textures": {
+    "0": "epicknightstfc:item/blue_steel_morgenstern",
+    "particle": "epicknightstfc:item/blue_steel_morgenstern"
+  }
+}

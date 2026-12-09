@@ -1,0 +1,15 @@
+{
+  "type": "tfc:welding",
+  "first_input": {
+    "item": "epicknightstfc:halfarmor_chestplate_unfinished"
+  },
+  "second_input": {
+    "item": "epicknightstfc:halfarmor_shoulder_pads"
+  },
+  "tier": 4,
+  "result": {
+    "count": 1,
+    "id": "magistuarmory:halfarmor_chestplate"
+  },
+  "bonus": "copy_worst"
+}

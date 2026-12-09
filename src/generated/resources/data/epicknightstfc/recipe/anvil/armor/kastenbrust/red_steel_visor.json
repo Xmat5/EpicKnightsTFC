@@ -1,0 +1,16 @@
+{
+  "type": "tfc:anvil",
+  "ingredient": {
+    "item": "tfc:metal/sheet/red_steel"
+  },
+  "result": {
+    "count": 1,
+    "id": "epicknightstfc:red_steel_grand_bascinet_visor"
+  },
+  "tier": 4,
+  "rules": [
+    "bend_last",
+    "upset_not_last",
+    "shrink_any"
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " i ",
+    " t ",
+    "   "
+  ],
+  "key": {
+    "i": {
+      "tag": "c:ingots/brass"
+    },
+    "t": {
+      "item": "epicknightstfc:brass_gilding_template"
+    }
+  },
+  "result": {
+    "count": 2,
+    "id": "epicknightstfc:brass_gilding_template"
+  }
+}

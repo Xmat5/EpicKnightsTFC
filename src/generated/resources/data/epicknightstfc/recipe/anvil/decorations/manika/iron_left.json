@@ -1,0 +1,16 @@
+{
+  "type": "tfc:anvil",
+  "ingredient": {
+    "item": "tfc:metal/sheet/wrought_iron"
+  },
+  "result": {
+    "count": 1,
+    "id": "antiquelegacy:iron_left_hand_manika_decoration"
+  },
+  "tier": 3,
+  "rules": [
+    "draw_last",
+    "punch_second_last",
+    "upset_any"
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    "antiquelegacy:iron_antique_spear",
+    "epicknightstfc:bronze_antique_spear",
+    "epicknightstfc:bismuth_bronze_antique_spear",
+    "epicknightstfc:black_bronze_antique_spear"
+  ]
+}

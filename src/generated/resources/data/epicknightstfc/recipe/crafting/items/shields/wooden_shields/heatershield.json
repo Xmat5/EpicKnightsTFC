@@ -1,0 +1,29 @@
+{
+  "type": "tfc:advanced_shaped_crafting",
+  "pattern": [
+    "PTP",
+    "PPP",
+    " P "
+  ],
+  "key": {
+    "T": {
+      "tag": "epicknightstfc:shields/shield_brace"
+    },
+    "P": {
+      "tag": "tfc:lumber"
+    }
+  },
+  "result": {
+    "modifiers": [
+      {
+        "type": "tfc:copy_forging_bonus"
+      }
+    ],
+    "stack": {
+      "count": 1,
+      "id": "magistuarmory:wood_heatershield"
+    }
+  },
+  "input_row": 0,
+  "input_column": 1
+}

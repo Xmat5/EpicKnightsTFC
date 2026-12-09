@@ -1,0 +1,30 @@
+{
+  "type": "tfc:advanced_shaped_crafting",
+  "pattern": [
+    "NHT"
+  ],
+  "key": {
+    "T": {
+      "item": "epicknightstfc:black_bronze_shield_brace"
+    },
+    "H": {
+      "item": "minecraft:leather"
+    },
+    "N": {
+      "item": "tfc:metal/double_sheet/black_bronze"
+    }
+  },
+  "result": {
+    "modifiers": [
+      {
+        "type": "tfc:copy_forging_bonus"
+      }
+    ],
+    "stack": {
+      "count": 1,
+      "id": "epicknightstfc:black_bronze_hoplon"
+    }
+  },
+  "input_row": 0,
+  "input_column": 0
+}

@@ -1,0 +1,14 @@
+{
+  "parent": "magistuarmory:item/iron_zweihander",
+  "textures": {
+    "layer0": "epicknightstfc:item/bismuth_bronze_zweihander"
+  },
+  "overrides": [
+    {
+      "predicate": {
+        "blocking": 1
+      },
+      "model": "epicknightstfc:item/bismuth_bronze_zweihander_blocking"
+    }
+  ]
+}

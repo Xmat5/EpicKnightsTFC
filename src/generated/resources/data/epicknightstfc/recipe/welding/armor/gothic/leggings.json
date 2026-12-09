@@ -1,0 +1,15 @@
+{
+  "type": "tfc:welding",
+  "first_input": {
+    "item": "epicknightstfc:gothic_pants"
+  },
+  "second_input": {
+    "item": "epicknightstfc:gothic_knees"
+  },
+  "tier": 4,
+  "result": {
+    "count": 1,
+    "id": "magistuarmory:gothic_leggings"
+  },
+  "bonus": "copy_worst"
+}

@@ -1,0 +1,14 @@
+{
+  "parent": "magistuarmory:item/iron_guisarme",
+  "textures": {
+    "layer0": "epicknightstfc:item/bismuth_bronze_guisarme"
+  },
+  "overrides": [
+    {
+      "predicate": {
+        "blocking": 1
+      },
+      "model": "epicknightstfc:item/bismuth_bronze_guisarme_blocking"
+    }
+  ]
+}

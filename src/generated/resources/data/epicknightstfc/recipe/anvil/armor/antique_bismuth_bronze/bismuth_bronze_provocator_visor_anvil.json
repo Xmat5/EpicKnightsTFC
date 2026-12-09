@@ -1,0 +1,16 @@
+{
+  "type": "tfc:anvil",
+  "ingredient": {
+    "item": "tfc:metal/sheet/bismuth_bronze"
+  },
+  "result": {
+    "count": 1,
+    "id": "epicknightstfc:bismuth_bronze_provocator_visor"
+  },
+  "tier": 2,
+  "rules": [
+    "hit_last",
+    "shrink_second_last",
+    "upset_any"
+  ]
+}

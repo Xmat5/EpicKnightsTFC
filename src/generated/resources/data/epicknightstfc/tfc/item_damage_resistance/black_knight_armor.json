@@ -1,0 +1,103 @@
+{
+  "ingredient": [
+    {
+      "item": "epicknightstfc:black_steel_knight_boots"
+    },
+    {
+      "item": "epicknightstfc:black_steel_knight_leggings"
+    },
+    {
+      "item": "epicknightstfc:black_steel_knight_chestplate"
+    },
+    {
+      "item": "epicknightstfc:black_steel_armet"
+    },
+    {
+      "item": "epicknightstfc:gold_black_steel_knight_boots"
+    },
+    {
+      "item": "epicknightstfc:gold_black_steel_knight_leggings"
+    },
+    {
+      "item": "epicknightstfc:gold_black_steel_knight_chestplate"
+    },
+    {
+      "item": "epicknightstfc:gold_black_steel_armet"
+    },
+    {
+      "item": "epicknightstfc:silver_black_steel_knight_boots"
+    },
+    {
+      "item": "epicknightstfc:silver_black_steel_knight_leggings"
+    },
+    {
+      "item": "epicknightstfc:silver_black_steel_knight_chestplate"
+    },
+    {
+      "item": "epicknightstfc:silver_black_steel_armet"
+    },
+    {
+      "item": "epicknightstfc:sterling_silver_black_steel_knight_boots"
+    },
+    {
+      "item": "epicknightstfc:sterling_silver_black_steel_knight_leggings"
+    },
+    {
+      "item": "epicknightstfc:sterling_silver_black_steel_knight_chestplate"
+    },
+    {
+      "item": "epicknightstfc:sterling_silver_black_steel_armet"
+    },
+    {
+      "item": "epicknightstfc:brass_black_steel_knight_boots"
+    },
+    {
+      "item": "epicknightstfc:brass_black_steel_knight_leggings"
+    },
+    {
+      "item": "epicknightstfc:brass_black_steel_knight_chestplate"
+    },
+    {
+      "item": "epicknightstfc:brass_black_steel_armet"
+    },
+    {
+      "item": "epicknightstfc:rose_gold_black_steel_knight_boots"
+    },
+    {
+      "item": "epicknightstfc:rose_gold_black_steel_knight_leggings"
+    },
+    {
+      "item": "epicknightstfc:rose_gold_black_steel_knight_chestplate"
+    },
+    {
+      "item": "epicknightstfc:rose_gold_black_steel_armet"
+    },
+    {
+      "item": "epicknightstfc:black_steel_gothic_boots"
+    },
+    {
+      "item": "epicknightstfc:black_steel_gothic_leggings"
+    },
+    {
+      "item": "epicknightstfc:black_steel_gothic_chestplate"
+    },
+    {
+      "item": "epicknightstfc:black_steel_sallet"
+    },
+    {
+      "item": "epicknightstfc:black_steel_kastenbrust_boots"
+    },
+    {
+      "item": "epicknightstfc:black_steel_kastenbrust_leggings"
+    },
+    {
+      "item": "epicknightstfc:black_steel_kastenbrust_chestplate"
+    },
+    {
+      "item": "epicknightstfc:black_steel_grand_bascinet"
+    }
+  ],
+  "piercing": 14.5,
+  "slashing": 10.5,
+  "crushing": 12.5
+}

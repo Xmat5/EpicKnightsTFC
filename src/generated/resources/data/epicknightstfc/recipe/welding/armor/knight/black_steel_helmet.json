@@ -1,0 +1,15 @@
+{
+  "type": "tfc:welding",
+  "first_input": {
+    "item": "epicknightstfc:black_steel_halfarmor_helmet"
+  },
+  "second_input": {
+    "item": "epicknightstfc:black_steel_knight_visor"
+  },
+  "tier": 5,
+  "result": {
+    "count": 1,
+    "id": "epicknightstfc:black_steel_armet"
+  },
+  "bonus": "copy_worst"
+}

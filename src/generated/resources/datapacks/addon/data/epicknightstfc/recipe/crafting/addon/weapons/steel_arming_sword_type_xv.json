@@ -1,0 +1,34 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "magistuarmoryaddon"
+    }
+  ],
+  "type": "tfc:advanced_shaped_crafting",
+  "pattern": [
+    " T",
+    "P "
+  ],
+  "key": {
+    "T": {
+      "item": "epicknightstfc:steel_arming_sword_type_xv_blade"
+    },
+    "P": {
+      "item": "magistuarmory:hilt"
+    }
+  },
+  "result": {
+    "modifiers": [
+      {
+        "type": "tfc:copy_forging_bonus"
+      }
+    ],
+    "stack": {
+      "count": 1,
+      "id": "magistuarmoryaddon:steel_arming_sword_type_xv"
+    }
+  },
+  "input_row": 0,
+  "input_column": 1
+}

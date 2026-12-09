@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "WWW",
+    "W W",
+    " W "
+  ],
+  "key": {
+    "W": {
+      "item": "tfc:wool_cloth"
+    }
+  },
+  "result": {
+    "count": 1,
+    "id": "magistuarmory:coif"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "parent": "magistuarmory:item/iron_ahlspiess",
+  "textures": {
+    "layer0": "epicknightstfc:item/black_bronze_ahlspiess"
+  },
+  "overrides": [
+    {
+      "predicate": {
+        "blocking": 1
+      },
+      "model": "epicknightstfc:item/black_bronze_ahlspiess_blocking"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "a a",
+    "bab",
+    "bbb"
+  ],
+  "key": {
+    "a": {
+      "item": "minecraft:leather"
+    },
+    "b": {
+      "item": "antiquelegacy:iron_lamellar_rows"
+    }
+  },
+  "result": {
+    "count": 1,
+    "id": "antiquelegacy:iron_squamata"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "magistuarmoryaddon"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " b ",
+    "bbb",
+    "   "
+  ],
+  "key": {
+    "b": {
+      "item": "tfc:straw"
+    }
+  },
+  "result": {
+    "id": "magistuarmoryaddon:straw_hat",
+    "count": 1
+  }
+}

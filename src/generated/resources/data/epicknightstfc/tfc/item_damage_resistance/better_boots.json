@@ -1,0 +1,16 @@
+{
+  "ingredient": [
+    {
+      "item": "magistuarmory:gambeson_boots"
+    },
+    {
+      "item": "magistuarmory:chainmail_boots"
+    },
+    {
+      "item": "epicknightstfc:black_steel_platemail_boots"
+    }
+  ],
+  "piercing": 1.0,
+  "slashing": 4.0,
+  "crushing": 0.0
+}

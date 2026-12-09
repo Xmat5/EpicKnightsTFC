@@ -1,0 +1,16 @@
+{
+  "type": "tfc:anvil",
+  "ingredient": {
+    "item": "tfc:metal/double_sheet/bronze"
+  },
+  "result": {
+    "count": 1,
+    "id": "antiquelegacy:kuban_helmet"
+  },
+  "tier": 2,
+  "rules": [
+    "bend_last",
+    "hit_second_last",
+    "draw_any"
+  ]
+}

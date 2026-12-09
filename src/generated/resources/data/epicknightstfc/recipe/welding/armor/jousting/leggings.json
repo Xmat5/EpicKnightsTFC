@@ -1,0 +1,15 @@
+{
+  "type": "tfc:welding",
+  "first_input": {
+    "item": "epicknightstfc:jousting_pants"
+  },
+  "second_input": {
+    "item": "epicknightstfc:jousting_knees"
+  },
+  "tier": 4,
+  "result": {
+    "count": 1,
+    "id": "magistuarmory:jousting_leggings"
+  },
+  "bonus": "copy_worst"
+}

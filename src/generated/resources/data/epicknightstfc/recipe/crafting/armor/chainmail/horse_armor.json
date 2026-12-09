@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "JHJ",
+    "CCC",
+    "CCC"
+  ],
+  "key": {
+    "J": {
+      "item": "tfc:jute_fiber"
+    },
+    "H": {
+      "item": "minecraft:leather_horse_armor"
+    },
+    "C": {
+      "item": "magistuarmory:steel_chainmail"
+    }
+  },
+  "result": {
+    "count": 1,
+    "id": "magistuarmory:chainmail_horse_armor"
+  }
+}

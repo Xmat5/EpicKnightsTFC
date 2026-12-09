@@ -1,0 +1,13 @@
+{
+  "ingredient": [
+    {
+      "item": "epicknights_open_helms:open_glided_sugarloaf_helmet"
+    },
+    {
+      "item": "epicknights_open_helms:open_sugarloaf_helmet"
+    }
+  ],
+  "piercing": 10.0,
+  "slashing": 13.0,
+  "crushing": 5.0
+}

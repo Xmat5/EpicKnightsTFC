@@ -1,0 +1,17 @@
+{
+  "type": "tfc:anvil",
+  "ingredient": {
+    "item": "tfc:metal/sword_blade/copper"
+  },
+  "result": {
+    "count": 1,
+    "id": "epicknightstfc:copper_katzbalger_blade"
+  },
+  "tier": 1,
+  "rules": [
+    "upset_any",
+    "hit_second_last",
+    "bend_any"
+  ],
+  "apply_bonus": true
+}

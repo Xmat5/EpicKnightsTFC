@@ -1,0 +1,28 @@
+{
+  "ingredient": [
+    {
+      "item": "magistuarmoryaddon:cuman_captain_helmet"
+    },
+    {
+      "item": "magistuarmoryaddon:cuman_helmet"
+    },
+    {
+      "item": "magistuarmoryaddon:light_cuman_helmet"
+    },
+    {
+      "item": "magistuarmoryaddon:mirror_boots"
+    },
+    {
+      "item": "magistuarmoryaddon:mirror_chestplate"
+    },
+    {
+      "item": "magistuarmoryaddon:saracen_boots"
+    },
+    {
+      "item": "magistuarmoryaddon:scale_helmet"
+    }
+  ],
+  "piercing": 2.0,
+  "slashing": 8.0,
+  "crushing": 8.0
+}

@@ -1,0 +1,15 @@
+{
+  "type": "tfc:welding",
+  "first_input": {
+    "item": "tfc:metal/sheet/blue_steel"
+  },
+  "second_input": {
+    "item": "epicknightstfc:blue_steel_shield_brace"
+  },
+  "tier": 6,
+  "result": {
+    "count": 1,
+    "id": "epicknightstfc:blue_steel_target"
+  },
+  "bonus": "copy_best"
+}

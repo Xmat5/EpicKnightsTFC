@@ -1,0 +1,15 @@
+{
+  "type": "tfc:welding",
+  "first_input": {
+    "item": "tfc:metal/javelin_head/bronze"
+  },
+  "second_input": {
+    "item": "tfc:metal/javelin_head/bronze"
+  },
+  "tier": 2,
+  "result": {
+    "count": 1,
+    "id": "epicknightstfc:bronze_retiarius_head"
+  },
+  "bonus": "copy_best"
+}

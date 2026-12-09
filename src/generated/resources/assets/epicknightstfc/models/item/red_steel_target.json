@@ -1,0 +1,11 @@
+{
+  "parent": "magistuarmory:item/target",
+  "overrides": [
+    {
+      "predicate": {
+        "blocking": 1
+      },
+      "model": "epicknightstfc:item/red_steel_target_blocking"
+    }
+  ]
+}

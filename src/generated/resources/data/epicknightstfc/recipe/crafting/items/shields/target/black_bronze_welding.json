@@ -1,0 +1,15 @@
+{
+  "type": "tfc:welding",
+  "first_input": {
+    "item": "tfc:metal/sheet/black_bronze"
+  },
+  "second_input": {
+    "item": "epicknightstfc:black_bronze_shield_brace"
+  },
+  "tier": 2,
+  "result": {
+    "count": 1,
+    "id": "epicknightstfc:black_bronze_target"
+  },
+  "bonus": "copy_best"
+}

@@ -1,0 +1,22 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "magistuarmoryaddon"
+    }
+  ],
+  "type": "minecraft:smithing_transform",
+  "base": {
+    "item": "magistuarmoryaddon:dark_gothic_chestplate"
+  },
+  "addition": {
+    "item": "tfc:gem/lapis_lazuli"
+  },
+  "result": {
+    "id": "magistuarmoryaddon:darkblued_gothic_chestplate",
+    "count": 1
+  },
+  "template": {
+    "item": "magistuarmory:darkening_template"
+  }
+}

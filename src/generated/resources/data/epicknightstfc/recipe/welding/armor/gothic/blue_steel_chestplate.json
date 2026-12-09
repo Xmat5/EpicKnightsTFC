@@ -1,0 +1,15 @@
+{
+  "type": "tfc:welding",
+  "first_input": {
+    "item": "epicknightstfc:blue_steel_halfarmor_chestplate"
+  },
+  "second_input": {
+    "item": "epicknightstfc:blue_steel_gothic_arms"
+  },
+  "tier": 6,
+  "result": {
+    "count": 1,
+    "id": "epicknightstfc:blue_steel_gothic_chestplate"
+  },
+  "bonus": "copy_worst"
+}

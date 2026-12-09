@@ -1,0 +1,11 @@
+{
+  "parent": "magistuarmory:item/pavese",
+  "overrides": [
+    {
+      "predicate": {
+        "blocking": 1
+      },
+      "model": "epicknightstfc:item/blue_steel_pavese_blocking"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "type": "tfc:anvil",
+  "ingredient": {
+    "item": "tfc:metal/sword_blade/black_bronze"
+  },
+  "result": {
+    "count": 1,
+    "id": "epicknightstfc:black_bronze_short_sword_blade"
+  },
+  "tier": 2,
+  "rules": [
+    "punch_not_last",
+    "punch_last",
+    "shrink_any"
+  ],
+  "apply_bonus": true
+}

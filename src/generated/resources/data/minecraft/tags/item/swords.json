@@ -1,0 +1,1063 @@
+{
+  "replace": false,
+  "values": [
+    "minecraft:diamond_sword",
+    "minecraft:stone_sword",
+    "minecraft:golden_sword",
+    "minecraft:netherite_sword",
+    "minecraft:wooden_sword",
+    "minecraft:iron_sword",
+    {
+      "id": "magistuarmory:wood_katzbalger",
+      "required": false
+    },
+    {
+      "id": "magistuarmory:stone_katzbalger",
+      "required": false
+    },
+    {
+      "id": "magistuarmory:iron_katzbalger",
+      "required": false
+    },
+    {
+      "id": "magistuarmory:gold_katzbalger",
+      "required": false
+    },
+    {
+      "id": "magistuarmory:diamond_katzbalger",
+      "required": false
+    },
+    {
+      "id": "magistuarmory:netherite_katzbalger",
+      "required": false
+    },
+    {
+      "id": "magistuarmory:copper_katzbalger",
+      "required": false
+    },
+    {
+      "id": "magistuarmory:steel_katzbalger",
+      "required": false
+    },
+    {
+      "id": "magistuarmory:silver_katzbalger",
+      "required": false
+    },
+    {
+      "id": "magistuarmory:tin_katzbalger",
+      "required": false
+    },
+    {
+      "id": "magistuarmory:bronze_katzbalger",
+      "required": false
+    },
+    {
+      "id": "magistuarmory:wood_ranseur",
+      "required": false
+    },
+    {
+      "id": "magistuarmory:stone_ranseur",
+      "required": false
+    },
+    {
+      "id": "magistuarmory:iron_ranseur",
+      "required": false
+    },
+    {
+      "id": "magistuarmory:gold_ranseur",
+      "required": false
+    },
+    {
+      "id": "magistuarmory:diamond_ranseur",
+      "required": false
+    },
+    {
+      "id": "magistuarmory:netherite_ranseur",
+      "required": false
+    },
+    {
+      "id": "magistuarmory:copper_ranseur",
+      "required": false
+    },
+    {
+      "id": "magistuarmory:steel_ranseur",
+      "required": false
+    },
+    {
+      "id": "magistuarmory:silver_ranseur",
+      "required": false
+    },
+    {
+      "id": "magistuarmory:tin_ranseur",
+      "required": false
+    },
+    {
+      "id": "magistuarmory:bronze_ranseur",
+      "required": false
+    },
+    {
+      "id": "magistuarmory:wood_bastardsword",
+      "required": false
+    },
+    {
+      "id": "magistuarmory:stone_bastardsword",
+      "required": false
+    },
+    {
+      "id": "magistuarmory:iron_bastardsword",
+      "required": false
+    },
+    {
+      "id": "magistuarmory:gold_bastardsword",
+      "required": false
+    },
+    {
+      "id": "magistuarmory:diamond_bastardsword",
+      "required": false
+    },
+    {
+      "id": "magistuarmory:netherite_bastardsword",
+      "required": false
+    },
+    {
+      "id": "magistuarmory:copper_bastardsword",
+      "required": false
+    },
+    {
+      "id": "magistuarmory:steel_bastardsword",
+      "required": false
+    },
+    {
+      "id": "magistuarmory:silver_bastardsword",
+      "required": false
+    },
+    {
+      "id": "magistuarmory:tin_bastardsword",
+      "required": false
+    },
+    {
+      "id": "magistuarmory:bronze_bastardsword",
+      "required": false
+    },
+    {
+      "id": "magistuarmory:wood_estoc",
+      "required": false
+    },
+    {
+      "id": "magistuarmory:stone_estoc",
+      "required": false
+    },
+    {
+      "id": "magistuarmory:iron_estoc",
+      "required": false
+    },
+    {
+      "id": "magistuarmory:gold_estoc",
+      "required": false
+    },
+    {
+      "id": "magistuarmory:diamond_estoc",
+      "required": false
+    },
+    {
+      "id": "magistuarmory:netherite_estoc",
+      "required": false
+    },
+    {
+      "id": "magistuarmory:copper_estoc",
+      "required": false
+    },
+    {
+      "id": "magistuarmory:steel_estoc",
+      "required": false
+    },
+    {
+      "id": "magistuarmory:silver_estoc",
+      "required": false
+    },
+    {
+      "id": "magistuarmory:tin_estoc",
+      "required": false
+    },
+    {
+      "id": "magistuarmory:bronze_estoc",
+      "required": false
+    },
+    {
+      "id": "magistuarmory:wood_claymore",
+      "required": false
+    },
+    {
+      "id": "magistuarmory:stone_claymore",
+      "required": false
+    },
+    {
+      "id": "magistuarmory:iron_claymore",
+      "required": false
+    },
+    {
+      "id": "magistuarmory:gold_claymore",
+      "required": false
+    },
+    {
+      "id": "magistuarmory:diamond_claymore",
+      "required": false
+    },
+    {
+      "id": "magistuarmory:netherite_claymore",
+      "required": false
+    },
+    {
+      "id": "magistuarmory:copper_claymore",
+      "required": false
+    },
+    {
+      "id": "magistuarmory:steel_claymore",
+      "required": false
+    },
+    {
+      "id": "magistuarmory:silver_claymore",
+      "required": false
+    },
+    {
+      "id": "magistuarmory:tin_claymore",
+      "required": false
+    },
+    {
+      "id": "magistuarmory:bronze_claymore",
+      "required": false
+    },
+    {
+      "id": "magistuarmory:wood_zweihander",
+      "required": false
+    },
+    {
+      "id": "magistuarmory:stone_zweihander",
+      "required": false
+    },
+    {
+      "id": "magistuarmory:iron_zweihander",
+      "required": false
+    },
+    {
+      "id": "magistuarmory:gold_zweihander",
+      "required": false
+    },
+    {
+      "id": "magistuarmory:diamond_zweihander",
+      "required": false
+    },
+    {
+      "id": "magistuarmory:netherite_zweihander",
+      "required": false
+    },
+    {
+      "id": "magistuarmory:copper_zweihander",
+      "required": false
+    },
+    {
+      "id": "magistuarmory:steel_zweihander",
+      "required": false
+    },
+    {
+      "id": "magistuarmory:silver_zweihander",
+      "required": false
+    },
+    {
+      "id": "magistuarmory:tin_zweihander",
+      "required": false
+    },
+    {
+      "id": "magistuarmory:bronze_zweihander",
+      "required": false
+    },
+    {
+      "id": "magistuarmory:wood_flamebladedsword",
+      "required": false
+    },
+    {
+      "id": "magistuarmory:stone_flamebladedsword",
+      "required": false
+    },
+    {
+      "id": "magistuarmory:iron_flamebladedsword",
+      "required": false
+    },
+    {
+      "id": "magistuarmory:gold_flamebladedsword",
+      "required": false
+    },
+    {
+      "id": "magistuarmory:diamond_flamebladedsword",
+      "required": false
+    },
+    {
+      "id": "magistuarmory:netherite_flamebladedsword",
+      "required": false
+    },
+    {
+      "id": "magistuarmory:copper_flamebladedsword",
+      "required": false
+    },
+    {
+      "id": "magistuarmory:steel_flamebladedsword",
+      "required": false
+    },
+    {
+      "id": "magistuarmory:silver_flamebladedsword",
+      "required": false
+    },
+    {
+      "id": "magistuarmory:tin_flamebladedsword",
+      "required": false
+    },
+    {
+      "id": "magistuarmory:bronze_flamebladedsword",
+      "required": false
+    },
+    {
+      "id": "magistuarmory:wood_lochaberaxe",
+      "required": false
+    },
+    {
+      "id": "magistuarmory:stone_lochaberaxe",
+      "required": false
+    },
+    {
+      "id": "magistuarmory:iron_lochaberaxe",
+      "required": false
+    },
+    {
+      "id": "magistuarmory:gold_lochaberaxe",
+      "required": false
+    },
+    {
+      "id": "magistuarmory:diamond_lochaberaxe",
+      "required": false
+    },
+    {
+      "id": "magistuarmory:netherite_lochaberaxe",
+      "required": false
+    },
+    {
+      "id": "magistuarmory:copper_lochaberaxe",
+      "required": false
+    },
+    {
+      "id": "magistuarmory:steel_lochaberaxe",
+      "required": false
+    },
+    {
+      "id": "magistuarmory:silver_lochaberaxe",
+      "required": false
+    },
+    {
+      "id": "magistuarmory:tin_lochaberaxe",
+      "required": false
+    },
+    {
+      "id": "magistuarmory:bronze_lochaberaxe",
+      "required": false
+    },
+    {
+      "id": "magistuarmory:wood_concavehalberd",
+      "required": false
+    },
+    {
+      "id": "magistuarmory:stone_concavehalberd",
+      "required": false
+    },
+    {
+      "id": "magistuarmory:iron_concavehalberd",
+      "required": false
+    },
+    {
+      "id": "magistuarmory:gold_concavehalberd",
+      "required": false
+    },
+    {
+      "id": "magistuarmory:diamond_concavehalberd",
+      "required": false
+    },
+    {
+      "id": "magistuarmory:netherite_concavehalberd",
+      "required": false
+    },
+    {
+      "id": "magistuarmory:copper_concavehalberd",
+      "required": false
+    },
+    {
+      "id": "magistuarmory:steel_concavehalberd",
+      "required": false
+    },
+    {
+      "id": "magistuarmory:silver_concavehalberd",
+      "required": false
+    },
+    {
+      "id": "magistuarmory:tin_concavehalberd",
+      "required": false
+    },
+    {
+      "id": "magistuarmory:bronze_concavehalberd",
+      "required": false
+    },
+    {
+      "id": "magistuarmory:pitchfork",
+      "required": false
+    },
+    {
+      "id": "magistuarmory:noble_sword",
+      "required": false
+    },
+    {
+      "id": "magistuarmory:rusted_bastardsword",
+      "required": false
+    },
+    {
+      "id": "magistuarmory:messer_sword",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:bismuth_bronze_ahlspiess",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:bismuth_bronze_antique_dagger",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:bismuth_bronze_antique_spear",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:bismuth_bronze_antique_sword",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:bismuth_bronze_bastard_sword",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:bismuth_bronze_celtic_sword",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:bismuth_bronze_claymore",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:bismuth_bronze_concave_edged_halberd",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:bismuth_bronze_doru",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:bismuth_bronze_early_spatha",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:bismuth_bronze_estoc",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:bismuth_bronze_flail",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:bismuth_bronze_flame_bladed_sword",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:bismuth_bronze_giant_lance",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:bismuth_bronze_gladiator_sword",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:bismuth_bronze_gladius",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:bismuth_bronze_guisarme",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:bismuth_bronze_heavy_mace",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:bismuth_bronze_heavy_war_hammer",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:bismuth_bronze_katzbalger",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:bismuth_bronze_kopis",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:bismuth_bronze_lochaber_axe",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:bismuth_bronze_lucerne_hammer",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:bismuth_bronze_morningstar",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:bismuth_bronze_pike",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:bismuth_bronze_ranseur",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:bismuth_bronze_republic_gladius",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:bismuth_bronze_retiarius",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:bismuth_bronze_rhomphaia",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:bismuth_bronze_sarissa",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:bismuth_bronze_short_sword",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:bismuth_bronze_sica",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:bismuth_bronze_single_edged_sword",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:bismuth_bronze_spatha",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:bismuth_bronze_stiletto",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:bismuth_bronze_triarii_spear",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:bismuth_bronze_xiphos",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:bismuth_bronze_zweihander",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:black_bronze_ahlspiess",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:black_bronze_antique_dagger",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:black_bronze_antique_spear",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:black_bronze_antique_sword",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:black_bronze_bastard_sword",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:black_bronze_celtic_sword",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:black_bronze_claymore",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:black_bronze_concave_edged_halberd",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:black_bronze_doru",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:black_bronze_early_spatha",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:black_bronze_estoc",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:black_bronze_flail",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:black_bronze_flame_bladed_sword",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:black_bronze_giant_lance",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:black_bronze_gladiator_sword",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:black_bronze_gladius",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:black_bronze_guisarme",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:black_bronze_heavy_mace",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:black_bronze_heavy_war_hammer",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:black_bronze_katzbalger",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:black_bronze_kopis",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:black_bronze_lochaber_axe",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:black_bronze_lucerne_hammer",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:black_bronze_morningstar",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:black_bronze_pike",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:black_bronze_ranseur",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:black_bronze_republic_gladius",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:black_bronze_retiarius",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:black_bronze_rhomphaia",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:black_bronze_sarissa",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:black_bronze_short_sword",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:black_bronze_sica",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:black_bronze_single_edged_sword",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:black_bronze_spatha",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:black_bronze_stiletto",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:black_bronze_triarii_spear",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:black_bronze_xiphos",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:black_bronze_zweihander",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:black_steel_ahlspiess",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:black_steel_bastard_sword",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:black_steel_claymore",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:black_steel_concave_edged_halberd",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:black_steel_estoc",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:black_steel_flail",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:black_steel_flame_bladed_sword",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:black_steel_giant_lance",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:black_steel_guisarme",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:black_steel_heavy_mace",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:black_steel_heavy_war_hammer",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:black_steel_katzbalger",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:black_steel_lochaber_axe",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:black_steel_lucerne_hammer",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:black_steel_morningstar",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:black_steel_pike",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:black_steel_ranseur",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:black_steel_short_sword",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:black_steel_stiletto",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:black_steel_zweihander",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:blue_steel_ahlspiess",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:blue_steel_bastard_sword",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:blue_steel_claymore",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:blue_steel_concave_edged_halberd",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:blue_steel_estoc",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:blue_steel_flail",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:blue_steel_flame_bladed_sword",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:blue_steel_giant_lance",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:blue_steel_guisarme",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:blue_steel_heavy_mace",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:blue_steel_heavy_war_hammer",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:blue_steel_katzbalger",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:blue_steel_lochaber_axe",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:blue_steel_lucerne_hammer",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:blue_steel_morningstar",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:blue_steel_pike",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:blue_steel_ranseur",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:blue_steel_short_sword",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:blue_steel_stiletto",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:blue_steel_zweihander",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:bronze_antique_dagger",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:bronze_antique_spear",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:bronze_antique_sword",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:bronze_celtic_sword",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:bronze_doru",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:bronze_early_spatha",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:bronze_gladiator_sword",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:bronze_gladius",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:bronze_kopis",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:bronze_republic_gladius",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:bronze_retiarius",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:bronze_rhomphaia",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:bronze_sarissa",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:bronze_sica",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:bronze_single_edged_sword",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:bronze_spatha",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:bronze_triarii_spear",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:bronze_xiphos",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:iron_bismuth_bronze_antique_dagger",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:iron_bismuth_bronze_antique_sword",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:iron_bismuth_bronze_celtic_sword",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:iron_black_bronze_antique_dagger",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:iron_black_bronze_antique_sword",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:iron_black_bronze_celtic_sword",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:red_steel_ahlspiess",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:red_steel_bastard_sword",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:red_steel_claymore",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:red_steel_concave_edged_halberd",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:red_steel_estoc",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:red_steel_flail",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:red_steel_flame_bladed_sword",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:red_steel_giant_lance",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:red_steel_guisarme",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:red_steel_heavy_mace",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:red_steel_heavy_war_hammer",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:red_steel_katzbalger",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:red_steel_lochaber_axe",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:red_steel_lucerne_hammer",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:red_steel_morningstar",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:red_steel_pike",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:red_steel_ranseur",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:red_steel_short_sword",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:red_steel_stiletto",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:red_steel_zweihander",
+      "required": false
+    }
+  ]
+}

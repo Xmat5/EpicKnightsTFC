@@ -1,0 +1,22 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "magistuarmoryaddon"
+    }
+  ],
+  "type": "tfc:anvil",
+  "ingredient": {
+    "item": "tfc:metal/sheet/steel"
+  },
+  "result": {
+    "count": 1,
+    "id": "epicknightstfc:coat_of_plates_sabatons"
+  },
+  "tier": 4,
+  "rules": [
+    "bend_last",
+    "upset_not_last",
+    "draw_any"
+  ]
+}

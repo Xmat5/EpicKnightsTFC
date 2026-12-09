@@ -1,0 +1,20 @@
+{
+  "type": "tfc:sewing",
+  "stitches": [
+    " #     # ",
+    "###   ###",
+    "# ## ## #",
+    "         ",
+    "   # #   "
+  ],
+  "squares": [
+    "BWWWWWWB",
+    "WBWWWWBW",
+    "BBBWWBBB",
+    "BBBWWBBB"
+  ],
+  "result": {
+    "count": 1,
+    "id": "magistuarmory:bull_pattern"
+  }
+}

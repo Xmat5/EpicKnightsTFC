@@ -1,0 +1,31 @@
+{
+  "ingredient": [
+    {
+      "item": "magistuarmoryaddon:chained_gambeson"
+    },
+    {
+      "item": "magistuarmoryaddon:gallowglass_boots"
+    },
+    {
+      "item": "magistuarmoryaddon:gallowglass_chestplate"
+    },
+    {
+      "item": "magistuarmoryaddon:gallowglass_leggings"
+    },
+    {
+      "item": "magistuarmoryaddon:gilded_chainmail_chestplate"
+    },
+    {
+      "item": "magistuarmoryaddon:gilded_chainmail_coif"
+    },
+    {
+      "item": "magistuarmoryaddon:gilded_chainmail_leggings"
+    },
+    {
+      "item": "magistuarmoryaddon:saracen_chestplate"
+    }
+  ],
+  "piercing": 9.0,
+  "slashing": 13.0,
+  "crushing": 2.0
+}

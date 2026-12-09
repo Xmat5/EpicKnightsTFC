@@ -1,0 +1,20 @@
+{
+  "replace": false,
+  "values": [
+    "magistuarmory:copper_estoc",
+    "magistuarmory:bronze_estoc",
+    "magistuarmory:iron_estoc",
+    "magistuarmory:steel_estoc",
+    "magistuarmory:netherite_estoc",
+    "magistuarmory:wood_estoc",
+    "magistuarmory:stone_estoc",
+    "magistuarmory:gold_estoc",
+    "magistuarmory:diamond_estoc",
+    "magistuarmory:silver_estoc",
+    "epicknightstfc:bismuth_bronze_estoc",
+    "epicknightstfc:black_bronze_estoc",
+    "epicknightstfc:black_steel_estoc",
+    "epicknightstfc:blue_steel_estoc",
+    "epicknightstfc:red_steel_estoc"
+  ]
+}

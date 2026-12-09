@@ -1,0 +1,11 @@
+{
+  "parent": "magistuarmory:item/tartsche",
+  "overrides": [
+    {
+      "predicate": {
+        "blocking": 1
+      },
+      "model": "epicknightstfc:item/red_steel_tartsche_blocking"
+    }
+  ]
+}

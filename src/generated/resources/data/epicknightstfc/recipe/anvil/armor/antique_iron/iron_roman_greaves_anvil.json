@@ -1,0 +1,16 @@
+{
+  "type": "tfc:anvil",
+  "ingredient": {
+    "item": "tfc:metal/double_sheet/wrought_iron"
+  },
+  "result": {
+    "count": 1,
+    "id": "antiquelegacy:iron_roman_greaves"
+  },
+  "tier": 3,
+  "rules": [
+    "bend_last",
+    "draw_not_last",
+    "bend_any"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "type": "tfc:anvil",
+  "ingredient": {
+    "item": "tfc:metal/ingot/wrought_iron"
+  },
+  "result": {
+    "count": 1,
+    "id": "epicknightstfc:iron_antique_dagger_blade"
+  },
+  "tier": 3,
+  "rules": [
+    "punch_last",
+    "hit_not_last",
+    "draw_any"
+  ]
+}

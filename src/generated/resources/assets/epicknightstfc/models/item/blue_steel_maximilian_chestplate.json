@@ -1,0 +1,6 @@
+{
+  "parent": "item/generated",
+  "textures": {
+    "layer0": "epicknightstfc:item/blue_steel_maximilian_chestplate"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "type": "tfc:anvil",
+  "ingredient": {
+    "item": "tfc:metal/mace_head/wrought_iron"
+  },
+  "result": {
+    "count": 1,
+    "id": "epicknightstfc:iron_morningstar_head"
+  },
+  "tier": 3,
+  "rules": [
+    "punch_last",
+    "upset_second_last",
+    "hit_any"
+  ],
+  "apply_bonus": true
+}

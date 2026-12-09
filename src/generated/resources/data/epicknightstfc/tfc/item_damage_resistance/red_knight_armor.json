@@ -1,0 +1,79 @@
+{
+  "ingredient": [
+    {
+      "item": "epicknightstfc:red_steel_knight_boots"
+    },
+    {
+      "item": "epicknightstfc:red_steel_knight_leggings"
+    },
+    {
+      "item": "epicknightstfc:red_steel_knight_chestplate"
+    },
+    {
+      "item": "epicknightstfc:red_steel_armet"
+    },
+    {
+      "item": "epicknightstfc:gold_red_steel_knight_boots"
+    },
+    {
+      "item": "epicknightstfc:gold_red_steel_knight_leggings"
+    },
+    {
+      "item": "epicknightstfc:gold_red_steel_knight_chestplate"
+    },
+    {
+      "item": "epicknightstfc:gold_red_steel_armet"
+    },
+    {
+      "item": "epicknightstfc:silver_red_steel_knight_boots"
+    },
+    {
+      "item": "epicknightstfc:silver_red_steel_knight_leggings"
+    },
+    {
+      "item": "epicknightstfc:silver_red_steel_knight_chestplate"
+    },
+    {
+      "item": "epicknightstfc:silver_red_steel_armet"
+    },
+    {
+      "item": "epicknightstfc:sterling_silver_red_steel_knight_boots"
+    },
+    {
+      "item": "epicknightstfc:sterling_silver_red_steel_knight_leggings"
+    },
+    {
+      "item": "epicknightstfc:sterling_silver_red_steel_knight_chestplate"
+    },
+    {
+      "item": "epicknightstfc:sterling_silver_red_steel_armet"
+    },
+    {
+      "item": "epicknightstfc:brass_red_steel_knight_boots"
+    },
+    {
+      "item": "epicknightstfc:brass_red_steel_knight_leggings"
+    },
+    {
+      "item": "epicknightstfc:brass_red_steel_knight_chestplate"
+    },
+    {
+      "item": "epicknightstfc:brass_red_steel_armet"
+    },
+    {
+      "item": "epicknightstfc:rose_gold_red_steel_knight_boots"
+    },
+    {
+      "item": "epicknightstfc:rose_gold_red_steel_knight_leggings"
+    },
+    {
+      "item": "epicknightstfc:rose_gold_red_steel_knight_chestplate"
+    },
+    {
+      "item": "epicknightstfc:rose_gold_red_steel_armet"
+    }
+  ],
+  "piercing": 16.0,
+  "slashing": 13.0,
+  "crushing": 13.0
+}

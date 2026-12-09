@@ -1,0 +1,82 @@
+{
+  "ingredient": [
+    {
+      "item": "magistuarmoryaddon:dark_gothic_boots"
+    },
+    {
+      "item": "magistuarmoryaddon:dark_gothic_chestplate"
+    },
+    {
+      "item": "magistuarmoryaddon:dark_gothic_helmet"
+    },
+    {
+      "item": "magistuarmoryaddon:dark_gothic_leggings"
+    },
+    {
+      "item": "magistuarmoryaddon:dark_late_sallet"
+    },
+    {
+      "item": "magistuarmoryaddon:darkblued_gothic_boots"
+    },
+    {
+      "item": "magistuarmoryaddon:darkblued_gothic_chestplate"
+    },
+    {
+      "item": "magistuarmoryaddon:darkblued_gothic_leggings"
+    },
+    {
+      "item": "magistuarmoryaddon:darkblued_sallet"
+    },
+    {
+      "item": "magistuarmoryaddon:fully_gilded_gothic_boots"
+    },
+    {
+      "item": "magistuarmoryaddon:fully_gilded_gothic_chestplate"
+    },
+    {
+      "item": "magistuarmoryaddon:fully_gilded_gothic_leggings"
+    },
+    {
+      "item": "magistuarmoryaddon:fully_gilded_sallet"
+    },
+    {
+      "item": "magistuarmoryaddon:gilded_dark_gothic_boots"
+    },
+    {
+      "item": "magistuarmoryaddon:gilded_dark_gothic_chestplate"
+    },
+    {
+      "item": "magistuarmoryaddon:gilded_dark_sallet"
+    },
+    {
+      "item": "magistuarmoryaddon:gilded_gothic_boots"
+    },
+    {
+      "item": "magistuarmoryaddon:gilded_gothic_chestplate"
+    },
+    {
+      "item": "magistuarmoryaddon:gilded_sallet"
+    },
+    {
+      "item": "magistuarmoryaddon:late_sallet"
+    },
+    {
+      "item": "magistuarmoryaddon:opened_sallet"
+    },
+    {
+      "item": "magistuarmoryaddon:patrician_tuher_helmet"
+    },
+    {
+      "item": "magistuarmoryaddon:sallet_without_neck_protection"
+    },
+    {
+      "item": "magistuarmoryaddon:sallet_without_visor"
+    },
+    {
+      "item": "magistuarmoryaddon:two_eye_slits_sallet"
+    }
+  ],
+  "piercing": 6.5,
+  "slashing": 9.5,
+  "crushing": 8.5
+}

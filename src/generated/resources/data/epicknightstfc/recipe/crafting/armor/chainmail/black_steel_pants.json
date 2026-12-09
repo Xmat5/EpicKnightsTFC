@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "SSS",
+    "   ",
+    "   "
+  ],
+  "key": {
+    "S": {
+      "item": "epicknightstfc:black_steel_chainmail"
+    }
+  },
+  "result": {
+    "count": 1,
+    "id": "epicknightstfc:black_steel_chainmail_pants"
+  }
+}

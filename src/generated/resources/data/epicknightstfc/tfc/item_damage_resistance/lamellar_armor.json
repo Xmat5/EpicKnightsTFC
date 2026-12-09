@@ -1,0 +1,16 @@
+{
+  "ingredient": [
+    {
+      "item": "magistuarmory:face_helmet"
+    },
+    {
+      "item": "magistuarmory:lamellar_chestplate"
+    },
+    {
+      "item": "magistuarmory:lamellar_boots"
+    }
+  ],
+  "piercing": 2.0,
+  "slashing": 8.0,
+  "crushing": 8.0
+}

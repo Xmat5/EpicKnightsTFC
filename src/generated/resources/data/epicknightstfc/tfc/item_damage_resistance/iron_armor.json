@@ -1,0 +1,133 @@
+{
+  "ingredient": [
+    {
+      "item": "antiquelegacy:bronzed_gallea"
+    },
+    {
+      "item": "antiquelegacy:gallea"
+    },
+    {
+      "item": "antiquelegacy:hamata"
+    },
+    {
+      "item": "antiquelegacy:hamata_optio"
+    },
+    {
+      "item": "antiquelegacy:gilded_gallea"
+    },
+    {
+      "item": "antiquelegacy:golden_ridge_helmet"
+    },
+    {
+      "item": "antiquelegacy:heddernheim_helmet"
+    },
+    {
+      "item": "antiquelegacy:iron_ridge_helmet"
+    },
+    {
+      "item": "antiquelegacy:iron_intercisa"
+    },
+    {
+      "item": "antiquelegacy:iron_melos"
+    },
+    {
+      "item": "antiquelegacy:iron_pilos"
+    },
+    {
+      "item": "antiquelegacy:iron_niederbieber_helmet"
+    },
+    {
+      "item": "antiquelegacy:iron_squamata"
+    },
+    {
+      "item": "antiquelegacy:late_hamata"
+    },
+    {
+      "item": "antiquelegacy:musculata"
+    },
+    {
+      "item": "antiquelegacy:officer_squamata"
+    },
+    {
+      "item": "antiquelegacy:segmentata"
+    },
+    {
+      "item": "antiquelegacy:iron_thorax"
+    },
+    {
+      "item": "antiquelegacy:iron_scythian_scale_helmet"
+    },
+    {
+      "item": "antiquelegacy:iron_roman_greaves"
+    },
+    {
+      "item": "antiquelegacy:agen_port_helmet"
+    },
+    {
+      "item": "antiquelegacy:sava_helmet"
+    },
+    {
+      "item": "antiquelegacy:iron_left_hand_manika_decoration"
+    },
+    {
+      "item": "antiquelegacy:iron_right_hand_manika_decoration"
+    },
+    {
+      "item": "epicknightstfc:bismuth_bronzed_gallea"
+    },
+    {
+      "item": "epicknightstfc:bismuth_bronze_hamata"
+    },
+    {
+      "item": "epicknightstfc:bismuth_bronze_hamata_optio"
+    },
+    {
+      "item": "epicknightstfc:bismuth_bronze_heddernheim_helmet"
+    },
+    {
+      "item": "epicknightstfc:bismuth_bronze_iron_niederbieber_helmet"
+    },
+    {
+      "item": "epicknightstfc:bismuth_bronze_musculata"
+    },
+    {
+      "item": "epicknightstfc:bismuth_bronze_segmentata"
+    },
+    {
+      "item": "epicknightstfc:bismuth_bronze_iron_thorax"
+    },
+    {
+      "item": "epicknightstfc:bismuth_bronze_sava_helmet"
+    },
+    {
+      "item": "epicknightstfc:black_bronzed_gallea"
+    },
+    {
+      "item": "epicknightstfc:black_bronze_hamata"
+    },
+    {
+      "item": "epicknightstfc:black_bronze_hamata_optio"
+    },
+    {
+      "item": "epicknightstfc:black_bronze_heddernheim_helmet"
+    },
+    {
+      "item": "epicknightstfc:black_bronze_iron_niederbieber_helmet"
+    },
+    {
+      "item": "epicknightstfc:black_bronze_musculata"
+    },
+    {
+      "item": "epicknightstfc:black_bronze_segmentata"
+    },
+    {
+      "item": "epicknightstfc:black_bronze_iron_thorax"
+    },
+    {
+      "item": "epicknightstfc:black_bronze_sava_helmet"
+    }
+  ],
+  "piercing": 5.0,
+  "slashing": 4.0,
+  "crushing": 5.0
+}

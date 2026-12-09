@@ -1,0 +1,15 @@
+{
+  "type": "tfc:welding",
+  "first_input": {
+    "item": "epicknightstfc:chainmail_torso"
+  },
+  "second_input": {
+    "item": "epicknightstfc:platemail_arms"
+  },
+  "tier": 4,
+  "result": {
+    "count": 1,
+    "id": "magistuarmory:platemail_chestplate"
+  },
+  "bonus": "copy_worst"
+}

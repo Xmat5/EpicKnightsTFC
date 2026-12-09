@@ -1,0 +1,15 @@
+{
+  "parent": "magistuarmory:item/iron_chivalrylance",
+  "textures": {
+    "0": "epicknightstfc:item/red_steel_chivalrylance",
+    "particle": "epicknightstfc:item/red_steel_chivalrylance"
+  },
+  "overrides": [
+    {
+      "predicate": {
+        "magistuarmory:raised": 1
+      },
+      "model": "epicknightstfc:item/red_steel_chivalrylance_raised"
+    }
+  ]
+}

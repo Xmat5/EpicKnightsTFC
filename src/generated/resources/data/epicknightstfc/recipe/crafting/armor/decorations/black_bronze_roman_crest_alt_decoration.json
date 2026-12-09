@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " b ",
+    "bbb",
+    "bab"
+  ],
+  "key": {
+    "a": {
+      "tag": "c:ingots/black_bronze"
+    },
+    "b": {
+      "item": "minecraft:string"
+    }
+  },
+  "result": {
+    "count": 1,
+    "id": "epicknightstfc:black_bronze_roman_crest_alt_decoration"
+  }
+}

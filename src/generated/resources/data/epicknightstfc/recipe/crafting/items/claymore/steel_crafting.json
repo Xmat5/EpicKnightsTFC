@@ -1,0 +1,28 @@
+{
+  "type": "tfc:advanced_shaped_crafting",
+  "pattern": [
+    " T",
+    "P "
+  ],
+  "key": {
+    "T": {
+      "item": "epicknightstfc:steel_claymore_blade"
+    },
+    "P": {
+      "item": "magistuarmory:hilt"
+    }
+  },
+  "result": {
+    "modifiers": [
+      {
+        "type": "tfc:copy_forging_bonus"
+      }
+    ],
+    "stack": {
+      "count": 1,
+      "id": "magistuarmory:steel_claymore"
+    }
+  },
+  "input_row": 0,
+  "input_column": 1
+}

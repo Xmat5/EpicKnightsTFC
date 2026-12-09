@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:smithing_transform",
+  "template": {
+    "item": "epicknightstfc:sterling_silver_gilding_template"
+  },
+  "base": {
+    "item": "epicknightstfc:blue_steel_armet"
+  },
+  "addition": {
+    "tag": "c:ingots/sterling_silver"
+  },
+  "result": {
+    "count": 1,
+    "id": "epicknightstfc:sterling_silver_blue_steel_armet"
+  }
+}

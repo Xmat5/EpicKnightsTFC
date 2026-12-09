@@ -1,0 +1,14 @@
+{
+  "replace": false,
+  "values": [
+    "epicknightstfc:copper_shield_brace",
+    "epicknightstfc:bronze_shield_brace",
+    "epicknightstfc:iron_shield_brace",
+    "epicknightstfc:steel_shield_brace",
+    "epicknightstfc:bismuth_bronze_shield_brace",
+    "epicknightstfc:black_bronze_shield_brace",
+    "epicknightstfc:black_steel_shield_brace",
+    "epicknightstfc:blue_steel_shield_brace",
+    "epicknightstfc:red_steel_shield_brace"
+  ]
+}

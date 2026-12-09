@@ -1,0 +1,16 @@
+{
+  "type": "tfc:anvil",
+  "ingredient": {
+    "item": "tfc:metal/ingot/black_bronze"
+  },
+  "result": {
+    "count": 1,
+    "id": "epicknightstfc:black_bronze_antique_hilt"
+  },
+  "tier": 2,
+  "rules": [
+    "punch_last",
+    "draw_not_last",
+    "hit_any"
+  ]
+}

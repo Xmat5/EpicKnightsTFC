@@ -1,0 +1,6 @@
+{
+  "parent": "magistuarmory:item/iron_stylet",
+  "textures": {
+    "layer0": "epicknightstfc:item/red_steel_stylet"
+  }
+}

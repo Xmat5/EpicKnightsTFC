@@ -1,0 +1,28 @@
+{
+  "type": "tfc:advanced_shaped_crafting",
+  "pattern": [
+    " A",
+    "S "
+  ],
+  "key": {
+    "S": {
+      "item": "magistuarmory:pole"
+    },
+    "A": {
+      "item": "tfc:metal/javelin_head/black_bronze"
+    }
+  },
+  "result": {
+    "modifiers": [
+      {
+        "type": "tfc:copy_forging_bonus"
+      }
+    ],
+    "stack": {
+      "count": 1,
+      "id": "epicknightstfc:black_bronze_triarii_spear"
+    }
+  },
+  "input_row": 0,
+  "input_column": 1
+}

@@ -1,0 +1,537 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "epicknightstfc:bismuth_bronze_apulo_corinthian_helmet",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:bismuth_bronze_attic_helmet",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:bismuth_bronze_beotian_helmet",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:bismuth_bronze_celtic_montefortino_helmet",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:bismuth_bronze_chalcidian_helmet",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:bismuth_bronze_coolus",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:bismuth_bronze_corinthian_helmet",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:bismuth_bronze_crown_decoration",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:bismuth_bronze_heddernheim_helmet",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:bismuth_bronze_illirian_helmet",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:bismuth_bronze_intercisa",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:bismuth_bronze_iron_niederbieber_helmet",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:bismuth_bronze_kuban_helmet",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:bismuth_bronze_la_gorge_meillet",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:bismuth_bronze_laurel_wreath_decoration",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:bismuth_bronze_melos",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:bismuth_bronze_minicrown_decoration",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:bismuth_bronze_montefortino_helmet",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:bismuth_bronze_murmillo_helmet",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:bismuth_bronze_niederbieber_helmet",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:bismuth_bronze_open_attic_helmet",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:bismuth_bronze_phrygian_helmet",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:bismuth_bronze_pilos",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:bismuth_bronze_pilos_closet",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:bismuth_bronze_provocator_helmet",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:bismuth_bronze_ridge_helmet",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:bismuth_bronze_roman_parade_helmet",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:bismuth_bronze_sava_helmet",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:bismuth_bronze_scythian_attic_helmet",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:bismuth_bronze_scythian_scale_helmet",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:bismuth_bronze_secutor_helmet",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:bismuth_bronze_thracian_helmet",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:bismuth_bronze_waterloo_helmet",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:bismuth_bronzed_gallea",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:black_bronze_apulo_corinthian_helmet",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:black_bronze_attic_helmet",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:black_bronze_beotian_helmet",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:black_bronze_celtic_montefortino_helmet",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:black_bronze_chalcidian_helmet",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:black_bronze_coolus",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:black_bronze_corinthian_helmet",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:black_bronze_crown_decoration",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:black_bronze_heddernheim_helmet",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:black_bronze_illirian_helmet",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:black_bronze_intercisa",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:black_bronze_iron_niederbieber_helmet",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:black_bronze_kuban_helmet",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:black_bronze_la_gorge_meillet",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:black_bronze_laurel_wreath_decoration",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:black_bronze_melos",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:black_bronze_minicrown_decoration",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:black_bronze_montefortino_helmet",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:black_bronze_murmillo_helmet",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:black_bronze_niederbieber_helmet",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:black_bronze_open_attic_helmet",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:black_bronze_phrygian_helmet",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:black_bronze_pilos",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:black_bronze_pilos_closet",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:black_bronze_provocator_helmet",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:black_bronze_ridge_helmet",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:black_bronze_roman_parade_helmet",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:black_bronze_sava_helmet",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:black_bronze_scythian_attic_helmet",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:black_bronze_scythian_scale_helmet",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:black_bronze_secutor_helmet",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:black_bronze_thracian_helmet",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:black_bronze_waterloo_helmet",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:black_bronzed_gallea",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:black_steel_armet",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:black_steel_crown_decoration",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:black_steel_grand_bascinet",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:black_steel_halfarmor_helmet",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:black_steel_kettlehat",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:black_steel_laurel_wreath_decoration",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:black_steel_maximilian_helmet",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:black_steel_minicrown_decoration",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:black_steel_sallet",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:black_steel_stechhelm",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:blue_steel_armet",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:blue_steel_crown_decoration",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:blue_steel_grand_bascinet",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:blue_steel_halfarmor_helmet",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:blue_steel_laurel_wreath_decoration",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:blue_steel_maximilian_helmet",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:blue_steel_minicrown_decoration",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:blue_steel_sallet",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:blue_steel_stechhelm",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:brass_black_steel_armet",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:brass_blue_steel_armet",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:brass_crown_decoration",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:brass_laurel_wreath_decoration",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:brass_minicrown_decoration",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:brass_red_steel_armet",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:brass_steel_ceremonialarmet",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:bronze_crown_decoration",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:bronze_laurel_wreath_decoration",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:bronze_minicrown_decoration",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:copper_crown_decoration",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:copper_laurel_wreath_decoration",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:copper_minicrown_decoration",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:gold_black_steel_armet",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:gold_blue_steel_armet",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:gold_red_steel_armet",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:red_steel_armet",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:red_steel_crown_decoration",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:red_steel_grand_bascinet",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:red_steel_halfarmor_helmet",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:red_steel_laurel_wreath_decoration",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:red_steel_maximilian_helmet",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:red_steel_minicrown_decoration",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:red_steel_sallet",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:red_steel_stechhelm",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:rose_gold_black_steel_armet",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:rose_gold_blue_steel_armet",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:rose_gold_crown_decoration",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:rose_gold_laurel_wreath_decoration",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:rose_gold_minicrown_decoration",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:rose_gold_red_steel_armet",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:rose_gold_steel_ceremonialarmet",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:silver_black_steel_armet",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:silver_blue_steel_armet",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:silver_crown_decoration",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:silver_laurel_wreath_decoration",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:silver_minicrown_decoration",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:silver_red_steel_armet",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:silver_steel_ceremonialarmet",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:sterling_silver_black_steel_armet",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:sterling_silver_blue_steel_armet",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:sterling_silver_crown_decoration",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:sterling_silver_laurel_wreath_decoration",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:sterling_silver_minicrown_decoration",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:sterling_silver_red_steel_armet",
+      "required": false
+    },
+    {
+      "id": "epicknightstfc:sterling_silver_steel_ceremonialarmet",
+      "required": false
+    }
+  ]
+}

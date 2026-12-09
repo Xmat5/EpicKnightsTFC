@@ -1,0 +1,17 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "magistuarmoryaddon"
+    }
+  ],
+  "type": "tfc:heating",
+  "ingredient": {
+    "item": "epicknightstfc:early_cabasset_brim"
+  },
+  "result_fluid": {
+    "amount": 0,
+    "id": "tfc:metal/steel"
+  },
+  "temperature": 1540.0
+}

@@ -1,0 +1,28 @@
+{
+  "type": "tfc:advanced_shaped_crafting",
+  "pattern": [
+    "A",
+    "P"
+  ],
+  "key": {
+    "P": {
+      "item": "magistuarmory:pole"
+    },
+    "A": {
+      "item": "epicknightstfc:bismuth_bronze_retiarius_head"
+    }
+  },
+  "result": {
+    "modifiers": [
+      {
+        "type": "tfc:copy_forging_bonus"
+      }
+    ],
+    "stack": {
+      "count": 1,
+      "id": "epicknightstfc:bismuth_bronze_retiarius"
+    }
+  },
+  "input_row": 0,
+  "input_column": 0
+}

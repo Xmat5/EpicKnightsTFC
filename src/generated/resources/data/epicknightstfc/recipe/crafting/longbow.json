@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "rrs",
+    "h s",
+    "rrs"
+  ],
+  "key": {
+    "s": {
+      "tag": "c:strings"
+    },
+    "r": {
+      "tag": "c:rods/wooden"
+    },
+    "h": {
+      "item": "magistuarmory:hilt"
+    }
+  },
+  "result": {
+    "count": 1,
+    "id": "magistuarmory:longbow"
+  }
+}

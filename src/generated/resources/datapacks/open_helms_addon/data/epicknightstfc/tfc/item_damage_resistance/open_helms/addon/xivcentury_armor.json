@@ -1,0 +1,19 @@
+{
+  "ingredient": [
+    {
+      "item": "epicknights_open_helms:open_bicoque_helmet"
+    },
+    {
+      "item": "epicknights_open_helms:open_german_bascinet_helmet"
+    },
+    {
+      "item": "epicknights_open_helms:open_klappvisor_helmet"
+    },
+    {
+      "item": "epicknights_open_helms:open_latebascinet_helmet"
+    }
+  ],
+  "piercing": 6.5,
+  "slashing": 9.5,
+  "crushing": 8.5
+}

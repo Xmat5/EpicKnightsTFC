@@ -1,0 +1,15 @@
+{
+  "type": "tfc:welding",
+  "first_input": {
+    "item": "tfc:metal/sword_blade/copper"
+  },
+  "second_input": {
+    "item": "tfc:metal/sword_blade/copper"
+  },
+  "tier": 1,
+  "result": {
+    "count": 1,
+    "id": "epicknightstfc:copper_zweihander_blade"
+  },
+  "bonus": "copy_best"
+}

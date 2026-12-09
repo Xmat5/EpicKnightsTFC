@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "tfc:wool_cloth"
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "magistuarmory:woolen_fabric"
+  }
+}

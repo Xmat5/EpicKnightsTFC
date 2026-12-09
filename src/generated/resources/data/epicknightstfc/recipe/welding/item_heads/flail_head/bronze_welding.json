@@ -1,0 +1,15 @@
+{
+  "type": "tfc:welding",
+  "first_input": {
+    "item": "epicknightstfc:bronze_morningstar_head"
+  },
+  "second_input": {
+    "item": "tfc:metal/chain/bronze"
+  },
+  "tier": 2,
+  "result": {
+    "count": 1,
+    "id": "epicknightstfc:bronze_flail_head"
+  },
+  "bonus": "copy_best"
+}

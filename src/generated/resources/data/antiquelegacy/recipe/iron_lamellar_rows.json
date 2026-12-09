@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "ppp",
+    "sss",
+    "ppp"
+  ],
+  "key": {
+    "p": {
+      "tag": "magistuarmory:small_plates/iron"
+    },
+    "s": {
+      "tag": "magistuarmory:leather_strips"
+    }
+  },
+  "result": {
+    "count": 1,
+    "id": "antiquelegacy:iron_lamellar_rows"
+  }
+}

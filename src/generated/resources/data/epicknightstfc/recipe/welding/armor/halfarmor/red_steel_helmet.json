@@ -1,0 +1,15 @@
+{
+  "type": "tfc:welding",
+  "first_input": {
+    "item": "epicknightstfc:red_steel_halfarmor_helmet_unfinished"
+  },
+  "second_input": {
+    "item": "tfc:metal/sheet/red_steel"
+  },
+  "tier": 6,
+  "result": {
+    "count": 1,
+    "id": "epicknightstfc:red_steel_halfarmor_helmet"
+  },
+  "bonus": "copy_worst"
+}

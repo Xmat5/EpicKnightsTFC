@@ -1,0 +1,17 @@
+{
+  "type": "tfc:anvil",
+  "ingredient": {
+    "item": "tfc:metal/double_ingot/bismuth_bronze"
+  },
+  "result": {
+    "count": 1,
+    "id": "epicknightstfc:bismuth_bronze_lucerne_hammer_head"
+  },
+  "tier": 2,
+  "rules": [
+    "punch_last",
+    "shrink_not_last",
+    "draw_any"
+  ],
+  "apply_bonus": true
+}

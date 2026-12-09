@@ -1,0 +1,7 @@
+{
+  "parent": "item/generated",
+  "textures": {
+    "layer0": "epicknightstfc:item/bismuth_bronze_roman_crest_alt_decoration",
+    "layer1": "epicknightstfc:item/bismuth_bronze_roman_crest_alt_decoration_overlay"
+  }
+}

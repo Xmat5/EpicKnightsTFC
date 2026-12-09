@@ -1,0 +1,15 @@
+{
+  "type": "tfc:welding",
+  "first_input": {
+    "item": "tfc:metal/mace_head/steel"
+  },
+  "second_input": {
+    "item": "tfc:metal/ingot/steel"
+  },
+  "tier": 4,
+  "result": {
+    "count": 1,
+    "id": "epicknightstfc:steel_heavy_mace_head"
+  },
+  "bonus": "copy_best"
+}

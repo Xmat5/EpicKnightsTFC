@@ -1,0 +1,20 @@
+{
+  "replace": false,
+  "values": [
+    "magistuarmory:copper_bastardsword",
+    "magistuarmory:bronze_bastardsword",
+    "magistuarmory:iron_bastardsword",
+    "magistuarmory:steel_bastardsword",
+    "magistuarmory:netherite_bastardsword",
+    "magistuarmory:wood_bastardsword",
+    "magistuarmory:stone_bastardsword",
+    "magistuarmory:gold_bastardsword",
+    "magistuarmory:diamond_bastardsword",
+    "magistuarmory:silver_bastardsword",
+    "epicknightstfc:bismuth_bronze_bastard_sword",
+    "epicknightstfc:black_bronze_bastard_sword",
+    "epicknightstfc:black_steel_bastard_sword",
+    "epicknightstfc:blue_steel_bastard_sword",
+    "epicknightstfc:red_steel_bastard_sword"
+  ]
+}

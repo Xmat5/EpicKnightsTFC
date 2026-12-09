@@ -1,0 +1,14 @@
+{
+  "parent": "magistuarmory:item/iron_lochaberaxe",
+  "textures": {
+    "layer0": "epicknightstfc:item/red_steel_lochaberaxe"
+  },
+  "overrides": [
+    {
+      "predicate": {
+        "blocking": 1
+      },
+      "model": "epicknightstfc:item/red_steel_lochaberaxe_blocking"
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "ingredient": [
+    {
+      "item": "epicknights_open_helms:open_bellows_maximilian_helmet"
+    },
+    {
+      "item": "epicknights_open_helms:open_dark_maximilian_helmet"
+    },
+    {
+      "item": "epicknights_open_helms:open_blued_maximilian_helmet"
+    },
+    {
+      "item": "epicknights_open_helms:open_devilish_grotesque_maximilian_helmet"
+    },
+    {
+      "item": "epicknights_open_helms:exquisite_maximilian_helmet_helmet"
+    },
+    {
+      "item": "epicknights_open_helms:facial_grotesque_maximillian_helmet"
+    },
+    {
+      "item": "epicknights_open_helms:open_fox_grotesque_maximilian_helmet"
+    },
+    {
+      "item": "epicknights_open_helms:open_fully_glided_maximilian_helmet"
+    },
+    {
+      "item": "epicknights_open_helms:gilded_exquiste_maximilian_helmet"
+    },
+    {
+      "item": "epicknights_open_helms:open_glided_fox_grotesque_maximilian_helmet"
+    },
+    {
+      "item": "epicknights_open_helms:open_glided_maximilian_helmet"
+    },
+    {
+      "item": "epicknights_open_helms:open_burgonet_maximilian_helmet"
+    },
+    {
+      "item": "epicknights_open_helms:open_silvered_dark_bellows_maximilian_helmet"
+    },
+    {
+      "item": "epicknights_open_helms:open_silvered_maximilian_helmet"
+    }
+  ],
+  "piercing": 8.5,
+  "slashing": 11.5,
+  "crushing": 10.5
+}

@@ -1,0 +1,49 @@
+{
+  "ingredient": [
+    {
+      "item": "magistuarmoryaddon:dark_heavy_brigandine_boots"
+    },
+    {
+      "item": "magistuarmoryaddon:dark_heavy_brigandine_chestplate"
+    },
+    {
+      "item": "magistuarmoryaddon:dark_heavy_brigandine_leggings"
+    },
+    {
+      "item": "magistuarmoryaddon:gilded_heavy_brigandine_boots"
+    },
+    {
+      "item": "magistuarmoryaddon:gilded_heavy_brigandine_chestplate"
+    },
+    {
+      "item": "magistuarmoryaddon:gilded_heavy_brigandine_leggings"
+    },
+    {
+      "item": "magistuarmoryaddon:heavy_brigandine_boots"
+    },
+    {
+      "item": "magistuarmoryaddon:heavy_brigandine_chestplate"
+    },
+    {
+      "item": "magistuarmoryaddon:heavy_brigandine_leggings"
+    },
+    {
+      "item": "magistuarmoryaddon:saracen_helmet"
+    },
+    {
+      "item": "magistuarmoryaddon:splint_boots"
+    },
+    {
+      "item": "magistuarmoryaddon:splint_chestplate"
+    },
+    {
+      "item": "magistuarmoryaddon:splint_leggings"
+    },
+    {
+      "item": "magistuarmoryaddon:tablet_helmet"
+    }
+  ],
+  "piercing": 2.0,
+  "slashing": 8.0,
+  "crushing": 8.0
+}

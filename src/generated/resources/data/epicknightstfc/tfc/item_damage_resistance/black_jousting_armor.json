@@ -1,0 +1,19 @@
+{
+  "ingredient": [
+    {
+      "item": "epicknightstfc:black_steel_jousting_boots"
+    },
+    {
+      "item": "epicknightstfc:black_steel_jousting_leggings"
+    },
+    {
+      "item": "epicknightstfc:black_steel_jousting_chestplate"
+    },
+    {
+      "item": "epicknightstfc:black_steel_stechhelm"
+    }
+  ],
+  "piercing": 18.0,
+  "slashing": 10.0,
+  "crushing": 12.0
+}

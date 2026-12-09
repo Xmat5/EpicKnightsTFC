@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " i ",
+    " t ",
+    "   "
+  ],
+  "key": {
+    "i": {
+      "tag": "c:ingots/tin"
+    },
+    "t": {
+      "item": "epicknightstfc:tin_gilding_template"
+    }
+  },
+  "result": {
+    "count": 2,
+    "id": "epicknightstfc:tin_gilding_template"
+  }
+}

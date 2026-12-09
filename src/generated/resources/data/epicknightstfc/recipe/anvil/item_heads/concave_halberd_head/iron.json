@@ -1,0 +1,17 @@
+{
+  "type": "tfc:anvil",
+  "ingredient": {
+    "item": "tfc:metal/double_ingot/wrought_iron"
+  },
+  "result": {
+    "count": 1,
+    "id": "epicknightstfc:iron_concave_halberd_head"
+  },
+  "tier": 3,
+  "rules": [
+    "punch_last",
+    "draw_not_last",
+    "bend_any"
+  ],
+  "apply_bonus": true
+}

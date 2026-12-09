@@ -1,0 +1,21 @@
+{
+  "replace": false,
+  "values": [
+    "magistuarmory:copper_shortsword",
+    "magistuarmory:bronze_shortsword",
+    "magistuarmory:iron_shortsword",
+    "magistuarmory:steel_shortsword",
+    "magistuarmory:netherite_shortsword",
+    "magistuarmory:wood_shortsword",
+    "magistuarmory:stone_shortsword",
+    "magistuarmory:gold_shortsword",
+    "magistuarmory:diamond_shortsword",
+    "magistuarmory:silver_shortsword",
+    "epicknightstfc:bismuth_bronze_short_sword",
+    "epicknightstfc:black_bronze_short_sword",
+    "epicknightstfc:black_steel_short_sword",
+    "epicknightstfc:blue_steel_short_sword",
+    "epicknightstfc:red_steel_short_sword",
+    "magistuarmory:messer_sword"
+  ]
+}

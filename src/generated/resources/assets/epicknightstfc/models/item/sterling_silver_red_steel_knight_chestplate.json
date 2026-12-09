@@ -1,0 +1,6 @@
+{
+  "parent": "item/generated",
+  "textures": {
+    "layer0": "epicknightstfc:item/sterling_silver_redsteel_knight_chestplate"
+  }
+}

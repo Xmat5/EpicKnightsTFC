@@ -1,0 +1,17 @@
+{
+  "type": "tfc:anvil",
+  "ingredient": {
+    "item": "tfc:metal/double_ingot/wrought_iron"
+  },
+  "result": {
+    "count": 1,
+    "id": "epicknightstfc:iron_lucerne_hammer_head"
+  },
+  "tier": 3,
+  "rules": [
+    "punch_last",
+    "shrink_not_last",
+    "draw_any"
+  ],
+  "apply_bonus": true
+}

@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "b b",
+    "a a",
+    "   "
+  ],
+  "key": {
+    "a": {
+      "tag": "c:nuggets/black_bronze"
+    },
+    "b": {
+      "item": "minecraft:feather"
+    }
+  },
+  "result": {
+    "count": 1,
+    "id": "epicknightstfc:black_bronze_roman_two_feathers_decoration"
+  }
+}

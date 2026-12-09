@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:smithing_transform",
+  "template": {
+    "item": "epicknightstfc:sterling_silver_gilding_template"
+  },
+  "base": {
+    "item": "magistuarmory:knight_chestplate"
+  },
+  "addition": {
+    "tag": "c:ingots/sterling_silver"
+  },
+  "result": {
+    "count": 1,
+    "id": "epicknightstfc:sterling_silver_steel_ceremonial_chestplate"
+  }
+}

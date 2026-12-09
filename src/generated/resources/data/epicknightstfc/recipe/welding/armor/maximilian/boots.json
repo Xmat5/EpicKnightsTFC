@@ -1,0 +1,15 @@
+{
+  "type": "tfc:welding",
+  "first_input": {
+    "item": "magistuarmory:knight_boots"
+  },
+  "second_input": {
+    "item": "tfc:metal/rod/steel"
+  },
+  "tier": 4,
+  "result": {
+    "count": 1,
+    "id": "magistuarmory:maximilian_boots"
+  },
+  "bonus": "copy_worst"
+}

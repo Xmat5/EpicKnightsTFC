@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " b ",
+    " a ",
+    "   "
+  ],
+  "key": {
+    "a": {
+      "item": "antiquelegacy:celtic_tunic"
+    },
+    "b": {
+      "item": "minecraft:string"
+    }
+  },
+  "result": {
+    "count": 1,
+    "id": "antiquelegacy:celtic_tunic_underarmor_decoration"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "parent": "magistuarmory:item/iron_lochaberaxe",
+  "textures": {
+    "layer0": "epicknightstfc:item/bismuth_bronze_lochaberaxe"
+  },
+  "overrides": [
+    {
+      "predicate": {
+        "blocking": 1
+      },
+      "model": "epicknightstfc:item/bismuth_bronze_lochaberaxe_blocking"
+    }
+  ]
+}

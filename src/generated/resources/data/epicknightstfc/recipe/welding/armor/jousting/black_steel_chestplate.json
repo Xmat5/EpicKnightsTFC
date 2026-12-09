@@ -1,0 +1,15 @@
+{
+  "type": "tfc:welding",
+  "first_input": {
+    "item": "epicknightstfc:black_steel_halfarmor_chestplate"
+  },
+  "second_input": {
+    "item": "epicknightstfc:black_steel_jousting_arms"
+  },
+  "tier": 5,
+  "result": {
+    "count": 1,
+    "id": "epicknightstfc:black_steel_jousting_chestplate"
+  },
+  "bonus": "copy_worst"
+}

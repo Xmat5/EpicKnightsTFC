@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "b b",
+    "cac",
+    "cac"
+  ],
+  "key": {
+    "a": {
+      "tag": "c:plates/bronze"
+    },
+    "b": {
+      "tag": "magistuarmory:woolen_fabrics"
+    },
+    "c": {
+      "tag": "magistuarmory:chainmails/iron"
+    }
+  },
+  "result": {
+    "count": 1,
+    "id": "antiquelegacy:hamata_optio"
+  }
+}

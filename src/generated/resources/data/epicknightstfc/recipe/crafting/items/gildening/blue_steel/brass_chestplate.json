@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:smithing_transform",
+  "template": {
+    "item": "epicknightstfc:brass_gilding_template"
+  },
+  "base": {
+    "item": "epicknightstfc:blue_steel_knight_chestplate"
+  },
+  "addition": {
+    "tag": "c:ingots/brass"
+  },
+  "result": {
+    "count": 1,
+    "id": "epicknightstfc:brass_blue_steel_knight_chestplate"
+  }
+}

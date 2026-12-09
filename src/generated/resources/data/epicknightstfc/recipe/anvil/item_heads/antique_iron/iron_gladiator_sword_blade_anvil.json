@@ -1,0 +1,16 @@
+{
+  "type": "tfc:anvil",
+  "ingredient": {
+    "item": "tfc:metal/double_ingot/wrought_iron"
+  },
+  "result": {
+    "count": 1,
+    "id": "epicknightstfc:iron_gladiator_sword_blade"
+  },
+  "tier": 3,
+  "rules": [
+    "bend_last",
+    "upset_not_last",
+    "hit_any"
+  ]
+}

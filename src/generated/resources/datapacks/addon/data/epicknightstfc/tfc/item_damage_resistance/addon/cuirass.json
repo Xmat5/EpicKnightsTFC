@@ -1,0 +1,43 @@
+{
+  "ingredient": [
+    {
+      "item": "magistuarmoryaddon:closed_burgonet"
+    },
+    {
+      "item": "magistuarmoryaddon:dark_gilded_parade_burgonet"
+    },
+    {
+      "item": "magistuarmoryaddon:dark_heavy_cuirassier_boots"
+    },
+    {
+      "item": "magistuarmoryaddon:dark_heavy_cuirassier_chestplate"
+    },
+    {
+      "item": "magistuarmoryaddon:embosed_parade_burgonet"
+    },
+    {
+      "item": "magistuarmoryaddon:heavy_cuirassier_boots"
+    },
+    {
+      "item": "magistuarmoryaddon:heavy_cuirassier_chestplate"
+    },
+    {
+      "item": "magistuarmoryaddon:late_burgonet"
+    },
+    {
+      "item": "magistuarmoryaddon:light_burgonet"
+    },
+    {
+      "item": "magistuarmoryaddon:lobster_tailed_helmet"
+    },
+    {
+      "item": "magistuarmoryaddon:savoyard_helmet"
+    },
+    {
+      "item": "magistuarmoryaddon:sturmhaube"
+    }
+  ],
+  "piercing": 6.0,
+  "slashing": 3.5,
+  "crushing": 5.0
+}

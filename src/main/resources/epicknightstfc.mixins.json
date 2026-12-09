@@ -1,0 +1,14 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "dev.xmat5.epicknightstfc.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "ArmorTypeAccessor",
+    "ArmorTypeMixin",
+    "ModItemTierMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

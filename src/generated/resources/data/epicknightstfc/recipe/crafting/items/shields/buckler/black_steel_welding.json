@@ -1,0 +1,15 @@
+{
+  "type": "tfc:welding",
+  "first_input": {
+    "item": "tfc:metal/double_ingot/black_steel"
+  },
+  "second_input": {
+    "item": "epicknightstfc:black_steel_shield_brace"
+  },
+  "tier": 5,
+  "result": {
+    "count": 1,
+    "id": "epicknightstfc:black_steel_buckler"
+  },
+  "bonus": "copy_best"
+}

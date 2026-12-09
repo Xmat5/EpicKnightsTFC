@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:smithing_transform",
+  "template": {
+    "item": "epicknightstfc:bronze_gilding_template"
+  },
+  "base": {
+    "item": "antiquelegacy:gallea"
+  },
+  "addition": {
+    "tag": "c:ingots/bronze"
+  },
+  "result": {
+    "count": 1,
+    "id": "antiquelegacy:bronzed_gallea"
+  }
+}

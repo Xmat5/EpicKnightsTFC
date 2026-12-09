@@ -1,0 +1,16 @@
+{
+  "type": "tfc:anvil",
+  "ingredient": {
+    "item": "tfc:metal/double_sheet/red_steel"
+  },
+  "result": {
+    "count": 1,
+    "id": "epicknightstfc:red_steel_halfarmor_chestplate_unfinished"
+  },
+  "tier": 4,
+  "rules": [
+    "draw_last",
+    "upset_not_last",
+    "bend_any"
+  ]
+}

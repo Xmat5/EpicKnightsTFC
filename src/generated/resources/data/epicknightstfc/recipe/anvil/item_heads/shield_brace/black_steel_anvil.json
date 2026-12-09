@@ -1,0 +1,17 @@
+{
+  "type": "tfc:anvil",
+  "ingredient": {
+    "item": "tfc:metal/double_ingot/black_steel"
+  },
+  "result": {
+    "count": 1,
+    "id": "epicknightstfc:black_steel_shield_brace"
+  },
+  "tier": 5,
+  "rules": [
+    "upset_last",
+    "shrink_not_last",
+    "bend_any"
+  ],
+  "apply_bonus": true
+}

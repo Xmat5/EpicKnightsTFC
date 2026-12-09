@@ -1,0 +1,16 @@
+{
+  "type": "tfc:heating",
+  "ingredient": {
+    "item": "epicknightstfc:bismuth_bronze_segmentata_lower_part"
+  },
+  "result_fluid": {
+    "amount": 100,
+    "id": "tfc:metal/bismuth_bronze"
+  },
+  "result_item": {
+    "count": 1,
+    "id": "tfc:metal/sheet/wrought_iron"
+  },
+  "temperature": 985.0,
+  "use_durability": true
+}

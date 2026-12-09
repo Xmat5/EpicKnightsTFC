@@ -1,0 +1,19 @@
+{
+  "ingredient": [
+    {
+      "item": "magistuarmoryaddon:chained_gambeson_boots"
+    },
+    {
+      "item": "magistuarmoryaddon:puff_and_slash_boots"
+    },
+    {
+      "item": "magistuarmoryaddon:shoes"
+    },
+    {
+      "item": "magistuarmoryaddon:tunic_boots"
+    }
+  ],
+  "piercing": 1.0,
+  "slashing": 4.0,
+  "crushing": 0.0
+}

@@ -1,0 +1,7 @@
+{
+  "parent": "item/generated",
+  "textures": {
+    "layer0": "epicknightstfc:item/sterling_silver_crown_decoration",
+    "layer1": "epicknightstfc:item/sterling_silver_crown_decoration_overlay"
+  }
+}

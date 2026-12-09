@@ -1,0 +1,10 @@
+{
+  "replace": false,
+  "values": [
+    "epicknights_open_helms:open_armet_helmet",
+    "epicknights_open_helms:open_bascinet_helmet",
+    "epicknights_open_helms:open_ceremonial_armet_helmet",
+    "epicknights_open_helms:open_grand_bascinet_helmet",
+    "epicknights_open_helms:open_maximilian_helmet_helmet"
+  ]
+}

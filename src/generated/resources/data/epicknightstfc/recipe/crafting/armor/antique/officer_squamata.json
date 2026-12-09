@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "a a",
+    "cac",
+    "bbb"
+  ],
+  "key": {
+    "a": {
+      "item": "minecraft:leather"
+    },
+    "b": {
+      "tag": "magistuarmory:lamellar_rows/iron"
+    },
+    "c": {
+      "tag": "magistuarmory:lamellar_rows/bronze"
+    }
+  },
+  "result": {
+    "count": 1,
+    "id": "antiquelegacy:officer_squamata"
+  }
+}

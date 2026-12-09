@@ -1,0 +1,17 @@
+{
+  "type": "tfc:anvil",
+  "ingredient": {
+    "item": "tfc:metal/sword_blade/blue_steel"
+  },
+  "result": {
+    "count": 1,
+    "id": "epicknightstfc:blue_steel_short_sword_blade"
+  },
+  "tier": 6,
+  "rules": [
+    "punch_not_last",
+    "punch_last",
+    "shrink_any"
+  ],
+  "apply_bonus": true
+}

@@ -1,0 +1,11 @@
+{
+  "parent": "magistuarmory:item/kiteshield",
+  "overrides": [
+    {
+      "predicate": {
+        "blocking": 1
+      },
+      "model": "epicknightstfc:item/red_steel_kiteshield_blocking"
+    }
+  ]
+}

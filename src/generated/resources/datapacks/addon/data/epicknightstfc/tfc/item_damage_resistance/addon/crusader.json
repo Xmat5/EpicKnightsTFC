@@ -1,0 +1,52 @@
+{
+  "ingredient": [
+    {
+      "item": "magistuarmoryaddon:dark_crusader_boots"
+    },
+    {
+      "item": "magistuarmoryaddon:dark_crusader_chestplate"
+    },
+    {
+      "item": "magistuarmoryaddon:dark_crusader_helmet"
+    },
+    {
+      "item": "magistuarmoryaddon:dark_crusader_leggings"
+    },
+    {
+      "item": "magistuarmoryaddon:early_greathelm"
+    },
+    {
+      "item": "magistuarmoryaddon:gilded_greathelm"
+    },
+    {
+      "item": "magistuarmoryaddon:gilded_sugarloaf_helmet"
+    },
+    {
+      "item": "magistuarmoryaddon:late_greathelm"
+    },
+    {
+      "item": "magistuarmoryaddon:red_greathelm"
+    },
+    {
+      "item": "magistuarmoryaddon:sugarloaf_helmet"
+    },
+    {
+      "item": "magistuarmoryaddon:white_greathelm"
+    },
+    {
+      "item": "magistuarmoryaddon:xiii_century_knight_boots"
+    },
+    {
+      "item": "magistuarmoryaddon:xiii_century_knight_chestplate"
+    },
+    {
+      "item": "magistuarmoryaddon:xiii_century_knight_leggings"
+    },
+    {
+      "item": "magistuarmoryaddon:yellow_greathelm"
+    }
+  ],
+  "piercing": 10.0,
+  "slashing": 13.0,
+  "crushing": 5.0
+}

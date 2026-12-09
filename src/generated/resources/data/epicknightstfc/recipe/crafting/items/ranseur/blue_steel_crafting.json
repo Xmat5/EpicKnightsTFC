@@ -1,0 +1,28 @@
+{
+  "type": "tfc:advanced_shaped_crafting",
+  "pattern": [
+    " T",
+    "P "
+  ],
+  "key": {
+    "T": {
+      "item": "epicknightstfc:blue_steel_ranseur_head"
+    },
+    "P": {
+      "item": "magistuarmory:pole"
+    }
+  },
+  "result": {
+    "modifiers": [
+      {
+        "type": "tfc:copy_forging_bonus"
+      }
+    ],
+    "stack": {
+      "count": 1,
+      "id": "epicknightstfc:blue_steel_ranseur"
+    }
+  },
+  "input_row": 0,
+  "input_column": 1
+}

@@ -1,0 +1,17 @@
+{
+  "type": "tfc:anvil",
+  "ingredient": {
+    "item": "tfc:metal/double_ingot/wrought_iron"
+  },
+  "result": {
+    "count": 1,
+    "id": "epicknightstfc:iron_shield_brace"
+  },
+  "tier": 3,
+  "rules": [
+    "upset_last",
+    "shrink_not_last",
+    "bend_any"
+  ],
+  "apply_bonus": true
+}

@@ -1,0 +1,17 @@
+{
+  "type": "tfc:anvil",
+  "ingredient": {
+    "item": "tfc:metal/double_ingot/black_bronze"
+  },
+  "result": {
+    "count": 1,
+    "id": "epicknightstfc:black_bronze_guisarme_head"
+  },
+  "tier": 2,
+  "rules": [
+    "punch_last",
+    "bend_second_last",
+    "hit_any"
+  ],
+  "apply_bonus": true
+}

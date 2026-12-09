@@ -1,0 +1,15 @@
+{
+  "type": "tfc:welding",
+  "first_input": {
+    "item": "epicknightstfc:red_steel_halfarmor_chestplate_unfinished"
+  },
+  "second_input": {
+    "item": "epicknightstfc:red_steel_halfarmor_shoulder_pads"
+  },
+  "tier": 6,
+  "result": {
+    "count": 1,
+    "id": "epicknightstfc:red_steel_halfarmor_chestplate"
+  },
+  "bonus": "copy_worst"
+}

@@ -1,0 +1,103 @@
+{
+  "ingredient": [
+    {
+      "item": "magistuarmoryaddon:bellows_maximilian_helmet"
+    },
+    {
+      "item": "magistuarmoryaddon:dark_bellows_maximilian_helmet"
+    },
+    {
+      "item": "magistuarmoryaddon:dark_maximilian_boots"
+    },
+    {
+      "item": "magistuarmoryaddon:dark_maximilian_chestplate"
+    },
+    {
+      "item": "magistuarmoryaddon:dark_maximilian_helmet"
+    },
+    {
+      "item": "magistuarmoryaddon:dark_maximilian_leggings"
+    },
+    {
+      "item": "magistuarmoryaddon:dark_proto_maximilian_boots"
+    },
+    {
+      "item": "magistuarmoryaddon:dark_proto_maximilian_chestplate"
+    },
+    {
+      "item": "magistuarmoryaddon:darkblued_maximilian_boots"
+    },
+    {
+      "item": "magistuarmoryaddon:darkblued_maximilian_chestplate"
+    },
+    {
+      "item": "magistuarmoryaddon:darkblued_maximilian_helmet"
+    },
+    {
+      "item": "magistuarmoryaddon:darkblued_maximilian_leggings"
+    },
+    {
+      "item": "magistuarmoryaddon:devilish_grotesque_maximilian_helmet"
+    },
+    {
+      "item": "magistuarmoryaddon:exquisite_maximilian_helmet"
+    },
+    {
+      "item": "magistuarmoryaddon:facial_grotesque_maximilian_helmet"
+    },
+    {
+      "item": "magistuarmoryaddon:fox_grotesque_maximilian_helmet"
+    },
+    {
+      "item": "magistuarmoryaddon:fully_gilded_maximilian_boots"
+    },
+    {
+      "item": "magistuarmoryaddon:fully_gilded_maximilian_chestplate"
+    },
+    {
+      "item": "magistuarmoryaddon:fully_gilded_maximilian_helmet"
+    },
+    {
+      "item": "magistuarmoryaddon:fully_gilded_maximilian_leggings"
+    },
+    {
+      "item": "magistuarmoryaddon:gilded_exquisite_maximilian_helmet"
+    },
+    {
+      "item": "magistuarmoryaddon:gilded_fox_grotesque_maximilian_helmet"
+    },
+    {
+      "item": "magistuarmoryaddon:gilded_maximilian_boots"
+    },
+    {
+      "item": "magistuarmoryaddon:gilded_maximilian_chestplate"
+    },
+    {
+      "item": "magistuarmoryaddon:gilded_maximilian_helmet"
+    },
+    {
+      "item": "magistuarmoryaddon:maximilian_burgonet"
+    },
+    {
+      "item": "magistuarmoryaddon:proto_maximilian_boots"
+    },
+    {
+      "item": "magistuarmoryaddon:proto_maximilian_chestplate"
+    },
+    {
+      "item": "magistuarmoryaddon:silvered_dark_bellows_maximilian_helmet"
+    },
+    {
+      "item": "magistuarmoryaddon:silvered_dark_maximilian_boots"
+    },
+    {
+      "item": "magistuarmoryaddon:silvered_dark_maximilian_chestplate"
+    },
+    {
+      "item": "magistuarmoryaddon:silvered_dark_maximilian_helmet"
+    }
+  ],
+  "piercing": 8.5,
+  "slashing": 11.5,
+  "crushing": 10.5
+}

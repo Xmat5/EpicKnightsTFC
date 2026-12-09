@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "bbb",
+    "b b",
+    "aba"
+  ],
+  "key": {
+    "a": {
+      "tag": "magistuarmory:leather_strips"
+    },
+    "b": {
+      "tag": "magistuarmory:lamellar_rows/iron"
+    }
+  },
+  "result": {
+    "count": 1,
+    "id": "antiquelegacy:iron_scythian_scale_helmet"
+  }
+}

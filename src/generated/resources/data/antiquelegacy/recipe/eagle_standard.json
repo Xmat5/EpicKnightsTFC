@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " bd",
+    " cb",
+    "a  "
+  ],
+  "key": {
+    "a": {
+      "tag": "c:nuggets/iron"
+    },
+    "b": {
+      "tag": "c:plates/bronze"
+    },
+    "c": {
+      "tag": "magistuarmory:poles"
+    },
+    "d": {
+      "tag": "c:ingots/bronze"
+    }
+  },
+  "result": {
+    "count": 1,
+    "id": "antiquelegacy:eagle_standard"
+  }
+}

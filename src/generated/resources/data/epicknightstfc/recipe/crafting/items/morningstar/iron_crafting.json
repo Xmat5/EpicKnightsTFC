@@ -1,0 +1,32 @@
+{
+  "type": "tfc:advanced_shaped_crafting",
+  "pattern": [
+    "  T",
+    " S ",
+    "P  "
+  ],
+  "key": {
+    "T": {
+      "item": "epicknightstfc:iron_morningstar_head"
+    },
+    "S": {
+      "item": "minecraft:stick"
+    },
+    "P": {
+      "item": "magistuarmory:hilt"
+    }
+  },
+  "result": {
+    "modifiers": [
+      {
+        "type": "tfc:copy_forging_bonus"
+      }
+    ],
+    "stack": {
+      "count": 1,
+      "id": "magistuarmory:iron_morgenstern"
+    }
+  },
+  "input_row": 0,
+  "input_column": 2
+}

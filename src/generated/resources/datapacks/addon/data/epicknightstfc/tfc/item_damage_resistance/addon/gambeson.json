@@ -1,0 +1,124 @@
+{
+  "ingredient": [
+    {
+      "item": "magistuarmoryaddon:black_puff_and_slash_chestplate"
+    },
+    {
+      "item": "magistuarmoryaddon:black_puff_and_slash_leggings"
+    },
+    {
+      "item": "magistuarmoryaddon:blue_puff_and_slash_chestplate"
+    },
+    {
+      "item": "magistuarmoryaddon:blue_puff_and_slash_leggings"
+    },
+    {
+      "item": "magistuarmoryaddon:brown_puff_and_slash_chestplate"
+    },
+    {
+      "item": "magistuarmoryaddon:brown_puff_and_slash_leggings"
+    },
+    {
+      "item": "magistuarmoryaddon:condottiero_cap"
+    },
+    {
+      "item": "magistuarmoryaddon:cyan_puff_and_slash_chestplate"
+    },
+    {
+      "item": "magistuarmoryaddon:cyan_puff_and_slash_leggings"
+    },
+    {
+      "item": "magistuarmoryaddon:doublet"
+    },
+    {
+      "item": "magistuarmoryaddon:fancy_hat"
+    },
+    {
+      "item": "magistuarmoryaddon:gray_puff_and_slash_chestplate"
+    },
+    {
+      "item": "magistuarmoryaddon:gray_puff_and_slash_leggings"
+    },
+    {
+      "item": "magistuarmoryaddon:green_puff_and_slash_chestplate"
+    },
+    {
+      "item": "magistuarmoryaddon:green_puff_and_slash_leggings"
+    },
+    {
+      "item": "magistuarmoryaddon:light_blue_puff_and_slash_chestplate"
+    },
+    {
+      "item": "magistuarmoryaddon:light_blue_puff_and_slash_leggings"
+    },
+    {
+      "item": "magistuarmoryaddon:light_gray_puff_and_slash_chestplate"
+    },
+    {
+      "item": "magistuarmoryaddon:light_gray_puff_and_slash_leggings"
+    },
+    {
+      "item": "magistuarmoryaddon:lime_puff_and_slash_chestplate"
+    },
+    {
+      "item": "magistuarmoryaddon:lime_puff_and_slash_leggings"
+    },
+    {
+      "item": "magistuarmoryaddon:linen_coif"
+    },
+    {
+      "item": "magistuarmoryaddon:magenta_puff_and_slash_chestplate"
+    },
+    {
+      "item": "magistuarmoryaddon:magenta_puff_and_slash_leggings"
+    },
+    {
+      "item": "magistuarmoryaddon:orange_puff_and_slash_chestplate"
+    },
+    {
+      "item": "magistuarmoryaddon:orange_puff_and_slash_leggings"
+    },
+    {
+      "item": "magistuarmoryaddon:pink_puff_and_slash_chestplate"
+    },
+    {
+      "item": "magistuarmoryaddon:pink_puff_and_slash_leggings"
+    },
+    {
+      "item": "magistuarmoryaddon:purple_puff_and_slash_chestplate"
+    },
+    {
+      "item": "magistuarmoryaddon:purple_puff_and_slash_leggings"
+    },
+    {
+      "item": "magistuarmoryaddon:red_puff_and_slash_chestplate"
+    },
+    {
+      "item": "magistuarmoryaddon:red_puff_and_slash_leggings"
+    },
+    {
+      "item": "magistuarmoryaddon:straw_hat"
+    },
+    {
+      "item": "magistuarmoryaddon:tilted_puff_and_slash_hat"
+    },
+    {
+      "item": "magistuarmoryaddon:tunic"
+    },
+    {
+      "item": "magistuarmoryaddon:white_puff_and_slash_chestplate"
+    },
+    {
+      "item": "magistuarmoryaddon:white_puff_and_slash_leggings"
+    },
+    {
+      "item": "magistuarmoryaddon:yellow_puff_and_slash_chestplate"
+    },
+    {
+      "item": "magistuarmoryaddon:yellow_puff_and_slash_leggings"
+    }
+  ],
+  "piercing": 0.0,
+  "slashing": 2.0,
+  "crushing": 0.0
+}

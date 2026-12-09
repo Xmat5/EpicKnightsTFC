@@ -1,0 +1,15 @@
+{
+  "type": "tfc:welding",
+  "first_input": {
+    "item": "tfc:metal/sword_blade/steel"
+  },
+  "second_input": {
+    "item": "tfc:metal/double_ingot/steel"
+  },
+  "tier": 4,
+  "result": {
+    "count": 1,
+    "id": "epicknightstfc:steel_claymore_blade"
+  },
+  "bonus": "copy_best"
+}

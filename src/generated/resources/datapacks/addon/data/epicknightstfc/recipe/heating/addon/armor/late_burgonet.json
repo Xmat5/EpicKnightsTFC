@@ -1,0 +1,17 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "magistuarmoryaddon"
+    }
+  ],
+  "type": "tfc:heating",
+  "ingredient": {
+    "item": "magistuarmoryaddon:late_burgonet"
+  },
+  "result_fluid": {
+    "amount": 200,
+    "id": "tfc:metal/steel"
+  },
+  "temperature": 1540.0
+}

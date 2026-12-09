@@ -1,0 +1,20 @@
+{
+  "replace": false,
+  "values": [
+    "magistuarmory:copper_katzbalger",
+    "magistuarmory:bronze_katzbalger",
+    "magistuarmory:iron_katzbalger",
+    "magistuarmory:steel_katzbalger",
+    "magistuarmory:netherite_katzbalger",
+    "magistuarmory:wood_katzbalger",
+    "magistuarmory:stone_katzbalger",
+    "magistuarmory:gold_katzbalger",
+    "magistuarmory:diamond_katzbalger",
+    "magistuarmory:silver_katzbalger",
+    "epicknightstfc:bismuth_bronze_katzbalger",
+    "epicknightstfc:black_bronze_katzbalger",
+    "epicknightstfc:black_steel_katzbalger",
+    "epicknightstfc:blue_steel_katzbalger",
+    "epicknightstfc:red_steel_katzbalger"
+  ]
+}

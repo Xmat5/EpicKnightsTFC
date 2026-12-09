@@ -1,0 +1,15 @@
+{
+  "type": "tfc:welding",
+  "first_input": {
+    "item": "tfc:metal/sheet/copper"
+  },
+  "second_input": {
+    "item": "epicknightstfc:copper_shield_brace"
+  },
+  "tier": 1,
+  "result": {
+    "count": 1,
+    "id": "magistuarmory:copper_target"
+  },
+  "bonus": "copy_best"
+}

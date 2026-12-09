@@ -1,0 +1,6 @@
+{
+  "parent": "magistuarmory:item/iron_shortsword",
+  "textures": {
+    "layer0": "epicknightstfc:item/bismuth_bronze_shortsword"
+  }
+}

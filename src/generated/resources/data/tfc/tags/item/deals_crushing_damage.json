@@ -1,0 +1,11 @@
+{
+  "replace": false,
+  "values": [
+    "#epicknightstfc:weapons/chainmorgenstern",
+    "#epicknightstfc:weapons/heavymace",
+    "#epicknightstfc:weapons/heavywarhammer",
+    "#epicknightstfc:weapons/lucernhammer",
+    "#epicknightstfc:weapons/morgenstern",
+    "#epicknightstfc:weapons/eagle_standard"
+  ]
+}

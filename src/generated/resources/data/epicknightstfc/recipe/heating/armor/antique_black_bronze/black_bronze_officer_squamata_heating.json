@@ -1,0 +1,16 @@
+{
+  "type": "tfc:heating",
+  "ingredient": {
+    "item": "epicknightstfc:black_bronze_officer_squamata"
+  },
+  "result_fluid": {
+    "amount": 168,
+    "id": "tfc:metal/black_bronze"
+  },
+  "result_item": {
+    "count": 1,
+    "id": "tfc:metal/sheet/wrought_iron"
+  },
+  "temperature": 1070.0,
+  "use_durability": true
+}

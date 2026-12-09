@@ -1,0 +1,20 @@
+{
+  "type": "tfc:sewing",
+  "stitches": [
+    "    ##   ",
+    " #  ## # ",
+    " #  ## # ",
+    "    ##   ",
+    "         "
+  ],
+  "squares": [
+    "BBBBWBBB",
+    "BWWWWWWB",
+    "BBBBWBBB",
+    "        "
+  ],
+  "result": {
+    "count": 1,
+    "id": "magistuarmory:apostolic_cross_pattern"
+  }
+}

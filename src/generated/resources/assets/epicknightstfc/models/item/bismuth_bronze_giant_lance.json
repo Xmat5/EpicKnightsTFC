@@ -1,0 +1,15 @@
+{
+  "parent": "magistuarmory:item/iron_chivalrylance",
+  "textures": {
+    "0": "epicknightstfc:item/bismuth_bronze_chivalrylance",
+    "particle": "epicknightstfc:item/bismuth_bronze_chivalrylance"
+  },
+  "overrides": [
+    {
+      "predicate": {
+        "magistuarmory:raised": 1
+      },
+      "model": "epicknightstfc:item/bismuth_bronze_giant_lance_raised"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:smithing_transform",
+  "template": {
+    "item": "epicknightstfc:tin_gilding_template"
+  },
+  "base": {
+    "item": "antiquelegacy:bronze_phrygian_helmet"
+  },
+  "addition": {
+    "tag": "c:ingots/tin"
+  },
+  "result": {
+    "count": 1,
+    "id": "antiquelegacy:tinned_phrygian_helmet"
+  }
+}

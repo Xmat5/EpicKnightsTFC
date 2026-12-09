@@ -1,0 +1,16 @@
+{
+  "type": "tfc:anvil",
+  "ingredient": {
+    "item": "tfc:metal/double_sheet/black_steel"
+  },
+  "result": {
+    "count": 1,
+    "id": "epicknightstfc:black_steel_maximilian_arms"
+  },
+  "tier": 4,
+  "rules": [
+    "hit_last",
+    "shrink_second_last",
+    "bend_any"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "type": "tfc:anvil",
+  "ingredient": {
+    "item": "magistuarmory:steel_nugget"
+  },
+  "result": {
+    "count": 1,
+    "id": "magistuarmory:steel_ring"
+  },
+  "tier": 4,
+  "rules": [
+    "bend_last"
+  ]
+}

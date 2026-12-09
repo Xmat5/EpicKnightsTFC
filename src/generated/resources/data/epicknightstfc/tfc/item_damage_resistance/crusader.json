@@ -1,0 +1,19 @@
+{
+  "ingredient": [
+    {
+      "item": "magistuarmory:greathelm"
+    },
+    {
+      "item": "magistuarmory:crusader_chestplate"
+    },
+    {
+      "item": "magistuarmory:crusader_leggings"
+    },
+    {
+      "item": "magistuarmory:crusader_boots"
+    }
+  ],
+  "piercing": 10.0,
+  "slashing": 13.0,
+  "crushing": 5.0
+}

@@ -1,0 +1,15 @@
+{
+  "type": "tfc:welding",
+  "first_input": {
+    "item": "epicknightstfc:blue_steel_halfarmor_helmet"
+  },
+  "second_input": {
+    "item": "epicknightstfc:blue_steel_gothic_visor"
+  },
+  "tier": 6,
+  "result": {
+    "count": 1,
+    "id": "epicknightstfc:blue_steel_sallet"
+  },
+  "bonus": "copy_worst"
+}

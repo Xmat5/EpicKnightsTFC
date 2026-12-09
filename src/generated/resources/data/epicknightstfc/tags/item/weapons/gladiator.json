@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    "antiquelegacy:iron_gladiator_sword",
+    "epicknightstfc:bronze_gladiator_sword",
+    "epicknightstfc:bismuth_bronze_gladiator_sword",
+    "epicknightstfc:black_bronze_gladiator_sword"
+  ]
+}

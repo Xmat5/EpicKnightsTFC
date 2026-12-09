@@ -1,0 +1,15 @@
+{
+  "type": "tfc:welding",
+  "first_input": {
+    "item": "epicknightstfc:halfarmor_chestplate_unfinished"
+  },
+  "second_input": {
+    "item": "tfc:metal/sheet/steel"
+  },
+  "tier": 4,
+  "result": {
+    "count": 1,
+    "id": "magistuarmory:cuirassier_chestplate"
+  },
+  "bonus": "copy_worst"
+}

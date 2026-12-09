@@ -1,0 +1,14 @@
+{
+  "parent": "magistuarmory:item/iron_concavehalberd",
+  "textures": {
+    "layer0": "epicknightstfc:item/black_steel_concavehalberd"
+  },
+  "overrides": [
+    {
+      "predicate": {
+        "blocking": 1
+      },
+      "model": "epicknightstfc:item/black_steel_concavehalberd_blocking"
+    }
+  ]
+}
